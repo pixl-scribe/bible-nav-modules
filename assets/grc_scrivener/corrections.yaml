@@ -3,7 +3,9 @@
 # if that text isn't there exactly once. Greek is written as \u escapes so
 # that nothing is retyped. `move: to_previous` instead moves `text`, which
 # must begin the verse, to the end of the verse before (a verse boundary
-# placed as the print places it); the words themselves don't change. Scans: 1894 = Internet Archive
+# placed as the print places it); `move: to_next` moves `text`, which must
+# end the verse, to the start of the verse after. The words themselves
+# don't change. Scans: 1894 = Internet Archive
 # newtestamentinor00scri; 1881 text = parallelnewtesta00scri (1882).
 corrections:
   - verse: MAT 15:25
@@ -70,3 +72,315 @@ corrections:
     move: to_previous
     text: "\u039f\u1f31 \u03b4\u1f72 \u1f00\u03c0\u1fc6\u03bb\u03b8\u03bf\u03bd."
     evidence: "1894 p. 52: the line marked 5 begins hoi de aphlthon. with a wider space before palin, which starts verse 5 (checked by the maintainer 2026-11-29); as Robinson, Stephanus 1550 and the KJV"
+  - verse: PHM 1:11
+    move: to_next
+    text: "\u1f43\u03bd \u1f00\u03bd\u03ad\u03c0\u03b5\u03bc\u03c8\u03b1\u00b7"
+    evidence: "1894 p. 538: the line marked 12 begins soi kai emoi euchrhston, hon anepempsa; Scrivener's marginal numbers don't show which word starts verse 12, so it follows Stephanus 1550 (the maintainer's Accordance), Robinson and the KJV (checked by the maintainer 2026-11-29); grctr ends verse 11 with these words"
+  - verse: MAT 7:20
+    text: "\u1f0c\u03c1\u03b1 \u03b3\u03b5"
+    corr: "\u1f0c\u03c1\u03b1\u03b3\u03b5"
+    evidence: "1894 p. 17 prints arage as one word (checked by the maintainer 2026-11-29), as Robinson"
+  - verse: MAT 17:26
+    text: "\u1f0c\u03c1\u03b1 \u03b3\u03b5"
+    corr: "\u1f0c\u03c1\u03b1\u03b3\u03b5"
+    evidence: "1894 p. 47 (image 63) prints Arage as one word (read by Claude in the scan 2026-11-29, as at Mt 7:20), as Robinson"
+  - verse: ACT 11:18
+    text: "\u1f0c\u03c1\u03b1 \u03b3\u03b5"
+    corr: "\u1f0c\u03c1\u03b1\u03b3\u03b5"
+    evidence: "1894 p. 333 (image 349) prints Arage as one word (read by Claude in the scan 2026-11-29, as at Mt 7:20), as Robinson"
+  - verse: ACT 17:27
+    text: "\u1f04\u03c1\u03b1 \u03b3\u03b5"
+    corr: "\u1f04\u03c1\u03b1\u03b3\u03b5"
+    evidence: "1894 p. 353 (image 369) prints arage as one word (our OCR; as at Mt 7:20), as Robinson"
+  - verse: LUK 2:37
+    text: "\u1f40\u03b3\u03b4\u03bf\u03ae\u03ba\u03bf\u03bd\u03c4\u03b1 \u03c4\u03b5\u03c3\u03c3\u03ac\u03c1\u03c9\u03bd"
+    corr: "\u1f40\u03b3\u03b4\u03bf\u03b7\u03ba\u03bf\u03bd\u03c4\u03b1\u03c4\u03b5\u03c3\u03c3\u03ac\u03c1\u03c9\u03bd"
+    evidence: "1894 p. 148 (image 164) prints ogdohkontatessarwn as one word across a line break (read by Claude in the scan and our OCR 2026-11-29), as Robinson"
+  - verse: JHN 6:19
+    text: "\u03b5\u1f34\u03ba\u03bf\u03c3\u03b9 \u03c0\u03ad\u03bd\u03c4\u03b5"
+    corr: "\u03b5\u1f30\u03ba\u03bf\u03c3\u03b9\u03c0\u03ad\u03bd\u03c4\u03b5"
+    evidence: "1894 p. 249 (image 265) prints eikosipente as one word (read by Claude in the scan and our OCR 2026-11-29), as Robinson"
+  - verse: JHN 21:11
+    text: "\u03c0\u03b5\u03bd\u03c4\u03ae\u03ba\u03bf\u03bd\u03c4\u03b1 \u03c4\u03c1\u03b9\u1ff6\u03bd"
+    corr: "\u03c0\u03b5\u03bd\u03c4\u03b7\u03ba\u03bf\u03bd\u03c4\u03b1\u03c4\u03c1\u03b9\u1ff6\u03bd"
+    evidence: "1894 p. 297 (image 313) prints penthkontatriwn as one word (read by Claude in the scan and our OCR 2026-11-29), as Robinson"
+  - verse: ACT 27:37
+    text: "\u1f11\u03b2\u03b4\u03bf\u03bc\u03ae\u03ba\u03bf\u03bd\u03c4\u03b1 \u1f15\u03be"
+    corr: "\u1f11\u03b2\u03b4\u03bf\u03bc\u03b7\u03ba\u03bf\u03bd\u03c4\u03b1\u03ad\u03be"
+    evidence: "1894 p. 384 (image 400) prints ebdomhkontaex as one word, an acute and no breathing on the last syllable (read by Claude in the scan and our OCR 2026-11-29), as Robinson"
+  - verse: ACT 27:12
+    text: "\u03b5\u1f34 \u03c0\u03c9\u03c2"
+    corr: "\u03b5\u1f34\u03c0\u03c9\u03c2"
+    evidence: "1894 p. 382 (image 398) prints eipws as one word; Rom 11:14 and Php 3:11 keep ei pws as two, as Robinson (read by Claude in the scan and our OCR 2026-11-29), as Robinson"
+  - verse: ROM 1:10
+    text: "\u03b5\u1f34 \u03c0\u03c9\u03c2"
+    corr: "\u03b5\u1f34\u03c0\u03c9\u03c2"
+    evidence: "1894 p. 388 (image 404) prints eipws as one word; Rom 11:14 and Php 3:11 keep ei pws as two, as Robinson (read by Claude in the scan and our OCR 2026-11-29), as Robinson"
+  - verse: 1CO 10:8
+    text: "\u03b5\u1f34\u03ba\u03bf\u03c3\u03b9 \u03c4\u03c1\u03b5\u1fd6\u03c2"
+    corr: "\u03b5\u1f30\u03ba\u03bf\u03c3\u03b9\u03c4\u03c1\u03b5\u1fd6\u03c2"
+    evidence: "1894 p. 435 (image 451) prints eikositreis as one word (read by Claude in the scan and our OCR 2026-11-29), as Robinson"
+  - verse: REV 5:8
+    text: "\u03b5\u1f34\u03ba\u03bf\u03c3\u03b9 \u03c4\u03ad\u03c3\u03c3\u03b1\u03c1\u03b5\u03c2"
+    corr: "\u03b5\u1f30\u03ba\u03bf\u03c3\u03b9\u03c4\u03ad\u03c3\u03c3\u03b1\u03c1\u03b5\u03c2"
+    evidence: "1894 p. 611 (image 627) prints eikositessares as one word (read by Claude in the scan and our OCR 2026-11-29), as Robinson"
+  - verse: MAT 16:17
+    text: "\u0392\u03b1\u03c1\u03b9\u03c9\u03bd\u1fb6"
+    corr: "\u0392\u1f70\u03c1 \u1f38\u03c9\u03bd\u1fb6"
+    evidence: "1894 p. 44 prints Bar Iwna as two words, a grave on Bar (checked by the maintainer 2026-11-29); grctr has one word; Robinson also has two"
+  - verse: MAT 9:4
+    text: "\u1f3d\u03bd\u03b1 \u03c4\u03af"
+    corr: "\u1f39\u03bd\u03b1\u03c4\u03af"
+    evidence: "1894 p. 20 (image 36) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MAT 9:11
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 21 (image 37) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MAT 9:14
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 21 (image 37) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MAT 13:10
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 33 (image 49) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MAT 15:2
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 40 (image 56) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MAT 15:3
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 40 (image 56) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MAT 17:19
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 46 (image 62) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MAT 21:25
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 57 (image 73) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MAT 27:46
+    text: "\u1f35\u03bd\u03b1 \u03c4\u03af"
+    corr: "\u1f31\u03bd\u03b1\u03c4\u03af"
+    evidence: "1894 p. 81 (image 97) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MRK 2:18
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 89 (image 105) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MRK 6:51
+    text: "\u1f10\u03ba\u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03bf\u1fe6"
+    corr: "\u1f10\u03ba \u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03bf\u1fe6"
+    evidence: "1894 p. 104 (image 120) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MRK 7:5
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 105 (image 121) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MRK 11:31
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 122 (image 138) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MRK 14:19
+    text: "\u03b5\u1f37\u03c2, \u039c\u03ae\u03c4\u03b9"
+    corr: "\u03b5\u1f37\u03c2, \u039c\u03ae \u03c4\u03b9"
+    evidence: "1894 p. 130 (image 146) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MRK 14:19
+    text: "\u1f04\u03bb\u03bb\u03bf\u03c2, \u039c\u03ae\u03c4\u03b9"
+    corr: "\u1f04\u03bb\u03bb\u03bf\u03c2, \u039c\u03ae \u03c4\u03b9"
+    evidence: "1894 p. 130 (image 146) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MRK 14:31
+    text: "\u1f10\u03ba\u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03bf\u1fe6"
+    corr: "\u1f10\u03ba \u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03bf\u1fe6"
+    evidence: "1894 p. 131 (image 147) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: LUK 5:30
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 158 (image 174) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: LUK 5:33
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 158 (image 174) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: LUK 13:7
+    text: "\u1f35\u03bd\u03b1 \u03c4\u03af"
+    corr: "\u1f31\u03bd\u03b1\u03c4\u03af"
+    evidence: "1894 p. 192 (image 208) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: LUK 19:23
+    text: "\u03b4\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u03b4\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 210 (image 226) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: LUK 19:31
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 210 (image 226) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: LUK 20:5
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 212 (image 228) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: LUK 24:38
+    text: "\u03b4\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u03b4\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 230 (image 246) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: JHN 4:33
+    text: "\u039c\u03ae \u03c4\u03b9\u03c2"
+    corr: "\u039c\u03ae\u03c4\u03b9\u03c2"
+    evidence: "1894 p. 242 (image 258) prints μητις as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: JHN 7:45
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 256 (image 272) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: JHN 8:43
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 260 (image 276) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: JHN 8:46
+    text: "\u03b4\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u03b4\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 260 (image 276) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: JHN 12:5
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 272 (image 288) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: JHN 13:37
+    text: "\u03b4\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u03b4\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 278 (image 294) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: ACT 4:25
+    text: "\u1f3d\u03bd\u03b1 \u03c4\u03af"
+    corr: "\u1f39\u03bd\u03b1\u03c4\u03af"
+    evidence: "1894 p. 310 (image 326) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: ACT 5:3
+    text: "\u03b4\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u03b4\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 311 (image 327) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: ACT 7:26
+    text: "\u1f35\u03bd\u03b1 \u03c4\u03af"
+    corr: "\u1f31\u03bd\u03b1\u03c4\u03af"
+    evidence: "1894 p. 318 (image 334) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: ACT 27:42
+    text: "\u03bc\u03ae \u03c4\u03b9\u03c2"
+    corr: "\u03bc\u03ae\u03c4\u03b9\u03c2"
+    evidence: "1894 p. 384 (image 400) prints μητις as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: ROM 9:32
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 406 (image 422) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 1CO 6:7
+    text: "\u1f11\u03b1\u03c5\u03c4\u1ff6\u03bd. \u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u1f11\u03b1\u03c5\u03c4\u1ff6\u03bd. \u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 428 (image 444) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 1CO 6:7
+    text: "\u1f00\u03b4\u03b9\u03ba\u03b5\u1fd6\u03c3\u03b8\u03b5; \u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u1f00\u03b4\u03b9\u03ba\u03b5\u1fd6\u03c3\u03b8\u03b5; \u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 428 (image 444) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 1CO 7:5
+    text: "\u03bc\u03ae\u03c4\u03b9"
+    corr: "\u03bc\u03ae \u03c4\u03b9"
+    evidence: "1894 p. 429 (image 445) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 1CO 10:29
+    text: "\u1f35\u03bd\u03b1 \u03c4\u03af"
+    corr: "\u1f31\u03bd\u03b1\u03c4\u03af"
+    evidence: "1894 p. 437 (image 453) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 2CO 1:17
+    text: "\u03bc\u03ae\u03c4\u03b9"
+    corr: "\u03bc\u03ae \u03c4\u03b9"
+    evidence: "1894 p. 452 (image 468) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 2CO 2:7
+    text: "\u03bc\u03ae\u03c0\u03c9\u03c2"
+    corr: "\u03bc\u03ae \u03c0\u03c9\u03c2"
+    evidence: "1894 p. 453 (image 469) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 2CO 5:3
+    text: "\u03b5\u1f34\u03b3\u03b5"
+    corr: "\u03b5\u1f34 \u03b3\u03b5"
+    evidence: "1894 p. 457 (image 473) prints ει γε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 2CO 9:4
+    text: "\u03bc\u03ae\u03c0\u03c9\u03c2"
+    corr: "\u03bc\u03ae \u03c0\u03c9\u03c2"
+    evidence: "1894 p. 463 (image 479) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 2CO 11:3
+    text: "\u03bc\u03ae\u03c0\u03c9\u03c2"
+    corr: "\u03bc\u03ae \u03c0\u03c9\u03c2"
+    evidence: "1894 p. 466 (image 482) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 2CO 11:11
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 466 (image 482) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 2CO 11:16
+    text: "\u03bc\u03ae\u03b3\u03b5"
+    corr: "\u03bc\u03ae \u03b3\u03b5"
+    evidence: "1894 p. 467 (image 483) prints μη γε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 2CO 12:18
+    text: "\u03bc\u03ae\u03c4\u03b9"
+    corr: "\u03bc\u03ae \u03c4\u03b9"
+    evidence: "1894 p. 469 (image 485) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 2CO 12:20
+    text: "\u03b3\u03ac\u03c1, \u03bc\u03ae\u03c0\u03c9\u03c2"
+    corr: "\u03b3\u03ac\u03c1, \u03bc\u03ae \u03c0\u03c9\u03c2"
+    evidence: "1894 p. 470 (image 486) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 2CO 12:20
+    text: "\u03b8\u03ad\u03bb\u03b5\u03c4\u03b5\u00b7 \u03bc\u03ae\u03c0\u03c9\u03c2"
+    corr: "\u03b8\u03ad\u03bb\u03b5\u03c4\u03b5\u00b7 \u03bc\u03ae \u03c0\u03c9\u03c2"
+    evidence: "1894 p. 470 (image 486) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 2CO 13:5
+    text: "\u03bc\u03ae\u03c4\u03b9"
+    corr: "\u03bc\u03ae \u03c4\u03b9"
+    evidence: "1894 p. 470 (image 486) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: GAL 2:2
+    text: "\u03bc\u03ae\u03c0\u03c9\u03c2"
+    corr: "\u03bc\u03ae \u03c0\u03c9\u03c2"
+    evidence: "1894 p. 473 (image 489) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: GAL 3:4
+    text: "\u0395\u1f34\u03b3\u03b5"
+    corr: "\u0395\u1f34 \u03b3\u03b5"
+    evidence: "1894 p. 475 (image 491) prints ει γε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: GAL 4:11
+    text: "\u03bc\u03ae\u03c0\u03c9\u03c2"
+    corr: "\u03bc\u03ae \u03c0\u03c9\u03c2"
+    evidence: "1894 p. 477 (image 493) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: EPH 3:20
+    text: "\u1f10\u03ba\u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03bf\u1fe6"
+    corr: "\u1f10\u03ba \u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03bf\u1fe6"
+    evidence: "1894 p. 486 (image 502) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 1TH 3:5
+    text: "\u03bc\u03ae\u03c0\u03c9\u03c2"
+    corr: "\u03bc\u03ae \u03c0\u03c9\u03c2"
+    evidence: "1894 p. 512 (image 528) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 1TH 3:10
+    text: "\u1f10\u03ba\u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03bf\u1fe6"
+    corr: "\u1f10\u03ba \u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03bf\u1fe6"
+    evidence: "1894 p. 512 (image 528) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: 1TH 5:13
+    text: "\u1f10\u03ba\u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03bf\u1fe6"
+    corr: "\u1f10\u03ba \u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03bf\u1fe6"
+    evidence: "1894 p. 515 (image 531) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: HEB 2:1
+    text: "\u03bc\u03ae\u03c0\u03bf\u03c4\u03b5"
+    corr: "\u03bc\u03ae \u03c0\u03bf\u03c4\u03b5"
+    evidence: "1894 p. 541 (image 557) prints μη ποτε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: HEB 3:12
+    text: "\u03bc\u03ae\u03c0\u03bf\u03c4\u03b5"
+    corr: "\u03bc\u03ae \u03c0\u03bf\u03c4\u03b5"
+    evidence: "1894 p. 543 (image 559) prints μη ποτε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: HEB 4:1
+    text: "\u03bc\u03ae\u03c0\u03bf\u03c4\u03b5"
+    corr: "\u03bc\u03ae \u03c0\u03bf\u03c4\u03b5"
+    evidence: "1894 p. 544 (image 560) prints μη ποτε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: HEB 9:17
+    text: "\u03bc\u03ae\u03c0\u03bf\u03c4\u03b5"
+    corr: "\u03bc\u03ae \u03c0\u03bf\u03c4\u03b5"
+    evidence: "1894 p. 553 (image 569) prints μη ποτε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: REV 14:1
+    text: "\u03c4\u03b5\u03c3\u03c3\u03b1\u03c1\u03ac\u03ba\u03bf\u03bd\u03c4\u03b1 \u03c4\u03ad\u03c3\u03c3\u03b1\u03c1\u03b5\u03c2"
+    corr: "\u03c4\u03b5\u03c3\u03c3\u03b1\u03c1\u03b1\u03ba\u03bf\u03bd\u03c4\u03b1\u03c4\u03ad\u03c3\u03c3\u03b1\u03c1\u03b5\u03c2"
+    evidence: "1894 p. 627 (image 643) prints τεssαρακοντατεssαρες as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: REV 14:3
+    text: "\u03c4\u03b5\u03c3\u03c3\u03b1\u03c1\u03ac\u03ba\u03bf\u03bd\u03c4\u03b1 \u03c4\u03ad\u03c3\u03c3\u03b1\u03c1\u03b5\u03c2"
+    corr: "\u03c4\u03b5\u03c3\u03c3\u03b1\u03c1\u03b1\u03ba\u03bf\u03bd\u03c4\u03b1\u03c4\u03ad\u03c3\u03c3\u03b1\u03c1\u03b5\u03c2"
+    evidence: "1894 p. 627 (image 643) prints τεssαρακοντατεssαρες as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: REV 17:7
+    text: "\u0394\u03b9\u1f70 \u03c4\u03af"
+    corr: "\u0394\u03b9\u03b1\u03c4\u03af"
+    evidence: "1894 p. 633 (image 649) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: REV 21:17
+    text: "\u03c4\u03b5\u03c3\u03c3\u03b1\u03c1\u03ac\u03ba\u03bf\u03bd\u03c4\u03b1 \u03c4\u03b5\u03c3\u03c3\u03ac\u03c1\u03c9\u03bd"
+    corr: "\u03c4\u03b5\u03c3\u03c3\u03b1\u03c1\u03b1\u03ba\u03bf\u03bd\u03c4\u03b1\u03c4\u03b5\u03c3\u03c3\u03ac\u03c1\u03c9\u03bd"
+    evidence: "1894 p. 643 (image 659) prints τεssαρακοντατεssαρων as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"

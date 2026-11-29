@@ -1,6 +1,6 @@
-Words 140651, tagged 140627 (99.98%).
+Words 140628, tagged 140628 (100.00%).
 
-Scrivener readings put in from grctr's notes and corrections (124):
+Scrivener readings put in from grctr's notes and corrections (202):
 MAT 2:11: εὗρον -> εἶδον
 MAT 2:23: Ναζαρέτ -> Ναζαρέθ
 MAT 4:13: Ναζαρέτ -> Ναζαρέθ
@@ -14,6 +14,18 @@ MAT 15:25: προσεκύνηει -> προσεκύνει (1894 p. 40 and 1882 p
 MAT 16:28: ἑστῶτες -> ἑστηκότων (1894 p. 44 and 1882 p. 74 both print hesthkotwn (checked by the maintainer 2026-11-28); grctr has Stephanus's hestwtes with no SCR note)
 MAT 17:15: καὶ λέγων, moved to MAT 17:14 (1894 p. 46: verse 14's line ends kai le- and the line marked 15 begins gwn, Kurie, so verse 15 starts at Kurie (checked by the maintainer 2026-11-29); as Robinson, Stephanus 1550 and the KJV)
 MAT 20:5: Οἱ δὲ ἀπῆλθον. moved to MAT 20:4 (1894 p. 52: the line marked 5 begins hoi de aphlthon. with a wider space before palin, which starts verse 5 (checked by the maintainer 2026-11-29); as Robinson, Stephanus 1550 and the KJV)
+MAT 7:20: Ἄρα γε -> Ἄραγε (1894 p. 17 prints arage as one word (checked by the maintainer 2026-11-29), as Robinson)
+MAT 17:26: Ἄρα γε -> Ἄραγε (1894 p. 47 (image 63) prints Arage as one word (read by Claude in the scan 2026-11-29, as at Mt 7:20), as Robinson)
+MAT 16:17: Βαριωνᾶ -> Βὰρ Ἰωνᾶ (1894 p. 44 prints Bar Iwna as two words, a grave on Bar (checked by the maintainer 2026-11-29); grctr has one word; Robinson also has two)
+MAT 9:4: Ἵνα τί -> Ἱνατί (1894 p. 20 (image 36) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MAT 9:11: Διὰ τί -> Διατί (1894 p. 21 (image 37) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MAT 9:14: Διὰ τί -> Διατί (1894 p. 21 (image 37) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MAT 13:10: Διὰ τί -> Διατί (1894 p. 33 (image 49) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MAT 15:2: Διὰ τί -> Διατί (1894 p. 40 (image 56) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MAT 15:3: Διὰ τί -> Διατί (1894 p. 40 (image 56) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MAT 17:19: Διὰ τί -> Διατί (1894 p. 46 (image 62) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MAT 21:25: Διὰ τί -> Διατί (1894 p. 57 (image 73) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MAT 27:46: ἵνα τί -> ἱνατί (1894 p. 81 (image 97) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 MRK 4:18: οὗτοί εἰσιν -> —
 MRK 5:38: κλαίοντας -> καὶ κλαίοντας
 MRK 6:45: Βηθσαϊδάν -> Βηθσαϊδά
@@ -31,6 +43,13 @@ MRK 4:8: ἐν ἑκατόν -> ἓν ἑκατόν (1894 p. 94 prints hen (one:
 MRK 4:20: ἐν τριάκοντα -> ἓν τριάκοντα (1894 p. 95 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in))
 MRK 4:20: ἐν ἑξήκοντα -> ἓν ἑξήκοντα (1894 p. 95 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in))
 MRK 4:20: ἐν ἑκατόν -> ἓν ἑκατόν (1894 p. 95 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in))
+MRK 2:18: Διὰ τί -> Διατί (1894 p. 89 (image 105) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MRK 6:51: ἐκπερισσοῦ -> ἐκ περισσοῦ (1894 p. 104 (image 120) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MRK 7:5: Διὰ τί -> Διατί (1894 p. 105 (image 121) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MRK 11:31: Διὰ τί -> Διατί (1894 p. 122 (image 138) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MRK 14:19: εἷς, Μήτι -> εἷς, Μή τι (1894 p. 130 (image 146) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MRK 14:19: ἄλλος, Μήτι -> ἄλλος, Μή τι (1894 p. 130 (image 146) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MRK 14:31: ἐκπερισσοῦ -> ἐκ περισσοῦ (1894 p. 131 (image 147) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 LUK 1:35: γεννώμενον -> γεννώμενον ἐκ σοῦ
 LUK 2:25: Συμεών -> Σιμεών
 LUK 2:34: Συμεών -> Σιμεών
@@ -45,6 +64,14 @@ LUK 16:8: τὴν -> —
 LUK 20:32: δὲ -> —
 LUK 22:42: βούλει παρενεγκεῖν -> βούλει, παρένεγκε
 LUK 8:43: ἰατροῖς -> ἰατροὺς (1894 p. 172 prints eis iatrous, accusative (checked by the maintainer 2026-11-28), as Robinson has it; grctr has the dative)
+LUK 2:37: ὀγδοήκοντα τεσσάρων -> ὀγδοηκοντατεσσάρων (1894 p. 148 (image 164) prints ogdohkontatessarwn as one word across a line break (read by Claude in the scan and our OCR 2026-11-29), as Robinson)
+LUK 5:30: Διὰ τί -> Διατί (1894 p. 158 (image 174) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+LUK 5:33: Διὰ τί -> Διατί (1894 p. 158 (image 174) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+LUK 13:7: ἵνα τί -> ἱνατί (1894 p. 192 (image 208) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+LUK 19:23: διὰ τί -> διατί (1894 p. 210 (image 226) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+LUK 19:31: Διὰ τί -> Διατί (1894 p. 210 (image 226) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+LUK 20:5: Διὰ τί -> Διατί (1894 p. 212 (image 228) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+LUK 24:38: διὰ τί -> διατί (1894 p. 230 (image 246) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 JHN 4:37: ὁ -> —
 JHN 5:5: τριακονταοκτὼ -> τριάκοντα καὶ ὀκτὼ
 JHN 8:6: γῆν -> γῆν, μὴ προσποιούμενος
@@ -54,6 +81,14 @@ JHN 12:19: οὐδέν; -> οὐδέν·
 JHN 16:25: ἀλλ᾿ -> —
 JHN 18:15: ὁ -> —
 JHN 19:31: ἵνα μὴ μείνῃ ἐπὶ τοῦ σταυροῦ τὰ σώματα ἐν τῷ σαββάτῳ, ἐπεὶ Παρασκευὴ ἦν -> ἐπεὶ Παρασκευὴ ἦν, ἵνα μὴ μείνῃ ἐπὶ τοῦ σταυροῦ τὰ σώματα ἐν τῷ σαββάτῳ
+JHN 6:19: εἴκοσι πέντε -> εἰκοσιπέντε (1894 p. 249 (image 265) prints eikosipente as one word (read by Claude in the scan and our OCR 2026-11-29), as Robinson)
+JHN 21:11: πεντήκοντα τριῶν -> πεντηκοντατριῶν (1894 p. 297 (image 313) prints penthkontatriwn as one word (read by Claude in the scan and our OCR 2026-11-29), as Robinson)
+JHN 4:33: Μή τις -> Μήτις (1894 p. 242 (image 258) prints μητις as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+JHN 7:45: Διὰ τί -> Διατί (1894 p. 256 (image 272) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+JHN 8:43: Διὰ τί -> Διατί (1894 p. 260 (image 276) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+JHN 8:46: διὰ τί -> διατί (1894 p. 260 (image 276) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+JHN 12:5: Διὰ τί -> Διατί (1894 p. 272 (image 288) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+JHN 13:37: διὰ τί -> διατί (1894 p. 278 (image 294) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 ACT 1:4: συναλιζόμενος -> συναλιζόμενος μετ᾿ αὐτῶν
 ACT 1:24: ἕνα ὃν -> ὃν ἕνα
 ACT 3:3: λαβεῖν -> —
@@ -71,23 +106,61 @@ ACT 26:18: τοῦ ἐπιστρέψαι -> καὶ ἐπιστρέψαι
 ACT 27:3: φίλους -> τοὺς φίλους
 ACT 27:29: ἐκπέσωσιν -> ἐκπέσωμεν
 ACT 24:13: παραστῆσαί με δύνανται -> παραστῆσαι δύνανται (1894 p. 374 prints parasthsai dunantai without me (checked by the maintainer 2026-11-28), as Robinson has it; the 1881 text (parallelnewtesta00scri p. 616) omits me too, so grctr's note giving me as Scrivener's reading is wrong; without the enclitic, parasthsai has no second accent)
+ACT 11:18: Ἄρα γε -> Ἄραγε (1894 p. 333 (image 349) prints Arage as one word (read by Claude in the scan 2026-11-29, as at Mt 7:20), as Robinson)
+ACT 17:27: ἄρα γε -> ἄραγε (1894 p. 353 (image 369) prints arage as one word (our OCR; as at Mt 7:20), as Robinson)
+ACT 27:37: ἑβδομήκοντα ἕξ -> ἑβδομηκονταέξ (1894 p. 384 (image 400) prints ebdomhkontaex as one word, an acute and no breathing on the last syllable (read by Claude in the scan and our OCR 2026-11-29), as Robinson)
+ACT 27:12: εἴ πως -> εἴπως (1894 p. 382 (image 398) prints eipws as one word; Rom 11:14 and Php 3:11 keep ei pws as two, as Robinson (read by Claude in the scan and our OCR 2026-11-29), as Robinson)
+ACT 4:25: Ἵνα τί -> Ἱνατί (1894 p. 310 (image 326) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+ACT 5:3: διὰ τί -> διατί (1894 p. 311 (image 327) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+ACT 7:26: ἵνα τί -> ἱνατί (1894 p. 318 (image 334) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+ACT 27:42: μή τις -> μήτις (1894 p. 384 (image 400) prints μητις as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 ROM 16:27: ᾧ -> —
+ROM 1:10: εἴ πως -> εἴπως (1894 p. 388 (image 404) prints eipws as one word; Rom 11:14 and Php 3:11 keep ei pws as two, as Robinson (read by Claude in the scan and our OCR 2026-11-29), as Robinson)
+ROM 9:32: Διὰ τί -> Διατί (1894 p. 406 (image 422) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 1CO 14:10: αὐτῶν -> —
+1CO 10:8: εἴκοσι τρεῖς -> εἰκοσιτρεῖς (1894 p. 435 (image 451) prints eikositreis as one word (read by Claude in the scan and our OCR 2026-11-29), as Robinson)
+1CO 6:7: ἑαυτῶν. Διὰ τί -> ἑαυτῶν. Διατί (1894 p. 428 (image 444) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+1CO 6:7: ἀδικεῖσθε; Διὰ τί -> ἀδικεῖσθε; Διατί (1894 p. 428 (image 444) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+1CO 7:5: μήτι -> μή τι (1894 p. 429 (image 445) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+1CO 10:29: ἵνα τί -> ἱνατί (1894 p. 437 (image 453) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 2CO 3:1: Εἰ -> Ἢ
+2CO 1:17: μήτι -> μή τι (1894 p. 452 (image 468) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+2CO 2:7: μήπως -> μή πως (1894 p. 453 (image 469) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+2CO 5:3: εἴγε -> εἴ γε (1894 p. 457 (image 473) prints ει γε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+2CO 9:4: μήπως -> μή πως (1894 p. 463 (image 479) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+2CO 11:3: μήπως -> μή πως (1894 p. 466 (image 482) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+2CO 11:11: Διὰ τί -> Διατί (1894 p. 466 (image 482) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+2CO 11:16: μήγε -> μή γε (1894 p. 467 (image 483) prints μη γε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+2CO 12:18: μήτι -> μή τι (1894 p. 469 (image 485) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+2CO 12:20: γάρ, μήπως -> γάρ, μή πως (1894 p. 470 (image 486) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+2CO 12:20: θέλετε· μήπως -> θέλετε· μή πως (1894 p. 470 (image 486) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+2CO 13:5: μήτι -> μή τι (1894 p. 470 (image 486) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+GAL 2:2: μήπως -> μή πως (1894 p. 473 (image 489) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+GAL 3:4: Εἴγε -> Εἴ γε (1894 p. 475 (image 491) prints ει γε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+GAL 4:11: μήπως -> μή πως (1894 p. 477 (image 493) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 EPH 6:7: τῷ -> ὡς τῷ
 EPH 6:24: Ἀμήν. -> —
+EPH 3:20: ἐκπερισσοῦ -> ἐκ περισσοῦ (1894 p. 486 (image 502) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 PHP 1:30: ἴδετε -> εἴδετε
 PHP 4:12: δὲ -> καὶ
 COL 1:24: Νῦν -> Ὃς νῦν
 COL 2:13: συνεζωποίησε -> συνεζῳοποίησε
 1TH 1:9: ἔχομεν -> ἔσχομεν
+1TH 3:5: μήπως -> μή πως (1894 p. 512 (image 528) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+1TH 3:10: ἐκπερισσοῦ -> ἐκ περισσοῦ (1894 p. 512 (image 528) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+1TH 5:13: ἐκπερισσοῦ -> ἐκ περισσοῦ (1894 p. 515 (image 531) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 2TH 2:4: πάντα -> πᾶν τὸ
 2TH 3:5: ὑπομονὴν -> τὴν ὑπομονὴν
 1TI 1:2: Χριστοῦ Ἰησοῦ -> Ἰησοῦ Χριστοῦ
+PHM 1:11: ὃν ἀνέπεμψα· moved to PHM 1:12 (1894 p. 538: the line marked 12 begins soi kai emoi euchrhston, hon anepempsa; Scrivener's marginal numbers don't show which word starts verse 12, so it follows Stephanus 1550 (the maintainer's Accordance), Robinson and the KJV (checked by the maintainer 2026-11-29); grctr ends verse 11 with these words)
 HEB 6:10: ἐνεδείξασθε -> ἐνδείξασθε
 HEB 9:1: σκηνὴ -> —
 HEB 11:4: λαλεῖται -> λαλεῖ
 HEB 12:24: τὸν -> τὸ
+HEB 2:1: μήποτε -> μή ποτε (1894 p. 541 (image 557) prints μη ποτε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+HEB 3:12: μήποτε -> μή ποτε (1894 p. 543 (image 559) prints μη ποτε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+HEB 4:1: μήποτε -> μή ποτε (1894 p. 544 (image 560) prints μη ποτε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+HEB 9:17: μήποτε -> μή ποτε (1894 p. 553 (image 569) prints μη ποτε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 JAS 2:18: ἐκ -> χωρὶς
 JAS 2:24: μόνον; -> μόνον.
 JAS 4:15: ζήσωμεν -> ζήσομεν
@@ -125,12 +198,39 @@ REV 21:13: ἀπὸ -> καὶ ἀπὸ
 REV 9:7: χρυσοῖ -> χρυσῷ (1894 p. 616 prints homoioi chrusw (checked by the maintainer 2026-11-28), as Robinson has it; grctr has chrusoi)
 REV 14:2: φωνὴ ἤκουσα -> φωνὴν ἤκουσα (1894 p. 627 prints kai fwnhn hkousa (checked by the maintainer 2026-11-28), as Robinson has it; grctr has fwnh)
 REV 22:13: ἀρχὴ καὶ τὸ τέλος -> ἀρχὴ καὶ τέλος (1894 p. 646 prints to A kai to W, arch kai telos, without the article before telos (checked by the maintainer 2026-11-28), as Robinson has it; the 1881 text (parallelnewtesta00scri p. 1084) agrees, its margin giving the Revised Version's h arch kai to telos)
+REV 5:8: εἴκοσι τέσσαρες -> εἰκοσιτέσσαρες (1894 p. 611 (image 627) prints eikositessares as one word (read by Claude in the scan and our OCR 2026-11-29), as Robinson)
+REV 14:1: τεσσαράκοντα τέσσαρες -> τεσσαρακοντατέσσαρες (1894 p. 627 (image 643) prints τεssαρακοντατεssαρες as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+REV 14:3: τεσσαράκοντα τέσσαρες -> τεσσαρακοντατέσσαρες (1894 p. 627 (image 643) prints τεssαρακοντατεssαρες as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+REV 17:7: Διὰ τί -> Διατί (1894 p. 633 (image 649) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+REV 21:17: τεσσαράκοντα τεσσάρων -> τεσσαρακοντατεσσάρων (1894 p. 643 (image 659) prints τεssαρακοντατεssαρων as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 
-One word here, several in Robinson (19):
-MAT 16:17: Βαριωνᾶ = bar iwna
-MRK 6:51: ἐκπερισσοῦ = ek perissou
-MRK 14:31: ἐκπερισσοῦ = ek perissou
+One word here, several in Robinson (46):
+MAT 9:4: Ἱνατί = ina ti
+MAT 9:11: Διατί = dia ti
+MAT 9:14: Διατί = dia ti
+MAT 13:10: Διατί = dia ti
+MAT 15:2: Διατί = dia ti
+MAT 15:3: Διατί = dia ti
+MAT 17:19: Διατί = dia ti
+MAT 21:25: Διατί = dia ti
+MAT 27:46: ἱνατί = ina ti
+MRK 2:18: Διατί = dia ti
+MRK 7:5: Διατί = dia ti
+MRK 11:31: Διατί = dia ti
+LUK 5:30: Διατί = dia ti
+LUK 5:33: Διατί = dia ti
+LUK 13:7: ἱνατί = ina ti
+LUK 19:23: διατί = dia ti
+LUK 19:31: Διατί = dia ti
+LUK 20:5: Διατί = dia ti
+LUK 24:38: διατί = dia ti
+JHN 4:33: Μήτις = mh tiv
+JHN 7:45: Διατί = dia ti
+JHN 8:43: διατί = dia ti
+JHN 8:46: διατί = dia ti
 JHN 11:54: οὐκέτι = ouk eti
+JHN 12:5: Διατί = dia ti
+JHN 13:37: διατί = dia ti
 JHN 14:19: οὐκέτι = ouk eti
 JHN 14:30: οὐκέτι = ouk eti
 JHN 16:10: οὐκέτι = ouk eti
@@ -138,51 +238,62 @@ JHN 16:21: οὐκέτι = ouk eti
 JHN 16:25: οὐκέτι = ouk eti
 JHN 17:11: οὐκέτι = ouk eti
 JHN 21:6: οὐκέτι = ouk eti
-1CO 7:5: μήτι = mh ti
-2CO 1:17: μήτι = mh ti
-2CO 11:16: μήγε = mh ge
-2CO 12:18: μήτι = mh ti
-2CO 13:5: μήτι = mh ti
-EPH 3:20: ἐκπερισσοῦ = ek perissou
-1TH 3:10: ἐκπερισσοῦ = ek perissou
-1TH 5:13: ἐκπερισσοῦ = ek perissou
+ACT 4:25: Ἱνατί = ina ti
+ACT 5:3: διατί = dia ti
+ACT 7:26: ἱνατί = ina ti
+ACT 27:42: μήτις = mh tiv
+ROM 9:32: διατί = dia ti
+1CO 6:7: διατί = dia ti
+1CO 6:7: διατί = dia ti
+1CO 10:29: ἱνατί = ina ti
+2CO 11:11: διατί = dia ti
+REV 14:1: τεσσαρακοντατέσσαρες = tessarakonta tessarev
+REV 14:3: τεσσαρακοντατέσσαρες = tessarakonta tessarev
+REV 17:7: Διατί = dia ti
+REV 21:17: τεσσαρακοντατεσσάρων = tessarakonta tessarwn
 
-Left untagged (12):
-MAT 7:20: ours "ἄρα γε" | Robinson "arage"
-MAT 17:26: ours "Ἄρα γε" | Robinson "arage"
-LUK 2:37: ours "ὀγδοήκοντα τεσσάρων" | Robinson "ogdohkontatessarwn"
-JHN 6:19: ours "εἴκοσι πέντε" | Robinson "eikosipente"
-JHN 21:11: ours "πεντήκοντα τριῶν" | Robinson "penthkontatriwn"
-ACT 11:18: ours "Ἄρα γε" | Robinson "arage"
-ACT 17:27: ours "ἄρα γε" | Robinson "arage"
-ACT 27:12: ours "εἴ πως" | Robinson "eipwv"
-ACT 27:37: ours "ἑβδομήκοντα ἕξ" | Robinson "ebdomhkontaex"
-ROM 1:10: ours "εἴ πως" | Robinson "eipwv"
-1CO 10:8: ours "εἴκοσι τρεῖς" | Robinson "eikositreiv"
-REV 5:8: ours "εἴκοσι τέσσαρες" | Robinson "eikositessarev"
+One word in Robinson, several here (16):
+MRK 14:19: Μή τι = mhti
+MRK 14:19: Μή τι = mhti
+2CO 2:7: μή πως = mhpwv
+2CO 5:3: εἴ γε = eige
+2CO 9:4: μή πως = mhpwv
+2CO 11:3: μή πως = mhpwv
+2CO 12:20: μή πως = mhpwv
+2CO 12:20: μή πως = mhpwv
+GAL 2:2: μή πως = mhpwv
+GAL 3:4: εἴ γε = eige
+GAL 4:11: μή πως = mhpwv
+1TH 3:5: μή πως = mhpwv
+HEB 2:1: μή ποτε = mhpote
+HEB 3:12: μή ποτε = mhpote
+HEB 4:1: μή ποτε = mhpote
+HEB 9:17: μή ποτε = mhpote
+
+Left untagged (0):
 
 Strong's numbers where grctr and Robinson differ (grctr -> Robinson, count):
-G3588 -> G2228  354
-G3588 -> G3739  323
-G5100 -> G5101  200
-G5101 -> G5100  117
+G3588 -> G2228  348
+G3588 -> G3739  319
+G5100 -> G5101  199
 G3756 -> G3739  116
-G1519 -> G1520  101
-G1487 -> G1510  92
+G5101 -> G5100  115
+G1519 -> G1520  99
+G1487 -> G1510  91
 G1510 -> G3739  91
-G0846 -> G3778  80
+G0846 -> G3778  79
 G1722 -> G1520  65
 G3739 -> G1510  56
-G4119 -> G4183  55
-G3588 -> G1510  40
-G4219 -> G4218  29
+G4119 -> G4183  54
+G3588 -> G1510  39
 G3756 -> G3757  27
-G3397 -> G3398  22
+G4219 -> G4218  27
 G3415 -> G3403  21
-G0686 -> G0687  18
+G3397 -> G3398  21
 G3739 -> G5599  17
+G0686 -> G0687  17
 G0235 -> G0243  16
-G5224 -> G5225  16
+G5224 -> G5225  15
 G3063 -> G3062  14
 G3739 -> G3775  13
 G1537 -> G1803  11
@@ -196,18 +307,15 @@ G3765 -> G3756  7
 G1473 -> G1699  7
 G4226 -> G4225  6
 G0567 -> G0568  6
-G4055 -> G1537  5
 G1432 -> G1431  5
 G3440 -> G3441  5
 G4160 -> G4169  5
 G1520 -> G1762  5
 G1510 -> G3775  4
-G4771 -> G4674  4
 G1622 -> G1623  4
 G0091 -> G0094  4
 G3144 -> G3140  4
 G4735 -> G4736  4
-G3385 -> G3361  4
 G4118 -> G4183  3
 G3309 -> G3308  3
 G4597 -> G4674  3
@@ -215,7 +323,6 @@ G0846 -> G0847  3
 G3112 -> G3117  3
 G5368 -> G5384  3
 G2449 -> G2453  3
-G2046 -> G2054  3
 G3739 -> G0001  3
 G3739 -> G5598  3
 G4335 -> G4336  2
@@ -223,7 +330,7 @@ G5495 -> G5501  2
 G2246 -> G2243  2
 G3628 -> G3629  2
 G0471 -> G0483  2
-G1391 -> G1380  2
+G4771 -> G4674  2
 G4275 -> G4308  2
 G5438 -> G5441  2
 G5013 -> G5014  2
@@ -231,6 +338,7 @@ G0770 -> G0772  2
 G1342 -> G1344  2
 G2205 -> G2206  2
 G4706 -> G4705  2
+G2046 -> G2054  2
 G4277 -> G4302  2
 G4235 -> G4239  1
 G1080 -> G1083  1
@@ -242,6 +350,7 @@ G2067 -> G2066  1
 G4208 -> G4206  1
 G3441 -> G3438  1
 G5280 -> G5279  1
+G1391 -> G1380  1
 G0137 -> G0134  1
 G5083 -> G5084  1
 G1223 -> G2203  1
@@ -256,7 +365,6 @@ G1656 -> G1653  1
 G4719 -> G4720  1
 G5292 -> G5293  1
 G5319 -> G5321  1
-G1490 -> G3361  1
 G3064 -> G3062  1
 G4387 -> G4386  1
 G2902 -> G2904  1

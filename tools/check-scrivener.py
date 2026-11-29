@@ -13,7 +13,9 @@ its own reader. It confirms:
    capitals.tsv gives words the case Scrivener printed them with.
 2. Numbers and tags: in each chapter, the words' (Strong's numbers, tag)
    pairs appear in Robinson's Scrivener side in the same order, nothing
-   added (a word joined from two of Robinson's carries both).
+   added (a word joined from two of Robinson's carries both; in a verse
+   where corrections.yaml divides a word, the parts may repeat the tag of
+   the one Robinson word they spell).
 3. Layout: the KJV's New Testament verses, each once, in order.
 4. Locked inputs: robinson/ matches its SHA256SUMS.
 
@@ -203,10 +205,25 @@ def main():
                 expected[before] = expected[before].rstrip() + ' ' + c['text']
                 expected[c['verse']] = t[len(c['text']):].lstrip()
             continue
+        if c.get('move') == 'to_next':
+            i = sids.index(c['verse']) if t is not None else len(sids) - 1
+            after = sids[i + 1] if i + 1 < len(sids) else None
+            if after is None or after.split()[0] != c['verse'].split()[0] or not t.endswith(c['text']):
+                problem(f'move {c["verse"]} {c["text"]!r} does not apply')
+            else:
+                expected[c['verse']] = t[:-len(c['text'])].rstrip()
+                expected[after] = c['text'] + ' ' + expected[after].lstrip()
+            continue
+        if 'move' in c:
+            problem(f'unknown move {c["move"]!r} at {c["verse"]}')
+            continue
         if t is None or t.count(c['text']) != 1:
             problem(f'correction {c["verse"]} {c["text"]!r} does not apply')
         else:
             expected[c['verse']] = t.replace(c['text'], c['corr'])
+    # verses where a correction divides one word into several
+    divided = {c['verse'] for c in corrections if 'corr' in c
+               and len(re.findall(r'[^\W\d_]+', c['corr'])) > len(re.findall(r'[^\W\d_]+', c['text']))}
     # capitals.tsv: the nth word of the verse takes the case given.
     for line in (BASE / 'capitals.tsv').read_text('utf-8').split('\n'):
         if not line or line[0] == '#' or line.startswith('verse\t'):
@@ -240,10 +257,14 @@ def main():
         chapters = {}
         for sid in order:
             if sid.startswith(code + ' '):
-                chapters.setdefault(int(sid.split()[1].split(':')[0]), []).extend(tags[sid])
+                chapters.setdefault(int(sid.split()[1].split(':')[0]), []).extend((sid, s, m) for s, m in tags[sid])
         for ch, ws in chapters.items():
-            seq, i = rob.get(ch, []), 0
-            for strong, morph in ws:
+            seq, i, last = rob.get(ch, []), 0, None
+            for sid, strong, morph in ws:
+                # part of a word the 1894 divides: same tag as the part before
+                if sid in divided and last == (sid, strong, morph):
+                    tagged += 1
+                    continue
                 tagged += 1
                 nums, parts = strong.split(), morph.split('+')
                 # one of ours may be one or more of Robinson's words in a row
@@ -262,6 +283,7 @@ def main():
                 if not ok:
                     problem(f'{code} {ch}: {strong} {morph} not found in Robinson in order')
                     break
+                last = (sid, strong, morph) if span == 1 else None
     print(f'Tags: {tagged} tagged words checked against Robinson.')
     if problems:
         sys.exit(f'check-scrivener: {len(problems)} problems')

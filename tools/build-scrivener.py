@@ -33,7 +33,9 @@ What this does, verse by verse:
    A word's tag is Robinson's code; where he gives two possible parsings
    they are joined with | (Mt 26:45 V-PAI-2P|V-PAM-2P), and where one word
    here is two of his, their tags are joined with + and their numbers
-   listed in order (ouketi: G3756 G2089, PRT-N+ADV).
+   listed in order (ouketi: G3756 G2089, PRT-N+ADV); where the 1894
+   prints as two or three words one word of his (me pws), each part
+   carries his whole word's numbers and tag (G3381, CONJ).
 4. Lays the text out in the KJV's paragraphs (whole verses only), as
    Webster's was: grctr's own layout is Boyd's (verses split across poetic
    lines), not Scrivener's. grctr's 14 subscriptions to the epistles
@@ -325,6 +327,22 @@ def apply_corrections(verses, corrections, log):
             log.append(f'{c["verse"]}: {c["text"]} moved to {prev.sid} ({c["evidence"]})')
             used += 1
             continue
+        if c.get('move') == 'to_next':
+            # Words that end this verse belong to the start of the next one.
+            at = verses.index(verse)
+            if at + 1 == len(verses) or verses[at + 1].sid.split()[0] != verse.sid.split()[0]:
+                fail(f'{c["verse"]}: no verse after it in the book')
+            joined = render_items(verse.items)
+            if not joined.rstrip().endswith(c['text']):
+                fail(f'{c["verse"]}: does not end with {c["text"]!r}')
+            nxt = verses[at + 1]
+            verse.items = text_items(joined.rstrip()[:-len(c['text'])].rstrip())
+            nxt.items = text_items(c['text'] + ' ' + render_items(nxt.items).lstrip())
+            log.append(f'{c["verse"]}: {c["text"]} moved to {nxt.sid} ({c["evidence"]})')
+            used += 1
+            continue
+        if 'move' in c:
+            fail(f'{c["verse"]}: unknown move {c["move"]!r}')
         old, new = c['text'], c['corr']
         joined = render_items(verse.items)
         if joined.count(old) != 1:
@@ -404,6 +422,14 @@ def tag_chapter(verses, robinson, report):
             tags[i1] = ('', [n for k in j for n in robinson[k][1]],
                         '+'.join(robinson[k][2] for k in j), None)
             report['joined'].append(f'{ours[i1][0].sid}: {here} = {there}')
+            continue
+        if j2 - j1 == 1 and 2 <= i2 - i1 <= 3 and ''.join(a[i1:i2]) == b[j1]:
+            # Two or three words here for one of Robinson's, where the 1894
+            # divides a word he keeps whole (me pws, ek perissou): each part
+            # carries his whole word's numbers and tag.
+            for i in range(i1, i2):
+                tags[i] = robinson[j1]
+            report['split'].append(f'{ours[i1][0].sid}: {here} = {there}')
             continue
         sid = ours[i1][0].sid if i1 < len(ours) else verses[-1].sid
         report['untagged'].append(f'{sid}: ours "{here}" | Robinson "{there}"')
@@ -496,7 +522,7 @@ def main():
     capitals = load_capitals()
     capitalized = 0
     log, used = [], 0
-    report = {'joined': [], 'untagged': [], 'strong': collections.Counter()}
+    report = {'joined': [], 'split': [], 'untagged': [], 'strong': collections.Counter()}
     words = tagged = 0
     sums = []
     for code, rname in BOOKS:
@@ -532,6 +558,8 @@ def main():
     out += log
     out.append(f'\nOne word here, several in Robinson ({len(report["joined"])}):')
     out += report['joined']
+    out.append(f'\nOne word in Robinson, several here ({len(report["split"])}):')
+    out += report['split']
     out.append(f'\nLeft untagged ({len(report["untagged"])}):')
     out += report['untagged']
     out.append('\nStrong\'s numbers where grctr and Robinson differ (grctr -> Robinson, count):')

@@ -20,6 +20,11 @@ Archive's viewer also shows (its own image numbers differ).
 
 Downloaded 2026-11-28; the SHA-1s matched the Archive's.
 
+Page numbers: in `newtestamentinor00scri_jp2.zip` (and in `ocr-1894/`, named by
+image number from 0000), the printed page is the image number minus 16
+(image 0120 is p. 104; checked against the running heads). In the
+Archive's viewer, `page/104` opens the printed page.
+
 ## Capital letters (capitals.tsv)
 
 `../capitals.tsv` records where Scrivener's 1894 capitals differ from
@@ -38,3 +43,14 @@ in crops of the scan (`capitals-review/`, ignored by git) and confirmed against
 the scan by the maintainer (2026-11-29), who overturned two
 readings, both now left capital as grctr has them: 2 Th 3:17 Ὁ ἀσπασμὸς
 (p. 520) and Rev 6:3 Καὶ ὅτε (p. 613).
+
+Audit (2026-11-29). The OCR's case proved unreliable on words hyphenated
+at a line end and on short words (με, τὸ, ἡ): every row that made a word
+capital from the scan (482) was read by eye in a crop, and 162 were wrong
+and removed (the print has a small letter). Every row that made small a
+word grctr capitalizes in mid-sentence (160: names, quotations, πάσχα,
+ἐλαιῶν) was read too, and 51 were wrong and removed (names such as Ἰησοῦς
+and Πέτρος, and quotations, which Scrivener capitalizes). The remaining
+rows that make a sentence's first word small were sampled: 80 at random,
+all right. Word numbers count words after corrections.yaml, including its
+joined and divided words.

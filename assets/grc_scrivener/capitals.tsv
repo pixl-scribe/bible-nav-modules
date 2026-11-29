@@ -7,6 +7,8 @@
 # Tesseract OCR of newtestamentinor00scri, and for K/O and other short
 # letters the letter's height measured on the page); "read N" = read by
 # eye in a crop of the scan (review item N; see scans/SOURCES.md).
+# Every "capital" row and every row lowering a mid-sentence capital was
+# also checked by eye (2026-11-29); see the audit in scans/SOURCES.md.
 # The builder fails if a word is not the one given.
 verse	word	as it stands	case	evidence
 MAT 1:18	25	πνεύματος	capital	scan
@@ -63,9 +65,7 @@ MAT 4:20	0	Οἱ	small	scan
 MAT 4:21	0	Καὶ	small	scan
 MAT 4:22	0	Οἱ	small	scan
 MAT 4:24	0	Καὶ	small	scan
-MAT 4:24	28	ἐθεράπευσεν	capital	scan
 MAT 4:25	0	Καὶ	small	scan
-MAT 4:25	9	Δεκαπόλεως	small	scan
 MAT 5:12	0	Χαίρετε	small	read 7
 MAT 5:13	14	Εἰς	small	scan
 MAT 5:14	0	Ὑμεῖς	small	scan
@@ -80,7 +80,6 @@ MAT 5:29	0	Εἰ	small	scan
 MAT 5:30	0	Καὶ	small	scan
 MAT 5:31	0	Ἐρρέθη	small	scan
 MAT 5:37	0	Ἔστω	small	scan
-MAT 5:39	12	ἐπὶ	capital	scan
 MAT 5:42	0	Τῷ	small	scan
 MAT 5:44	4	Ἀγαπᾶτε	small	scan
 MAT 5:46	0	Ἐὰν	small	scan
@@ -104,7 +103,6 @@ MAT 6:14	0	Ἐὰν	small	scan
 MAT 6:17	0	Σὺ	small	scan
 MAT 6:21	0	Ὅπου	small	scan
 MAT 6:22	0	Ὁ	small	scan
-MAT 6:22	3	σώματός	capital	scan
 MAT 6:23	13	Εἰ	small	scan
 MAT 6:24	0	Οὐδεὶς	small	scan
 MAT 6:24	21	Οὐ	small	scan
@@ -115,7 +113,6 @@ MAT 6:27	0	Τίς	small	scan
 MAT 6:28	0	Καὶ	small	scan
 MAT 6:28	5	Καταμάθετε	small	scan
 MAT 6:30	0	Εἰ	small	scan
-MAT 6:30	16	ἀμφιέννυσιν	capital	scan
 MAT 6:31	0	Μὴ	small	scan
 MAT 6:32	0	Πάντα	small	scan
 MAT 6:33	0	Ζητεῖτε	small	scan
@@ -133,7 +130,7 @@ MAT 7:16	0	Ἀπὸ	small	scan
 MAT 7:17	0	Οὕτω	small	scan
 MAT 7:18	0	Οὐ	small	scan
 MAT 7:19	0	Πᾶν	small	scan
-MAT 7:20	0	Ἄρα	small	scan
+MAT 7:20	0	Ἄραγε	small	scan
 MAT 7:21	0	Οὐ	small	scan
 MAT 7:22	0	Πολλοὶ	small	scan
 MAT 7:23	0	Καὶ	small	scan
@@ -263,14 +260,12 @@ MAT 12:3	0	Ὁ	small	scan
 MAT 12:5	0	Ἢ	small	scan
 MAT 12:6	0	Λέγω	small	scan
 MAT 12:7	0	Εἰ	small	scan
-MAT 12:7	5	Ἔλεον	small	scan
 MAT 12:8	0	Κύριος	small	scan
 MAT 12:10	0	Καὶ	small	scan
 MAT 12:11	0	Ὁ	small	read 14
 MAT 12:12	0	Πόσῳ	small	scan
 MAT 12:12	5	Ὥστε	small	scan
 MAT 12:13	0	Τότε	small	scan
-MAT 12:13	4	Ἔκτεινον	small	scan
 MAT 12:13	8	Καὶ	small	scan
 MAT 12:14	0	Οἱ	small	scan
 MAT 12:15	0	Ὁ	small	scan
@@ -280,7 +275,6 @@ MAT 12:21	0	Καὶ	small	scan
 MAT 12:23	0	Καὶ	small	scan
 MAT 12:24	0	Οἱ	small	scan
 MAT 12:25	0	Εἰδὼς	small	scan
-MAT 12:25	24	σταθήσεται	capital	scan
 MAT 12:26	0	Καὶ	small	scan
 MAT 12:27	0	Καὶ	small	scan
 MAT 12:27	14	Διὰ	small	scan
@@ -315,7 +309,6 @@ MAT 12:48	12	Καὶ	small	scan
 MAT 12:49	0	Καὶ	small	scan
 MAT 12:50	0	Ὅστις	small	scan
 MAT 13:2	0	Καὶ	small	scan
-MAT 13:2	1	συνήχθησαν	capital	scan
 MAT 13:3	0	Καὶ	small	scan
 MAT 13:4	0	Καὶ	small	scan
 MAT 13:5	0	Ἄλλα	small	scan
@@ -386,7 +379,7 @@ MAT 14:30	0	Βλέπων	small	scan
 MAT 14:31	0	Εὐθέως	small	scan
 MAT 14:32	0	Καὶ	small	scan
 MAT 14:35	0	Καὶ	small	scan
-MAT 15:2	10	Οὐ	small	scan
+MAT 15:2	9	Οὐ	small	scan
 MAT 15:3	0	Ὁ	small	scan
 MAT 15:4	0	Ὁ	small	scan
 MAT 15:9	0	Μάτην	small	scan
@@ -418,7 +411,6 @@ MAT 15:37	0	Καὶ	small	scan
 MAT 15:38	0	Οἱ	small	scan
 MAT 15:39	0	Καὶ	small	scan
 MAT 16:2	0	Ὁ	small	scan
-MAT 16:2	9	πυρράζει	capital	scan
 MAT 16:3	0	Καὶ	small	scan
 MAT 16:3	9	Ὑποκριταί	small	scan
 MAT 16:4	0	Γενεὰ	small	scan
@@ -438,7 +430,6 @@ MAT 16:17	0	Καὶ	small	scan
 MAT 16:18	0	Κἀγὼ	small	scan
 MAT 16:19	0	Καὶ	small	scan
 MAT 16:20	0	Τότε	small	scan
-MAT 16:21	14	Ἱεροσόλυμα	small	scan
 MAT 16:22	0	Καὶ	small	scan
 MAT 16:23	0	Ὁ	small	scan
 MAT 16:24	0	Τότε	small	scan
@@ -470,12 +461,10 @@ MAT 17:23	8	Καὶ	small	scan
 MAT 17:25	0	Λέγει	small	scan
 MAT 17:25	2	Καὶ	small	scan
 MAT 17:25	17	Οἱ	small	scan
-MAT 17:25	19	τῆς	capital	scan
 MAT 17:25	27	Ἀπὸ	small	scan
 MAT 17:26	0	Λέγει	small	scan
 MAT 17:26	7	Ἔφη	small	scan
 MAT 17:27	0	Ἵνα	small	scan
-MAT 17:27	13	ἀναβάντα	capital	scan
 MAT 18:2	0	Καὶ	small	scan
 MAT 18:4	0	Ὅστις	small	scan
 MAT 18:5	0	Καὶ	small	scan
@@ -488,9 +477,7 @@ MAT 18:12	0	Τί	small	scan
 MAT 18:12	3	Ἐὰν	small	scan
 MAT 18:13	0	Καὶ	small	scan
 MAT 18:14	0	Οὕτως	small	scan
-MAT 18:14	14	τῶν	capital	scan
 MAT 18:15	17	Ἐάν	small	scan
-MAT 18:17	20	τελώνης	capital	scan
 MAT 18:18	0	Ἀμὴν	small	scan
 MAT 18:19	0	Πάλιν	small	scan
 MAT 18:20	0	Οὗ	small	scan
@@ -517,7 +504,6 @@ MAT 19:9	0	Λέγω	small	scan
 MAT 19:10	0	Λέγουσιν	small	scan
 MAT 19:11	0	Ὁ	small	scan
 MAT 19:12	0	Εἰσὶ	small	scan
-MAT 19:12	25	βασιλείαν	capital	scan
 MAT 19:12	28	Ὁ	small	scan
 MAT 19:14	0	Ὁ	small	scan
 MAT 19:15	0	Καὶ	small	scan
@@ -534,9 +520,7 @@ MAT 19:24	0	Πάλιν	small	scan
 MAT 19:25	0	Ἀκούσαντες	small	scan
 MAT 19:26	0	Ἐμβλέψας	small	scan
 MAT 19:27	0	Τότε	small	scan
-MAT 19:27	3	Πέτρος	small	scan
 MAT 19:28	0	Ὁ	small	read 22
-MAT 19:28	2	Ἰησοῦς	small	scan
 MAT 19:29	0	Καὶ	small	scan
 MAT 19:30	0	Πολλοὶ	small	scan
 MAT 20:1	0	Ὁμοία	small	scan
@@ -545,7 +529,6 @@ MAT 20:3	0	Καὶ	small	scan
 MAT 20:4	15	Οἱ	small	scan
 MAT 20:5	0	Πάλιν	small	scan
 MAT 20:6	0	Περὶ	small	scan
-MAT 20:6	4	ὥραν	capital	scan
 MAT 20:7	0	Λέγουσιν	small	scan
 MAT 20:7	6	Λέγει	small	scan
 MAT 20:8	0	Ὀψίας	small	read 23
@@ -566,7 +549,6 @@ MAT 20:23	0	Καὶ	small	scan
 MAT 20:24	0	Καὶ	small	scan
 MAT 20:25	0	Ὁ	small	scan
 MAT 20:26	0	Οὐχ	small	scan
-MAT 20:28	4	ἀνθρώπου	capital	scan
 MAT 20:30	0	Καὶ	small	scan
 MAT 20:31	0	Ὁ	small	read 24
 MAT 20:31	7	Οἱ	small	scan
@@ -624,9 +606,7 @@ MAT 21:43	0	Διὰ	small	scan
 MAT 21:44	0	Καὶ	small	scan
 MAT 21:45	0	Καὶ	small	scan
 MAT 21:46	0	Καὶ	small	scan
-MAT 22:3	5	καλέσαι	capital	scan
 MAT 22:4	0	Πάλιν	small	scan
-MAT 22:4	6	τοῖς	capital	scan
 MAT 22:5	0	Οἱ	small	scan
 MAT 22:7	0	Ἀκούσας	small	scan
 MAT 22:8	0	Τότε	small	scan
@@ -640,7 +620,6 @@ MAT 22:16	0	Καὶ	small	scan
 MAT 22:17	0	Εἰπὲ	small	scan
 MAT 22:17	6	Ἔξεστι	small	scan
 MAT 22:18	0	Γνοὺς	small	scan
-MAT 22:18	10	πειράζετε	capital	scan
 MAT 22:19	0	Ἐπιδείξατέ	small	scan
 MAT 22:19	6	Οἱ	small	scan
 MAT 22:20	0	Καὶ	small	scan
@@ -713,7 +692,6 @@ MAT 24:25	0	Ἰδού	small	scan
 MAT 24:26	0	Ἐὰν	small	scan
 MAT 24:27	0	Ὥσπερ	small	scan
 MAT 24:28	0	Ὅπου	small	scan
-MAT 24:28	4	τὸ	capital	scan
 MAT 24:30	0	Καὶ	small	scan
 MAT 24:31	0	Καὶ	small	scan
 MAT 24:34	0	Ἀμὴν	small	scan
@@ -766,7 +744,6 @@ MAT 25:39	0	Πότε	small	scan
 MAT 25:40	0	Καὶ	small	scan
 MAT 25:41	0	Τότε	small	scan
 MAT 25:42	0	Ἐπείνασα	small	scan
-MAT 25:43	5	με	capital	scan
 MAT 25:44	0	Τότε	small	scan
 MAT 25:45	0	Τότε	small	scan
 MAT 25:46	0	Καὶ	small	scan
@@ -780,7 +757,6 @@ MAT 26:10	11	Ἔργον	small	scan
 MAT 26:11	0	Πάντοτε	small	scan
 MAT 26:12	0	Βαλοῦσα	small	scan
 MAT 26:13	0	Ἀμὴν	small	scan
-MAT 26:14	7	Ἰούδας	small	scan
 MAT 26:15	9	Οἱ	small	scan
 MAT 26:17	18	Πάσχα	small	scan
 MAT 26:18	0	Ὁ	small	scan
@@ -797,7 +773,6 @@ MAT 26:26	0	Ἐσθιόντων	small	scan
 MAT 26:27	0	Καὶ	small	scan
 MAT 26:29	0	Λέγω	small	scan
 MAT 26:30	7	Ἐλαιῶν	small	scan
-MAT 26:31	7	σκανδαλισθήσεσθε	capital	scan
 MAT 26:32	0	Μετὰ	small	scan
 MAT 26:33	0	Ἀποκριθεὶς	small	scan
 MAT 26:34	0	Ἔφη	small	scan
@@ -805,7 +780,6 @@ MAT 26:35	0	Λέγει	small	scan
 MAT 26:35	14	Ὁμοίως	small	scan
 MAT 26:37	0	Καὶ	small	scan
 MAT 26:38	0	Τότε	small	scan
-MAT 26:38	5	ἡ	capital	scan
 MAT 26:39	0	Καὶ	small	scan
 MAT 26:40	0	Καὶ	small	scan
 MAT 26:41	0	Γρηγορεῖτε	small	scan
@@ -816,10 +790,8 @@ MAT 26:44	0	Καὶ	small	scan
 MAT 26:45	0	Τότε	small	scan
 MAT 26:45	14	Ἰδού	small	scan
 MAT 26:46	2	Ἰδού	small	scan
-MAT 26:47	23	πρεσβυτέρων	capital	scan
 MAT 26:48	0	Ὁ	small	scan
 MAT 26:49	0	Καὶ	small	scan
-MAT 26:49	4	Ἰησοῦ	small	scan
 MAT 26:50	0	Ὁ	small	read 31
 MAT 26:50	9	Τότε	small	scan
 MAT 26:51	0	Καὶ	small	scan
@@ -844,7 +816,6 @@ MAT 26:65	0	Τότε	small	scan
 MAT 26:65	15	Ἴδε	small	scan
 MAT 26:66	0	Τί	small	scan
 MAT 26:66	3	Οἱ	small	scan
-MAT 26:66	7	Ἔνοχος	small	scan
 MAT 26:67	0	Τότε	small	scan
 MAT 26:68	4	Τίς	small	scan
 MAT 26:70	0	Ὁ	small	scan
@@ -923,7 +894,6 @@ MAT 28:8	0	Καὶ	small	scan
 MAT 28:9	0	Ὡς	small	scan
 MAT 28:9	15	Αἱ	small	scan
 MAT 28:10	0	Τότε	small	scan
-MAT 28:10	8	ἀπαγγείλατε	capital	scan
 MAT 28:12	0	Καὶ	small	scan
 MAT 28:14	0	Καὶ	small	scan
 MAT 28:15	0	Οἱ	small	scan
@@ -954,7 +924,6 @@ MRK 1:24	11	Οἶδά	small	scan
 MRK 1:25	0	Καὶ	small	scan
 MRK 1:26	0	Καὶ	small	scan
 MRK 1:27	0	Καὶ	small	scan
-MRK 1:27	8	Τί	small	scan
 MRK 1:27	11	Τίς	small	scan
 MRK 1:28	0	Ἐξῆλθε	small	scan
 MRK 1:30	0	Ἡ	small	scan
@@ -1003,7 +972,6 @@ MRK 3:10	0	Πολλοὺς	small	scan
 MRK 3:11	0	Καὶ	small	scan
 MRK 3:12	0	Καὶ	small	scan
 MRK 3:14	0	Καὶ	small	scan
-MRK 3:17	1	Ἰάκωβον	small	scan
 MRK 3:17	19	Βροντῆς	small	scan
 MRK 3:21	0	Καὶ	small	scan
 MRK 3:22	0	Καὶ	small	scan
@@ -1071,7 +1039,6 @@ MRK 5:17	0	Καὶ	small	scan
 MRK 5:18	0	Καὶ	small	scan
 MRK 5:19	0	Ὁ	small	scan
 MRK 5:20	0	Καὶ	small	scan
-MRK 5:20	7	Δεκαπόλει	small	scan
 MRK 5:22	0	Καὶ	small	scan
 MRK 5:24	0	Καὶ	small	scan
 MRK 5:29	0	Καὶ	small	scan
@@ -1096,7 +1063,6 @@ MRK 6:3	0	Οὐχ	small	scan
 MRK 6:3	17	Καὶ	small	scan
 MRK 6:3	26	Καὶ	small	scan
 MRK 6:4	0	Ἔλεγε	small	scan
-MRK 6:4	19	συγγενέσι	capital	scan
 MRK 6:5	0	Καὶ	small	scan
 MRK 6:6	0	Καὶ	small	scan
 MRK 6:8	0	Καὶ	small	scan
@@ -1151,15 +1117,12 @@ MRK 7:6	0	Ὁ	small	scan
 MRK 7:7	0	Μάτην	small	scan
 MRK 7:8	0	Ἀφέντες	small	scan
 MRK 7:9	0	Καὶ	small	scan
-MRK 7:11	9	τῇ	capital	scan
 MRK 7:14	0	Καὶ	small	scan
 MRK 7:15	0	Οὐδέν	small	scan
-MRK 7:15	22	ἄνθρωπον	capital	scan
 MRK 7:16	0	Εἴ	small	scan
 MRK 7:17	0	Καὶ	small	scan
 MRK 7:18	0	Καὶ	small	scan
 MRK 7:18	8	Οὐ	small	scan
-MRK 7:18	17	ἄνθρωπον	capital	scan
 MRK 7:20	0	Ἔλεγε	small	scan
 MRK 7:21	0	Ἔσωθεν	small	scan
 MRK 7:24	10	Καὶ	small	scan
@@ -1169,7 +1132,6 @@ MRK 7:28	0	Ἡ	small	scan
 MRK 7:29	0	Καὶ	small	scan
 MRK 7:30	0	Καὶ	small	scan
 MRK 7:32	0	Καὶ	small	scan
-MRK 7:32	4	μογιλάλον	capital	scan
 MRK 7:33	0	Καὶ	small	scan
 MRK 7:35	0	Καὶ	small	scan
 MRK 7:36	0	Καὶ	small	scan
@@ -1200,10 +1162,8 @@ MRK 8:21	0	Καὶ	small	scan
 MRK 8:22	4	Καὶ	small	scan
 MRK 8:23	0	Καὶ	small	scan
 MRK 8:24	0	Καὶ	small	scan
-MRK 8:24	5	ἀνθρώπους	capital	scan
 MRK 8:25	0	Εἶτα	small	scan
 MRK 8:25	13	Καὶ	small	scan
-MRK 8:25	16	ἐνέβλεψε	capital	scan
 MRK 8:26	0	Καὶ	small	scan
 MRK 8:28	0	Οἱ	small	scan
 MRK 8:28	5	βαπτιστήν	capital	scan
@@ -1218,7 +1178,6 @@ MRK 8:35	0	Ὃς	small	scan
 MRK 8:36	0	Τί	small	scan
 MRK 8:37	0	Ἢ	small	scan
 MRK 8:38	0	Ὃς	small	scan
-MRK 8:38	13	τῇ	capital	scan
 MRK 9:1	0	Καὶ	small	scan
 MRK 9:2	24	Καὶ	small	scan
 MRK 9:4	0	Καὶ	small	scan
@@ -1245,7 +1204,6 @@ MRK 9:23	0	Ὁ	small	scan
 MRK 9:23	5	Τὸ	small	scan
 MRK 9:23	6	εἰ	capital	scan
 MRK 9:24	0	Καὶ	small	scan
-MRK 9:24	4	πατὴρ	capital	scan
 MRK 9:25	0	Ἰδὼν	small	scan
 MRK 9:26	0	Καὶ	small	scan
 MRK 9:27	0	Ὁ	small	scan
@@ -1256,7 +1214,6 @@ MRK 9:32	0	Οἱ	small	scan
 MRK 9:34	0	Οἱ	small	scan
 MRK 9:35	0	Καὶ	small	scan
 MRK 9:36	0	Καὶ	small	scan
-MRK 9:38	6	Διδάσκαλε	small	scan
 MRK 9:39	0	Ὁ	small	scan
 MRK 9:40	0	Ὃς	small	scan
 MRK 9:41	0	Ὃς	small	scan
@@ -1264,7 +1221,6 @@ MRK 9:42	0	Καὶ	small	scan
 MRK 9:43	0	Καὶ	small	scan
 MRK 9:45	0	Καὶ	small	scan
 MRK 9:47	0	Καὶ	small	scan
-MRK 9:47	5	σκανδαλίζῃ	capital	scan
 MRK 9:49	0	Πᾶς	small	scan
 MRK 9:50	0	Καλὸν	small	scan
 MRK 9:50	13	Ἔχετε	small	scan
@@ -1286,7 +1242,6 @@ MRK 10:19	0	Τὰς	small	scan
 MRK 10:20	0	Ὁ	small	scan
 MRK 10:21	0	Ὁ	small	scan
 MRK 10:22	0	Ὁ	small	scan
-MRK 10:23	6	μαθηταῖς	capital	scan
 MRK 10:24	0	Οἱ	small	scan
 MRK 10:24	8	Ὁ	small	scan
 MRK 10:25	0	Εὐκοπώτερόν	small	scan
@@ -1294,7 +1249,6 @@ MRK 10:26	0	Οἱ	small	scan
 MRK 10:27	0	Ἐμβλέψας	small	scan
 MRK 10:28	0	Καὶ	small	scan
 MRK 10:29	0	Ἀποκριθεὶς	small	scan
-MRK 10:29	21	ἢ	capital	scan
 MRK 10:31	0	Πολλοὶ	small	scan
 MRK 10:32	19	Καὶ	small	scan
 MRK 10:36	0	Ὁ	small	scan
@@ -1437,7 +1391,7 @@ MRK 14:16	0	Καὶ	small	scan
 MRK 14:16	18	Πάσχα	small	scan
 MRK 14:18	0	Καὶ	small	scan
 MRK 14:19	0	Οἱ	small	read 52
-MRK 14:19	12	Καὶ	small	scan
+MRK 14:19	13	Καὶ	small	scan
 MRK 14:20	0	Ὁ	small	scan
 MRK 14:21	0	Ὁ	small	scan
 MRK 14:23	0	Καὶ	small	scan
@@ -1448,7 +1402,7 @@ MRK 14:28	0	Ἀλλὰ	small	scan
 MRK 14:29	0	Ὁ	small	scan
 MRK 14:30	0	Καὶ	small	scan
 MRK 14:31	0	Ὁ	small	scan
-MRK 14:31	14	Ὡσαύτως	small	scan
+MRK 14:31	15	Ὡσαύτως	small	scan
 MRK 14:33	0	Καὶ	small	scan
 MRK 14:34	0	Καὶ	small	scan
 MRK 14:35	0	Καὶ	small	scan
@@ -1557,7 +1511,6 @@ MRK 16:17	0	Σημεῖα	small	scan
 MRK 16:20	0	Ἐκεῖνοι	small	scan
 LUK 1:6	0	Ἦσαν	small	scan
 LUK 1:7	0	Καὶ	small	scan
-LUK 1:7	7	Ἐλισάβετ	small	scan
 LUK 1:10	0	Καὶ	small	scan
 LUK 1:11	0	Ὤφθη	small	scan
 LUK 1:12	0	Καὶ	small	scan
@@ -1578,7 +1531,6 @@ LUK 1:28	0	Καὶ	small	scan
 LUK 1:29	0	Ἡ	small	scan
 LUK 1:30	0	Καὶ	small	scan
 LUK 1:31	0	Καὶ	small	scan
-LUK 1:31	2	συλλήψῃ	capital	scan
 LUK 1:32	0	Οὗτος	small	scan
 LUK 1:34	0	Εἶπε	small	scan
 LUK 1:35	0	Καὶ	small	scan
@@ -1645,7 +1597,6 @@ LUK 2:38	0	Καὶ	small	scan
 LUK 2:39	0	Καὶ	small	scan
 LUK 2:41	12	Πάσχα	small	scan
 LUK 2:42	0	Καὶ	small	scan
-LUK 2:43	9	Ἰησοῦς	small	scan
 LUK 2:46	0	Καὶ	small	scan
 LUK 2:47	0	Ἐξίσταντο	small	scan
 LUK 2:48	0	Καὶ	small	read 62
@@ -1686,7 +1637,6 @@ LUK 4:14	8	πνεύματος	capital	scan
 LUK 4:15	0	Καὶ	small	scan
 LUK 4:17	0	Καὶ	small	scan
 LUK 4:17	7	Καὶ	small	scan
-LUK 4:19	0	κηρύξαι	capital	scan
 LUK 4:20	0	Καὶ	small	scan
 LUK 4:21	0	Ἤρξατο	small	scan
 LUK 4:22	0	Καὶ	small	scan
@@ -1723,7 +1673,6 @@ LUK 5:14	0	Καὶ	small	scan
 LUK 5:15	0	Διήρχετο	small	scan
 LUK 5:16	0	Αὐτὸς	small	scan
 LUK 5:18	0	Καὶ	small	scan
-LUK 5:18	9	παραλελυμένος	capital	scan
 LUK 5:20	0	Καὶ	small	scan
 LUK 5:21	0	Καὶ	small	scan
 LUK 5:21	15	Τίς	small	scan
@@ -1751,13 +1700,11 @@ LUK 6:7	0	Παρετήρουν	small	scan
 LUK 6:8	0	Αὐτὸς	small	scan
 LUK 6:8	21	Ὁ	small	scan
 LUK 6:9	0	Εἶπεν	small	scan
-LUK 6:9	12	ἀγαθοποιῆσαι	capital	scan
 LUK 6:9	15	Ψυχὴν	small	read 66
 LUK 6:10	0	Καὶ	small	scan
 LUK 6:10	11	Ὁ	small	scan
 LUK 6:11	0	Αὐτοὶ	small	scan
 LUK 6:13	0	Καὶ	small	scan
-LUK 6:15	10	καλούμενον	capital	scan
 LUK 6:17	0	Καὶ	small	scan
 LUK 6:19	0	Καὶ	small	scan
 LUK 6:21	0	Μακάριοι	small	scan
@@ -1801,7 +1748,6 @@ LUK 7:9	0	Ἀκούσας	small	scan
 LUK 7:10	0	Καὶ	small	scan
 LUK 7:11	0	Καὶ	small	scan
 LUK 7:12	0	Ὡς	small	scan
-LUK 7:12	21	ὄχλος	capital	scan
 LUK 7:13	0	Καὶ	small	scan
 LUK 7:14	0	Καὶ	small	scan
 LUK 7:14	9	Καὶ	small	scan
@@ -1841,7 +1787,6 @@ LUK 7:43	11	Ὁ	small	read 70
 LUK 7:44	0	Καὶ	small	scan
 LUK 7:44	12	Εἰσῆλθόν	small	scan
 LUK 7:45	0	Φίλημά	small	read 71
-LUK 7:45	11	καταφιλοῦσά	capital	scan
 LUK 7:46	0	Ἐλαίῳ	small	scan
 LUK 7:47	0	Οὗ	small	scan
 LUK 7:48	0	Εἶπε	small	scan
@@ -1858,7 +1803,6 @@ LUK 8:11	5	Ὁ	small	scan
 LUK 8:12	0	Οἱ	small	scan
 LUK 8:13	0	Οἱ	small	scan
 LUK 8:14	0	Τὸ	small	scan
-LUK 8:14	23	τελεσφοροῦσι	capital	scan
 LUK 8:15	0	Τὸ	small	scan
 LUK 8:17	0	Οὐ	small	scan
 LUK 8:18	0	Βλέπετε	small	scan
@@ -1938,7 +1882,6 @@ LUK 9:34	0	Ταῦτα	small	scan
 LUK 9:35	0	Καὶ	small	scan
 LUK 9:36	0	Καὶ	small	scan
 LUK 9:36	10	Καὶ	small	scan
-LUK 9:37	14	πολύς	capital	scan
 LUK 9:38	0	Καὶ	small	scan
 LUK 9:40	0	Καὶ	small	scan
 LUK 9:41	0	Ἀποκριθεὶς	small	scan
@@ -1947,7 +1890,6 @@ LUK 9:42	0	Ἔτι	small	scan
 LUK 9:43	0	Ἐξεπλήσσοντο	small	scan
 LUK 9:45	0	Οἱ	small	scan
 LUK 9:47	0	Ὁ	small	scan
-LUK 9:48	23	με	capital	scan
 LUK 9:50	0	Καὶ	small	scan
 LUK 9:53	0	Καὶ	small	scan
 LUK 9:54	0	Ἰδόντες	small	scan
@@ -1967,7 +1909,6 @@ LUK 10:6	0	Καὶ	small	read 80
 LUK 10:7	0	Ἐν	small	scan
 LUK 10:7	20	Μὴ	small	scan
 LUK 10:8	0	Καὶ	small	scan
-LUK 10:9	9	Ἤγγικεν	small	scan
 LUK 10:10	0	Εἰς	small	read 81
 LUK 10:12	0	Λέγω	small	scan
 LUK 10:13	0	Οὐαί	small	scan
@@ -2003,8 +1944,6 @@ LUK 11:2	20	Γενηθήτω	small	scan
 LUK 11:3	0	Τὸν	small	scan
 LUK 11:4	0	Καὶ	small	scan
 LUK 11:4	13	Καὶ	small	scan
-LUK 11:7	13	τὰ	capital	scan
-LUK 11:7	19	τὴν	capital	scan
 LUK 11:8	0	Λέγω	small	scan
 LUK 11:9	0	Κἀγὼ	small	read 84
 LUK 11:9	3	αἰτεῖτε	capital	scan
@@ -2060,7 +1999,6 @@ LUK 12:10	0	Καὶ	small	scan
 LUK 12:10	16	ἅγιον	capital	scan
 LUK 12:10	17	πνεῦμα	capital	scan
 LUK 12:11	0	Ὅταν	small	scan
-LUK 12:11	2	προσφέρωσιν	capital	scan
 LUK 12:12	2	ἅγιον	capital	scan
 LUK 12:12	3	πνεῦμα	capital	scan
 LUK 12:14	0	Ὁ	small	scan
@@ -2127,7 +2065,6 @@ LUK 13:28	0	Ἐκεῖ	small	scan
 LUK 13:29	0	Καὶ	small	scan
 LUK 13:30	0	Καὶ	small	scan
 LUK 13:32	0	Καὶ	small	scan
-LUK 13:32	9	ἐκβάλλω	capital	scan
 LUK 13:33	0	Πλὴν	small	scan
 LUK 13:35	0	Ἰδού	small	scan
 LUK 13:35	7	Ἀμὴν	small	scan
@@ -2171,7 +2108,6 @@ LUK 15:13	0	Καὶ	small	scan
 LUK 15:14	0	Δαπανήσαντος	small	scan
 LUK 15:15	0	Καὶ	small	scan
 LUK 15:16	0	Καὶ	small	scan
-LUK 15:16	14	οὐδεὶς	capital	scan
 LUK 15:17	0	Εἰς	small	scan
 LUK 15:20	0	Καὶ	small	scan
 LUK 15:20	7	Ἔτι	small	scan
@@ -2235,23 +2171,18 @@ LUK 17:17	0	Ἀποκριθεὶς	small	scan
 LUK 17:17	9	Οἱ	small	scan
 LUK 17:18	0	Οὐχ	small	scan
 LUK 17:19	0	Καὶ	small	scan
-LUK 17:20	6	ἔρχεται	capital	scan
 LUK 17:21	5	Ἰδοὺ	small	scan
 LUK 17:21	7	Ἰδοὺ	small	scan
-LUK 17:22	15	ἀνθρώπου	capital	scan
 LUK 17:23	0	Καὶ	small	scan
 LUK 17:23	6	Ἰδοὺ	small	scan
 LUK 17:24	0	Ὥσπερ	small	scan
 LUK 17:25	0	Πρῶτον	small	scan
-LUK 17:25	5	παθεῖν	capital	scan
 LUK 17:26	0	Καὶ	small	scan
 LUK 17:27	0	Ἤσθιον	small	scan
 LUK 17:28	0	Ὁμοίως	small	scan
 LUK 17:31	0	Ἐν	small	scan
 LUK 17:32	0	Μνημονεύετε	small	scan
-LUK 17:32	3	Λώτ	small	scan
 LUK 17:33	0	Ὃς	small	scan
-LUK 17:33	3	τὴν	capital	scan
 LUK 17:34	0	Λέγω	small	scan
 LUK 17:35	0	Δύο	small	scan
 LUK 17:36	0	Δύο	small	scan
@@ -2273,13 +2204,11 @@ LUK 18:19	9	Οὐδεὶς	small	scan
 LUK 18:20	0	Τὰς	small	scan
 LUK 18:21	0	Ὁ	small	scan
 LUK 18:22	0	Ἀκούσας	small	scan
-LUK 18:22	4	Ἰησοῦς	small	scan
 LUK 18:23	0	Ὁ	small	scan
 LUK 18:24	0	Ἰδὼν	small	scan
 LUK 18:25	0	Εὐκοπώτερον	small	scan
 LUK 18:26	0	Εἶπον	small	scan
 LUK 18:27	0	Ὁ	small	scan
-LUK 18:27	6	ἀνθρώποις	capital	scan
 LUK 18:28	0	Εἶπε	small	scan
 LUK 18:29	0	Ὁ	small	scan
 LUK 18:32	0	Παραδοθήσεται	small	scan
@@ -2300,7 +2229,6 @@ LUK 19:7	0	Καὶ	small	scan
 LUK 19:8	0	Σταθεὶς	small	scan
 LUK 19:9	0	Εἶπε	small	scan
 LUK 19:10	0	Ἦλθε	small	scan
-LUK 19:11	3	ταῦτα	capital	scan
 LUK 19:12	0	Εἶπεν	small	scan
 LUK 19:13	0	Καλέσας	small	scan
 LUK 19:14	0	Οἱ	small	scan
@@ -2316,7 +2244,6 @@ LUK 19:25	0	Καὶ	small	scan
 LUK 19:26	0	Λέγω	small	scan
 LUK 19:27	0	Πλὴν	small	scan
 LUK 19:29	13	Ἐλαιῶν	small	scan
-LUK 19:30	16	ἀνθρώπων	capital	scan
 LUK 19:31	0	Καὶ	small	scan
 LUK 19:32	0	Ἀπελθόντες	small	scan
 LUK 19:33	0	Λυόντων	small	scan
@@ -2340,7 +2267,6 @@ LUK 20:13	0	Εἶπε	small	scan
 LUK 20:13	8	Πέμψω	small	scan
 LUK 20:14	0	Ἰδόντες	small	scan
 LUK 20:15	0	Καὶ	small	scan
-LUK 20:15	1	ἐκβαλόντες	capital	scan
 LUK 20:15	7	Τί	small	scan
 LUK 20:16	0	Ἐλεύσεται	small	scan
 LUK 20:16	11	Ἀκούσαντες	small	scan
@@ -2378,7 +2304,6 @@ LUK 21:17	0	Καὶ	small	scan
 LUK 21:18	0	Καὶ	small	scan
 LUK 21:19	0	Ἐν	small	scan
 LUK 21:21	0	Τότε	small	scan
-LUK 21:21	3	τῇ	capital	scan
 LUK 21:22	0	Ὅτι	small	scan
 LUK 21:23	0	Οὐαὶ	small	scan
 LUK 21:24	0	Καὶ	small	scan
@@ -2407,7 +2332,6 @@ LUK 22:12	0	Κἀκεῖνος	small	scan
 LUK 22:13	9	Πάσχα	small	scan
 LUK 22:15	0	Καὶ	small	scan
 LUK 22:15	8	Πάσχα	small	scan
-LUK 22:16	12	πληρωθῇ	capital	scan
 LUK 22:17	0	Καὶ	small	scan
 LUK 22:19	0	Καὶ	small	scan
 LUK 22:20	0	Ὡσαύτως	small	scan
@@ -2424,7 +2348,6 @@ LUK 22:30	10	Βασιλείᾳ	small	scan
 LUK 22:31	0	Εἶπε	small	scan
 LUK 22:33	0	Ὁ	small	scan
 LUK 22:34	0	Ὁ	small	scan
-LUK 22:34	5	Πέτρε	small	scan
 LUK 22:35	15	Οἱ	small	scan
 LUK 22:36	0	Εἶπεν	small	scan
 LUK 22:37	0	Λέγω	small	scan
@@ -2447,7 +2370,6 @@ LUK 22:52	0	Εἶπε	small	scan
 LUK 22:53	0	Καθ	small	scan
 LUK 22:53	15	Ἀλλ	small	scan
 LUK 22:55	0	Ἁψάντων	small	scan
-LUK 22:55	12	Πέτρος	small	scan
 LUK 22:56	0	Ἰδοῦσα	small	scan
 LUK 22:57	0	Ὁ	small	scan
 LUK 22:58	0	Καὶ	small	read 95
@@ -2497,17 +2419,14 @@ LUK 23:35	0	Καὶ	small	scan
 LUK 23:35	5	Ἐξεμυκτήριζον	small	scan
 LUK 23:36	0	Ἐνέπαιζον	small	scan
 LUK 23:38	0	Ἦν	small	scan
-LUK 23:38	12	Ἑβραϊκοῖς	small	scan
 LUK 23:40	0	Ἀποκριθεὶς	small	scan
 LUK 23:41	0	Καὶ	small	scan
-LUK 23:41	8	ἀπολαμβάνομεν	capital	scan
 LUK 23:42	0	Καὶ	small	scan
 LUK 23:43	0	Καὶ	small	scan
 LUK 23:45	0	Καὶ	small	scan
 LUK 23:46	0	Καὶ	small	scan
 LUK 23:47	0	Ἰδὼν	small	scan
 LUK 23:48	0	Καὶ	small	scan
-LUK 23:48	10	τὰ	capital	scan
 LUK 23:49	0	Εἱστήκεισαν	small	scan
 LUK 23:53	0	Καὶ	small	scan
 LUK 23:54	0	Καὶ	small	scan
@@ -2517,7 +2436,6 @@ LUK 24:1	0	Τῇ	small	scan
 LUK 24:2	0	Εὗρον	small	scan
 LUK 24:3	0	Καὶ	small	scan
 LUK 24:4	0	Καὶ	small	scan
-LUK 24:5	6	τὸ	capital	scan
 LUK 24:6	0	Οὐκ	small	scan
 LUK 24:8	0	Καὶ	small	scan
 LUK 24:10	0	Ἦσαν	small	scan
@@ -2527,7 +2445,6 @@ LUK 24:14	0	Καὶ	small	scan
 LUK 24:15	0	Καὶ	small	scan
 LUK 24:16	0	Οἱ	small	scan
 LUK 24:17	0	Εἶπε	small	scan
-LUK 24:17	11	ἀλλήλους	capital	scan
 LUK 24:18	0	Ἀποκριθεὶς	small	scan
 LUK 24:19	0	Καὶ	small	scan
 LUK 24:19	4	Οἱ	small	scan
@@ -2583,9 +2500,7 @@ JHN 1:24	0	Καὶ	small	scan
 JHN 1:25	0	Καὶ	small	scan
 JHN 1:26	0	Ἀπεκρίθη	small	scan
 JHN 1:27	0	Αὐτός	small	scan
-JHN 1:27	5	ἐρχόμενος	capital	scan
 JHN 1:28	0	Ταῦτα	small	scan
-JHN 1:29	15	τοῦ	capital	scan
 JHN 1:30	0	Οὗτός	small	scan
 JHN 1:31	0	Κἀγὼ	small	scan
 JHN 1:32	0	Καὶ	small	scan
@@ -2606,7 +2521,6 @@ JHN 1:44	0	Ἦν	small	scan
 JHN 1:45	0	Εὑρίσκει	small	scan
 JHN 1:46	0	Καὶ	small	scan
 JHN 1:46	10	Λέγει	small	scan
-JHN 1:46	13	Ἔρχου	small	scan
 JHN 1:47	0	Εἶδεν	small	scan
 JHN 1:48	0	Λέγει	small	scan
 JHN 1:48	6	Ἀπεκρίθη	small	scan
@@ -2623,13 +2537,11 @@ JHN 2:6	0	Ἦσαν	small	scan
 JHN 2:7	0	Λέγει	small	scan
 JHN 2:7	8	Καὶ	small	scan
 JHN 2:8	0	Καὶ	small	scan
-JHN 2:8	3	Ἀντλήσατε	small	scan
 JHN 2:8	9	Καὶ	small	scan
 JHN 2:9	0	Ὡς	small	scan
 JHN 2:11	0	Ταύτην	small	scan
 JHN 2:13	4	Πάσχα	small	scan
 JHN 2:14	0	Καὶ	small	scan
-JHN 2:14	11	περιστεράς	capital	scan
 JHN 2:15	0	Καὶ	small	scan
 JHN 2:17	0	Ἐμνήσθησαν	small	scan
 JHN 2:18	0	Ἀπεκρίθησαν	small	scan
@@ -2639,7 +2551,6 @@ JHN 2:21	0	Ἐκεῖνος	small	scan
 JHN 2:22	0	Ὅτε	small	scan
 JHN 2:23	7	Πάσχα	small	scan
 JHN 2:24	0	Αὐτὸς	small	scan
-JHN 2:25	18	ἀνθρώπῳ	capital	scan
 JHN 3:3	0	Ἀπεκρίθη	small	scan
 JHN 3:4	0	Λέγει	small	scan
 JHN 3:4	11	Μὴ	small	scan
@@ -2682,35 +2593,28 @@ JHN 4:7	0	Ἔρχεται	small	scan
 JHN 4:8	0	Οἱ	small	scan
 JHN 4:9	0	Λέγει	small	scan
 JHN 4:9	18	Οὐ	small	read 103
-JHN 4:9	20	συγχρῶνται	capital	scan
 JHN 4:10	0	Ἀπεκρίθη	small	scan
 JHN 4:11	0	Λέγει	small	scan
 JHN 4:12	0	Μὴ	small	scan
 JHN 4:13	0	Ἀπεκρίθη	small	scan
-JHN 4:13	2	Ἰησοῦς	small	scan
 JHN 4:15	0	Λέγει	small	scan
 JHN 4:16	0	Λέγει	small	scan
 JHN 4:17	0	Ἀπεκρίθη	small	scan
 JHN 4:17	8	Λέγει	small	scan
 JHN 4:19	0	Λέγει	small	scan
 JHN 4:20	0	Οἱ	small	scan
-JHN 4:20	13	Ἱεροσολύμοις	small	scan
 JHN 4:21	0	Λέγει	small	scan
 JHN 4:22	0	Ὑμεῖς	small	scan
 JHN 4:23	0	Ἀλλ	small	scan
 JHN 4:25	0	Λέγει	small	read 104
 JHN 4:26	0	Λέγει	small	scan
 JHN 4:28	0	Ἀφῆκεν	small	scan
-JHN 4:29	2	ἄνθρωπον	capital	scan
 JHN 4:30	0	Ἐξῆλθον	small	scan
 JHN 4:31	0	Ἐν	small	scan
 JHN 4:32	0	Ὁ	small	scan
-JHN 4:32	4	Ἐγὼ	small	scan
 JHN 4:33	0	Ἔλεγον	small	scan
-JHN 4:33	7	τις	capital	scan
 JHN 4:34	0	Λέγει	small	scan
 JHN 4:35	0	Οὐχ	small	read 106
-JHN 4:35	4	Ἔτι	small	scan
 JHN 4:35	11	Ἰδού	small	scan
 JHN 4:35	14	ἐπάρατε	capital	scan
 JHN 4:36	0	Καὶ	small	scan
@@ -2719,7 +2623,6 @@ JHN 4:37	8	Ἄλλος	small	scan
 JHN 4:38	0	Ἐγὼ	small	scan
 JHN 4:40	0	Ὡς	small	scan
 JHN 4:41	0	Καὶ	small	scan
-JHN 4:42	0	τῇ	capital	scan
 JHN 4:44	0	Αὐτὸς	small	scan
 JHN 4:45	0	Ὅτε	small	scan
 JHN 4:46	15	Καὶ	small	scan
@@ -2739,8 +2642,6 @@ JHN 5:5	0	Ἦν	small	scan
 JHN 5:6	0	Τοῦτον	small	scan
 JHN 5:7	0	Ἀπεκρίθη	small	scan
 JHN 5:8	0	Λέγει	small	scan
-JHN 5:8	4	Ἔγειραι	small	scan
-JHN 5:8	7	κράββατόν	capital	scan
 JHN 5:9	0	Καὶ	small	scan
 JHN 5:10	0	Ἔλεγον	small	scan
 JHN 5:11	0	Ἀπεκρίθη	small	scan
@@ -2790,7 +2691,6 @@ JHN 6:11	0	Ἔλαβε	small	scan
 JHN 6:12	0	Ὡς	small	scan
 JHN 6:13	0	Συνήγαγον	small	scan
 JHN 6:14	0	Οἱ	small	scan
-JHN 6:14	15	προφήτης	capital	scan
 JHN 6:17	11	Καὶ	small	scan
 JHN 6:18	0	Ἥ	small	scan
 JHN 6:19	0	Ἐληλακότες	small	scan
@@ -2852,7 +2752,6 @@ JHN 7:4	0	Οὐδεὶς	small	scan
 JHN 7:4	12	Εἰ	small	scan
 JHN 7:5	0	Οὐδὲ	small	scan
 JHN 7:6	0	Λέγει	small	scan
-JHN 7:6	5	Ὁ	small	scan
 JHN 7:7	0	Οὐ	small	read 108
 JHN 7:8	0	Ὑμεῖς	small	read 109
 JHN 7:9	0	Ταῦτα	small	scan
@@ -2861,7 +2760,6 @@ JHN 7:12	0	Καὶ	small	scan
 JHN 7:13	0	Οὐδεὶς	small	scan
 JHN 7:15	0	Καὶ	small	scan
 JHN 7:16	0	Ἀπεκρίθη	small	scan
-JHN 7:16	15	με	capital	scan
 JHN 7:17	0	Ἐάν	small	scan
 JHN 7:18	0	Ὁ	small	scan
 JHN 7:19	0	Οὐ	small	scan
@@ -2876,14 +2774,12 @@ JHN 7:26	0	Καὶ	small	scan
 JHN 7:26	8	Μήποτε	small	scan
 JHN 7:27	0	Ἀλλὰ	small	scan
 JHN 7:28	0	Ἔκραξεν	small	scan
-JHN 7:28	26	με	capital	scan
 JHN 7:29	0	Ἐγὼ	small	scan
 JHN 7:30	0	Ἐζήτουν	small	scan
 JHN 7:30	4	Καὶ	small	scan
 JHN 7:31	0	Πολλοὶ	small	scan
 JHN 7:32	0	Ἤκουσαν	small	scan
 JHN 7:33	0	Εἶπεν	small	scan
-JHN 7:33	5	Ἔτι	small	scan
 JHN 7:34	0	Ζητήσετέ	small	scan
 JHN 7:35	0	Εἶπον	small	scan
 JHN 7:35	15	Μὴ	small	scan
@@ -2914,7 +2810,6 @@ JHN 8:6	9	Ὁ	small	scan
 JHN 8:7	0	Ὡς	small	scan
 JHN 8:8	0	Καὶ	small	scan
 JHN 8:9	0	Οἱ	small	scan
-JHN 8:9	20	κατελείφθη	capital	scan
 JHN 8:10	0	Ἀνακύψας	small	scan
 JHN 8:10	20	Οὐδείς	small	scan
 JHN 8:11	0	Ἡ	small	scan
@@ -2924,7 +2819,6 @@ JHN 8:14	0	Ἀπεκρίθη	small	scan
 JHN 8:15	0	Ὑμεῖς	small	scan
 JHN 8:16	0	Καὶ	small	scan
 JHN 8:17	0	Καὶ	small	scan
-JHN 8:17	13	ἀληθής	capital	scan
 JHN 8:18	0	Ἐγώ	small	scan
 JHN 8:19	0	Ἔλεγον	small	scan
 JHN 8:19	8	Ἀπεκρίθη	small	scan
@@ -2950,10 +2844,9 @@ JHN 8:40	0	Νῦν	small	scan
 JHN 8:41	0	Ὑμεῖς	small	scan
 JHN 8:41	7	Εἶπον	small	scan
 JHN 8:42	0	Εἶπεν	small	scan
-JHN 8:43	0	Διὰ	small	scan
-JHN 8:43	8	Ὅτι	small	scan
+JHN 8:43	0	Διατί	small	scan
+JHN 8:43	7	Ὅτι	small	scan
 JHN 8:44	0	Ὑμεῖς	small	scan
-JHN 8:44	1	ἐκ	capital	scan
 JHN 8:44	14	Ἐκεῖνος	small	scan
 JHN 8:44	31	Ὅταν	small	scan
 JHN 8:45	0	Ἐγὼ	small	scan
@@ -3018,7 +2911,6 @@ JHN 9:36	0	Ἀπεκρίθη	small	scan
 JHN 9:37	0	Εἶπε	small	scan
 JHN 9:38	0	Ὁ	small	scan
 JHN 9:39	0	Καὶ	small	scan
-JHN 9:39	3	Ἰησοῦς	small	scan
 JHN 9:40	0	Καὶ	small	scan
 JHN 9:41	0	Εἶπεν	small	scan
 JHN 10:2	0	Ὁ	small	scan
@@ -3073,7 +2965,6 @@ JHN 11:11	0	Ταῦτα	small	scan
 JHN 11:12	0	Εἶπον	small	scan
 JHN 11:13	0	Εἰρήκει	small	scan
 JHN 11:14	0	Τότε	small	scan
-JHN 11:14	6	παρρησίᾳ	capital	scan
 JHN 11:15	0	Καὶ	small	scan
 JHN 11:16	0	Εἶπεν	small	scan
 JHN 11:18	0	Ἦν	small	scan
@@ -3110,7 +3001,6 @@ JHN 11:47	12	Ὅτι	small	scan
 JHN 11:48	0	Ἐὰν	small	scan
 JHN 11:49	0	Εἷς	small	scan
 JHN 11:51	0	Τοῦτο	small	scan
-JHN 11:51	16	Ἰησοῦς	small	scan
 JHN 11:53	0	Ἀπ	small	scan
 JHN 11:55	0	Ἦν	small	scan
 JHN 11:55	4	Πάσχα	small	scan
@@ -3126,7 +3016,6 @@ JHN 12:6	0	Εἶπε	small	scan
 JHN 12:7	0	Εἶπεν	small	scan
 JHN 12:8	0	Τοὺς	small	scan
 JHN 12:10	0	Ἐβουλεύσαντο	small	scan
-JHN 12:12	15	Ἱεροσόλυμα	small	scan
 JHN 12:14	0	Εὑρὼν	small	scan
 JHN 12:16	0	Ταῦτα	small	scan
 JHN 12:17	0	Ἐμαρτύρει	small	scan
@@ -3166,7 +3055,6 @@ JHN 12:50	0	Καὶ	small	scan
 JHN 13:1	5	Πάσχα	small	scan
 JHN 13:2	0	Καὶ	small	scan
 JHN 13:5	0	Εἶτα	small	scan
-JHN 13:5	14	ἐκμάσσειν	capital	scan
 JHN 13:6	0	Ἔρχεται	small	scan
 JHN 13:7	0	Ἀπεκρίθη	small	scan
 JHN 13:8	0	Λέγει	small	scan
@@ -3200,10 +3088,9 @@ JHN 13:34	0	Ἐντολὴν	small	scan
 JHN 13:35	0	Ἐν	small	scan
 JHN 13:36	7	Ἀπεκρίθη	small	scan
 JHN 13:37	0	Λέγει	small	scan
-JHN 13:37	12	Τὴν	small	scan
+JHN 13:37	11	Τὴν	small	scan
 JHN 13:38	0	Ἀπεκρίθη	small	scan
 JHN 13:38	10	Ἀμὴν	small	scan
-JHN 13:38	21	με	capital	scan
 JHN 14:2	0	Ἐν	small	scan
 JHN 14:2	15	Πορεύομαι	small	scan
 JHN 14:3	0	Καὶ	small	scan
@@ -3217,7 +3104,6 @@ JHN 14:9	14	Ὁ	small	scan
 JHN 14:10	0	Οὐ	small	scan
 JHN 14:10	13	Τὰ	small	scan
 JHN 14:11	0	Πιστεύετέ	small	scan
-JHN 14:11	10	ἐν	capital	scan
 JHN 14:12	0	Ἀμὴν	small	scan
 JHN 14:13	0	Καὶ	small	scan
 JHN 14:14	0	Ἐάν	small	scan
@@ -3260,7 +3146,6 @@ JHN 15:16	0	Οὐχ	small	scan
 JHN 15:17	0	Ταῦτα	small	scan
 JHN 15:18	0	Εἰ	small	scan
 JHN 15:19	0	Εἰ	small	scan
-JHN 15:19	27	μισεῖ	capital	scan
 JHN 15:20	0	Μνημονεύετε	small	scan
 JHN 15:20	14	Εἰ	small	scan
 JHN 15:21	0	Ἀλλὰ	small	scan
@@ -3294,7 +3179,6 @@ JHN 16:23	0	Καὶ	small	scan
 JHN 16:23	9	Ἀμὴν	small	scan
 JHN 16:24	0	Ἕως	small	scan
 JHN 16:26	0	Ἐν	small	scan
-JHN 16:26	17	πατέρα	capital	scan
 JHN 16:28	0	Ἐξῆλθον	small	scan
 JHN 16:29	0	Λέγουσιν	small	scan
 JHN 16:30	0	Νῦν	small	scan
@@ -3337,7 +3221,6 @@ JHN 18:14	0	Ἦν	small	scan
 JHN 18:15	9	Ὁ	small	scan
 JHN 18:16	8	Ἐξῆλθεν	small	scan
 JHN 18:17	0	Λέγει	small	scan
-JHN 18:17	7	Πέτρῳ	small	scan
 JHN 18:17	18	Λέγει	small	scan
 JHN 18:18	0	Εἱστήκεισαν	small	scan
 JHN 18:20	0	Ἀπεκρίθη	small	scan
@@ -3355,7 +3238,6 @@ JHN 18:30	0	Ἀπεκρίθησαν	small	scan
 JHN 18:31	0	Εἶπεν	small	scan
 JHN 18:31	15	Εἶπον	small	scan
 JHN 18:34	0	Ἀπεκρίθη	small	scan
-JHN 18:34	3	Ἰησοῦς	small	scan
 JHN 18:35	0	Ἀπεκρίθη	small	scan
 JHN 18:35	7	Τὸ	small	scan
 JHN 18:36	0	Ἀπεκρίθη	small	scan
@@ -3397,7 +3279,6 @@ JHN 19:23	21	Ἦν	small	scan
 JHN 19:24	0	Εἶπον	small	scan
 JHN 19:24	31	Οἱ	small	scan
 JHN 19:25	0	Εἱστήκεισαν	small	scan
-JHN 19:25	18	τοῦ	capital	scan
 JHN 19:27	0	Εἶτα	small	scan
 JHN 19:27	8	Καὶ	small	scan
 JHN 19:29	0	Σκεῦος	small	scan
@@ -3406,7 +3287,6 @@ JHN 19:32	0	Ἦλθον	small	scan
 JHN 19:35	0	Καὶ	small	scan
 JHN 19:36	0	Ἐγένετο	small	scan
 JHN 19:37	0	Καὶ	small	scan
-JHN 19:38	7	Ἰωσὴφ	small	scan
 JHN 19:38	32	Ἦλθεν	small	scan
 JHN 19:39	0	Ἦλθε	small	scan
 JHN 19:40	0	Ἔλαβον	small	scan
@@ -3444,7 +3324,6 @@ JHN 20:27	0	Εἶτα	small	scan
 JHN 20:28	0	Καὶ	small	scan
 JHN 20:29	0	Λέγει	small	scan
 JHN 20:31	0	Ταῦτα	small	scan
-JHN 21:1	6	Ἰησοῦς	small	scan
 JHN 21:2	0	Ἦσαν	small	scan
 JHN 21:3	0	Λέγει	small	scan
 JHN 21:3	6	Λέγουσιν	small	read 126
@@ -3506,9 +3385,7 @@ ACT 1:20	0	Γέγραπται	small	scan
 ACT 1:21	0	Δεῖ	small	scan
 ACT 1:23	0	Καὶ	small	scan
 ACT 1:24	0	Καὶ	small	scan
-ACT 1:25	12	πορευθῆναι	capital	scan
 ACT 1:26	0	Καὶ	small	scan
-ACT 2:1	7	Πεντηκοστῆς	small	scan
 ACT 2:2	0	Καὶ	small	scan
 ACT 2:3	0	Καὶ	small	scan
 ACT 2:4	0	Καὶ	small	scan
@@ -3531,8 +3408,6 @@ ACT 2:33	10	ἁγίου	capital	scan
 ACT 2:33	11	πνεύματος	capital	scan
 ACT 2:34	0	Οὐ	small	scan
 ACT 2:36	0	Ἀσφαλῶς	small	scan
-ACT 2:36	5	Ἰσραήλ	small	scan
-ACT 2:36	17	Ἰησοῦν	small	scan
 ACT 2:38	23	ἁγίου	capital	scan
 ACT 2:38	24	πνεύματος	capital	scan
 ACT 2:39	0	Ὑμῖν	small	scan
@@ -3560,7 +3435,6 @@ ACT 3:18	0	Ὁ	small	scan
 ACT 3:19	0	Μετανοήσατε	small	scan
 ACT 3:23	0	Ἔσται	small	scan
 ACT 3:24	0	Καὶ	small	scan
-ACT 3:24	4	προφῆται	capital	scan
 ACT 3:25	0	Ὑμεῖς	small	scan
 ACT 3:26	0	Ὑμῖν	small	scan
 ACT 4:1	0	Λαλούντων	small	scan
@@ -3589,10 +3463,9 @@ ACT 4:31	13	πνεύματος	capital	scan
 ACT 4:31	14	ἁγίου	capital	scan
 ACT 4:33	0	Καὶ	small	scan
 ACT 4:34	0	Οὐδὲ	small	scan
-ACT 5:1	7	τῇ	capital	scan
 ACT 5:3	0	Εἶπε	small	scan
-ACT 5:3	15	πνεῦμα	capital	scan
-ACT 5:3	17	ἅγιον	capital	scan
+ACT 5:3	14	πνεῦμα	capital	scan
+ACT 5:3	16	ἅγιον	capital	scan
 ACT 5:4	0	Οὐχὶ	small	scan
 ACT 5:4	11	Τί	small	scan
 ACT 5:4	21	Οὐκ	small	scan
@@ -3624,11 +3497,9 @@ ACT 5:32	0	Καὶ	small	scan
 ACT 5:32	10	πνεῦμα	capital	scan
 ACT 5:32	13	ἅγιον	capital	scan
 ACT 5:34	0	Ἀναστὰς	small	scan
-ACT 5:34	10	τίμιος	capital	scan
 ACT 5:35	0	Εἶπέ	small	scan
 ACT 5:36	0	Πρὸ	small	scan
 ACT 5:37	0	Μετὰ	small	scan
-ACT 5:37	10	ἀπογραφῆς	capital	scan
 ACT 5:38	0	Καὶ	small	scan
 ACT 5:40	0	Ἐπείσθησαν	small	scan
 ACT 5:41	0	Οἱ	small	scan
@@ -3674,7 +3545,6 @@ ACT 7:32	17	Ἔντρομος	small	scan
 ACT 7:33	0	Εἶπε	small	scan
 ACT 7:34	0	Ἰδὼν	small	scan
 ACT 7:35	0	Τοῦτον	small	scan
-ACT 7:35	15	ἄρχοντα	capital	scan
 ACT 7:36	0	Οὗτος	small	scan
 ACT 7:37	0	Οὗτός	small	scan
 ACT 7:38	0	Οὗτός	small	scan
@@ -3692,7 +3562,6 @@ ACT 7:52	8	Καὶ	small	scan
 ACT 7:55	0	Ὑπάρχων	small	scan
 ACT 7:55	3	πνεύματος	capital	scan
 ACT 7:55	4	ἁγίου	capital	scan
-ACT 7:56	5	οὐρανοὺς	capital	scan
 ACT 7:57	0	Κράξαντες	small	scan
 ACT 7:59	0	Καὶ	small	scan
 ACT 7:60	0	Θεὶς	small	scan
@@ -3756,9 +3625,7 @@ ACT 9:20	0	Καὶ	small	scan
 ACT 9:21	0	Ἐξίσταντο	small	scan
 ACT 9:24	7	Παρετήρουν	small	scan
 ACT 9:28	0	Καὶ	small	scan
-ACT 9:29	9	ἐπεχείρουν	capital	scan
 ACT 9:30	0	Ἐπιγνόντες	small	scan
-ACT 9:31	14	οἰκοδομούμεναι	capital	scan
 ACT 9:31	25	ἁγίου	capital	scan
 ACT 9:31	26	πνεύματος	capital	scan
 ACT 9:33	0	Εὗρε	small	scan
@@ -3778,7 +3645,6 @@ ACT 10:4	0	Ὁ	small	scan
 ACT 10:4	11	Εἶπε	small	scan
 ACT 10:5	0	Καὶ	small	scan
 ACT 10:7	0	Ὡς	small	scan
-ACT 10:12	13	ἑρπετὰ	capital	scan
 ACT 10:13	0	Καὶ	small	scan
 ACT 10:14	0	Ὁ	small	scan
 ACT 10:15	0	Καὶ	small	scan
@@ -3845,7 +3711,6 @@ ACT 11:28	0	Ἀναστὰς	small	scan
 ACT 11:28	10	πνεύματος	capital	scan
 ACT 11:29	0	Τῶν	small	scan
 ACT 12:2	0	Ἀνεῖλε	small	scan
-ACT 12:2	5	Ἰωάννου	small	scan
 ACT 12:3	0	Καὶ	small	scan
 ACT 12:4	15	Πάσχα	small	scan
 ACT 12:5	0	Ὁ	small	scan
@@ -3888,7 +3753,6 @@ ACT 13:11	0	Καὶ	small	scan
 ACT 13:11	17	Παραχρῆμα	small	scan
 ACT 13:12	0	Τότε	small	scan
 ACT 13:14	0	Αὐτοὶ	small	scan
-ACT 13:14	7	εἰς	capital	scan
 ACT 13:15	0	Μετὰ	small	scan
 ACT 13:16	0	Ἀναστὰς	small	scan
 ACT 13:17	0	Ὁ	small	scan
@@ -3943,7 +3807,6 @@ ACT 14:24	0	Καὶ	small	scan
 ACT 14:25	0	Καὶ	small	scan
 ACT 14:27	0	Παραγενόμενοι	small	scan
 ACT 14:28	0	Διέτριβον	small	scan
-ACT 15:1	6	ἐδίδασκον	capital	scan
 ACT 15:2	0	Γενομένης	small	scan
 ACT 15:3	0	Οἱ	small	scan
 ACT 15:4	0	Παραγενόμενοι	small	scan
@@ -3954,7 +3817,6 @@ ACT 15:8	9	πνεῦμα	capital	scan
 ACT 15:10	0	Νῦν	small	scan
 ACT 15:11	0	Ἀλλὰ	small	scan
 ACT 15:13	0	Μετὰ	small	scan
-ACT 15:14	1	ἐξηγήσατο	capital	scan
 ACT 15:15	0	Καὶ	small	scan
 ACT 15:18	0	Γνωστὰ	small	scan
 ACT 15:19	0	Διὸ	small	scan
@@ -3975,7 +3837,6 @@ ACT 16:6	11	ἁγίου	capital	scan
 ACT 16:6	12	πνεύματος	capital	scan
 ACT 16:7	14	πνεῦμα	capital	scan
 ACT 16:9	0	Καὶ	small	scan
-ACT 16:9	7	Παύλῳ	small	scan
 ACT 16:10	0	Ὡς	small	scan
 ACT 16:13	0	Τῇ	small	scan
 ACT 16:14	0	Καί	small	scan
@@ -3988,7 +3849,6 @@ ACT 16:18	25	Καὶ	small	scan
 ACT 16:22	0	Καὶ	small	scan
 ACT 16:23	0	Πολλάς	small	scan
 ACT 16:25	0	Κατὰ	small	scan
-ACT 16:26	13	παραχρῆμα	capital	scan
 ACT 16:27	0	Ἔξυπνος	small	scan
 ACT 16:28	0	Ἐφώνησε	small	scan
 ACT 16:29	0	Αἰτήσας	small	scan
@@ -4024,7 +3884,6 @@ ACT 17:23	0	Διερχόμενος	small	scan
 ACT 17:23	15	Ὃν	small	scan
 ACT 17:24	0	Ὁ	small	scan
 ACT 17:24	15	Κύριος	small	scan
-ACT 17:25	14	τὰ	capital	scan
 ACT 17:28	0	Ἐν	small	scan
 ACT 17:29	0	Γένος	small	scan
 ACT 17:30	0	Τοὺς	small	scan
@@ -4042,7 +3901,6 @@ ACT 18:17	0	Ἐπιλαβόμενοι	small	scan
 ACT 18:17	12	Καὶ	small	scan
 ACT 18:19	0	Κατήντησε	small	scan
 ACT 18:20	0	Ἐρωτώντων	small	scan
-ACT 18:21	14	πάλιν	capital	scan
 ACT 18:21	22	Καὶ	small	scan
 ACT 18:23	0	Καὶ	small	scan
 ACT 18:25	0	Οὗτος	small	scan
@@ -4059,7 +3917,6 @@ ACT 19:5	0	Ἀκούσαντες	small	scan
 ACT 19:6	0	Καὶ	small	scan
 ACT 19:6	9	πνεῦμα	capital	scan
 ACT 19:6	11	ἅγιον	capital	scan
-ACT 19:6	18	προεφήτευον	capital	scan
 ACT 19:7	0	Ἦσαν	small	scan
 ACT 19:9	0	Ὡς	small	scan
 ACT 19:10	0	Τοῦτο	small	scan
@@ -4073,7 +3930,6 @@ ACT 19:18	0	Πολλοί	small	scan
 ACT 19:19	0	Ἱκανοὶ	small	scan
 ACT 19:20	0	Οὕτω	small	scan
 ACT 19:22	0	Ἀποστείλας	small	scan
-ACT 19:24	8	Ἀρτέμιδος	small	scan
 ACT 19:26	0	Καὶ	small	scan
 ACT 19:27	0	Οὐ	small	scan
 ACT 19:28	0	Ἀκούσαντες	small	scan
@@ -4191,7 +4047,6 @@ ACT 23:3	0	Τότε	small	scan
 ACT 23:4	0	Οἱ	small	scan
 ACT 23:5	0	Ἔφη	small	scan
 ACT 23:6	0	Γνοὺς	small	scan
-ACT 23:6	14	ἔκραξεν	capital	scan
 ACT 23:7	0	Τοῦτο	small	scan
 ACT 23:9	0	Ἐγένετο	small	scan
 ACT 23:10	0	Πολλῆς	small	scan
@@ -4230,12 +4085,10 @@ ACT 25:5	0	Οἱ	small	scan
 ACT 25:7	0	Παραγενομένου	small	scan
 ACT 25:9	0	Ὁ	small	scan
 ACT 25:10	0	Εἶπε	small	scan
-ACT 25:10	4	Ἐπὶ	small	scan
 ACT 25:11	0	Εἰ	small	scan
 ACT 25:12	0	Τότε	small	scan
 ACT 25:12	10	Ἐπὶ	small	scan
 ACT 25:14	0	Ὡς	small	scan
-ACT 25:14	19	καταλελειμμένος	capital	scan
 ACT 25:16	0	Πρὸς	small	scan
 ACT 25:17	0	Συνελθόντων	small	scan
 ACT 25:20	0	Ἀπορούμενος	small	scan
@@ -4247,7 +4100,6 @@ ACT 25:26	0	Περὶ	small	scan
 ACT 25:26	9	Διὸ	small	scan
 ACT 25:27	0	Ἄλογον	small	scan
 ACT 26:1	11	Τότε	small	scan
-ACT 26:1	14	ἀπελογεῖτο	capital	scan
 ACT 26:4	0	Τὴν	small	scan
 ACT 26:6	0	Καὶ	small	scan
 ACT 26:8	0	Τί	small	scan
@@ -4255,7 +4107,6 @@ ACT 26:9	0	Ἐγὼ	small	scan
 ACT 26:11	0	Καὶ	small	scan
 ACT 26:12	0	Ἐν	small	scan
 ACT 26:14	0	Πάντων	small	scan
-ACT 26:14	14	τῇ	capital	scan
 ACT 26:14	22	Σκληρόν	small	scan
 ACT 26:15	0	Ἐγὼ	small	scan
 ACT 26:15	6	Ὁ	small	scan
@@ -4269,7 +4120,6 @@ ACT 26:27	0	Πιστεύεις	small	scan
 ACT 26:27	5	Οἶδα	small	scan
 ACT 26:28	0	Ὁ	small	scan
 ACT 26:29	0	Ὁ	small	read 152
-ACT 26:29	5	ἂν	capital	scan
 ACT 27:2	0	Ἐπιβάντες	small	scan
 ACT 27:3	0	Τῇ	small	scan
 ACT 27:4	0	Κἀκεῖθεν	small	scan
@@ -4301,7 +4151,6 @@ ACT 27:39	0	Ὅτε	small	scan
 ACT 27:40	0	Καὶ	small	scan
 ACT 27:41	0	Περιπεσόντες	small	scan
 ACT 27:42	0	Τῶν	small	scan
-ACT 27:42	10	τις	capital	scan
 ACT 27:43	0	Ὁ	small	scan
 ACT 27:44	15	Καὶ	small	scan
 ACT 28:2	0	Οἱ	small	scan
@@ -4311,7 +4160,6 @@ ACT 28:5	0	Ὁ	small	scan
 ACT 28:6	0	Οἱ	small	scan
 ACT 28:8	0	Ἐγένετο	small	scan
 ACT 28:9	0	Τούτου	small	scan
-ACT 28:11	10	νήσῳ	capital	scan
 ACT 28:12	0	Καὶ	small	scan
 ACT 28:15	0	Κἀκεῖθεν	small	scan
 ACT 28:16	0	Ὅτε	small	scan
@@ -4323,7 +4171,6 @@ ACT 28:24	0	Καὶ	small	scan
 ACT 28:25	0	Ἀσύμφωνοι	small	scan
 ACT 28:25	14	πνεῦμα	capital	scan
 ACT 28:25	16	ἅγιον	capital	scan
-ACT 28:25	21	προφήτου	capital	scan
 ACT 28:27	0	Ἐπαχύνθη	small	scan
 ACT 28:28	0	Γνωστὸν	small	scan
 ACT 28:29	0	Καὶ	small	read 156
@@ -4334,9 +4181,7 @@ ROM 1:16	0	Οὐ	small	scan
 ROM 1:17	0	Δικαιοσύνη	small	scan
 ROM 1:20	0	Τὰ	small	scan
 ROM 1:22	0	Φάσκοντες	small	read 157
-ROM 1:23	11	ἀνθρώπου	capital	scan
 ROM 1:25	24	Ἀμήν	small	scan
-ROM 1:31	4	ἀνελεήμονας	capital	scan
 ROM 2:2	0	Οἴδαμεν	small	scan
 ROM 2:3	0	Λογίζῃ	small	scan
 ROM 2:4	0	Ἢ	small	scan
@@ -4345,7 +4190,6 @@ ROM 2:12	0	Ὅσοι	small	scan
 ROM 2:14	0	Ὅταν	small	scan
 ROM 2:21	7	Ὁ	small	scan
 ROM 2:22	0	Ὁ	small	scan
-ROM 2:22	4	μοιχεύεις	capital	scan
 ROM 2:22	5	Ὁ	small	scan
 ROM 2:23	0	Ὃς	small	scan
 ROM 2:24	0	Τὸ	small	scan
@@ -4505,7 +4349,6 @@ ROM 9:14	3	Μὴ	small	scan
 ROM 9:14	8	Μὴ	small	scan
 ROM 9:15	0	Τῷ	small	scan
 ROM 9:16	0	Ἄρα	small	scan
-ROM 9:16	7	τρέχοντος	capital	scan
 ROM 9:17	0	Λέγει	small	scan
 ROM 9:18	0	Ἄρα	small	scan
 ROM 9:19	6	Τῷ	small	scan
@@ -4517,8 +4360,8 @@ ROM 9:25	0	Ὡς	small	scan
 ROM 9:26	0	Καὶ	small	scan
 ROM 9:29	0	Καὶ	small	scan
 ROM 9:30	3	Ὅτι	small	scan
-ROM 9:32	0	Διὰ	small	scan
-ROM 9:32	2	Ὅτι	small	scan
+ROM 9:32	0	Διατί	small	scan
+ROM 9:32	1	Ὅτι	small	scan
 ROM 10:2	0	Μαρτυρῶ	small	scan
 ROM 10:3	0	Ἀγνοοῦντες	small	scan
 ROM 10:4	0	Τέλος	small	scan
@@ -4683,7 +4526,6 @@ ROM 16:16	5	Ἀσπάζονται	small	scan
 ROM 16:18	0	Οἱ	small	scan
 ROM 16:19	0	Ἡ	small	scan
 ROM 16:19	7	Χαίρω	small	read 172
-ROM 16:19	20	ἀγαθόν	capital	scan
 ROM 16:20	0	Ὁ	small	scan
 ROM 16:20	23	Ἀμήν	small	scan
 ROM 16:22	0	Ἀσπάζομαι	small	scan
@@ -4706,7 +4548,6 @@ ROM 16:27	11	Ἀμήν	small	scan
 1CO 1:20	9	Οὐχὶ	small	scan
 1CO 1:21	0	Ἐπειδὴ	small	scan
 1CO 1:22	0	Ἐπειδὴ	small	scan
-1CO 1:22	3	σημεῖον	capital	scan
 1CO 1:25	0	Ὅτι	small	scan
 1CO 1:30	0	Ἐξ	small	scan
 1CO 2:2	0	Οὐ	small	scan
@@ -4720,9 +4561,7 @@ ROM 16:27	11	Ἀμήν	small	scan
 1CO 2:13	0	Ἃ	small	scan
 1CO 2:13	12	πνεύματος	capital	scan
 1CO 2:13	13	ἁγίου	capital	scan
-1CO 2:13	14	πνευματικοῖς	capital	scan
 1CO 2:14	0	Ψυχικὸς	small	read 174
-1CO 2:14	2	ἄνθρωπος	capital	scan
 1CO 2:14	7	πνεύματος	capital	scan
 1CO 2:15	0	Ὁ	small	scan
 1CO 2:16	0	Τίς	small	scan
@@ -4749,12 +4588,10 @@ ROM 16:27	11	Ἀμήν	small	scan
 1CO 4:3	0	Ἐμοὶ	small	scan
 1CO 4:4	0	Οὐδὲν	small	scan
 1CO 4:5	0	Ὥστε	small	scan
-1CO 4:5	7	ἂν	capital	scan
 1CO 4:7	0	Τίς	small	scan
 1CO 4:7	4	Τί	small	scan
 1CO 4:7	10	Εἰ	small	scan
 1CO 4:8	0	Ἤδη	small	scan
-1CO 4:8	16	συμβασιλεύσωμεν	capital	scan
 1CO 4:9	0	Δοκῶ	small	scan
 1CO 4:10	0	Ἡμεῖς	small	scan
 1CO 4:11	0	Ἄχρι	small	scan
@@ -4786,8 +4623,8 @@ ROM 16:27	11	Ἀμήν	small	scan
 1CO 6:5	0	Πρὸς	small	scan
 1CO 6:5	4	Οὕτως	small	scan
 1CO 6:7	0	Ἤδη	small	scan
-1CO 6:7	13	Διὰ	small	scan
-1CO 6:7	18	Διὰ	small	scan
+1CO 6:7	13	Διατί	small	scan
+1CO 6:7	17	Διατί	small	scan
 1CO 6:8	0	Ἀλλὰ	small	scan
 1CO 6:9	0	Ἢ	small	scan
 1CO 6:9	9	Μὴ	small	scan
@@ -4800,7 +4637,6 @@ ROM 16:27	11	Ἀμήν	small	scan
 1CO 6:15	18	Μὴ	small	scan
 1CO 6:16	0	Ἢ	small	scan
 1CO 6:17	0	Ὁ	small	scan
-1CO 6:17	2	κολλώμενος	capital	scan
 1CO 6:18	0	Φεύγετε	small	read 176
 1CO 6:18	3	Πᾶν	small	scan
 1CO 6:19	0	Ἢ	small	scan
@@ -4850,7 +4686,6 @@ ROM 16:27	11	Ἀμήν	small	scan
 1CO 7:35	0	Τοῦτο	small	scan
 1CO 7:36	0	Εἰ	small	scan
 1CO 7:37	0	Ὃς	small	scan
-1CO 7:37	25	τηρεῖν	capital	scan
 1CO 7:38	0	Ὥστε	small	scan
 1CO 7:39	0	Γυνὴ	small	scan
 1CO 7:40	0	Μακαριωτέρα	small	read 179
@@ -4889,7 +4724,6 @@ ROM 16:27	11	Ἀμήν	small	scan
 1CO 9:13	0	Οὐκ	small	scan
 1CO 9:14	0	Οὕτω	small	scan
 1CO 9:15	0	Ἐγὼ	small	scan
-1CO 9:15	6	ἔγραψα	capital	scan
 1CO 9:16	0	Ἐὰν	small	scan
 1CO 9:17	0	Εἰ	small	scan
 1CO 9:18	0	Τίς	small	scan
@@ -5040,7 +4874,6 @@ ROM 16:27	11	Ἀμήν	small	scan
 1CO 14:17	0	Σὺ	small	scan
 1CO 14:18	0	Εὐχαριστῶ	small	scan
 1CO 14:21	0	Ἐν	small	scan
-1CO 14:21	5	Ἐν	small	scan
 1CO 14:22	0	Ὥστε	small	scan
 1CO 14:23	0	Ἐὰν	small	scan
 1CO 14:24	0	Ἐὰν	small	scan
@@ -5060,7 +4893,6 @@ ROM 16:27	11	Ἀμήν	small	scan
 1CO 15:9	0	Ἐγὼ	small	scan
 1CO 15:10	0	Χάριτι	small	read 188
 1CO 15:11	0	Εἴτε	small	scan
-1CO 15:12	15	νεκρῶν	capital	scan
 1CO 15:13	0	Εἰ	small	scan
 1CO 15:15	0	Εὑρισκόμεθα	small	scan
 1CO 15:16	0	Εἰ	small	scan
@@ -5072,10 +4904,7 @@ ROM 16:27	11	Ἀμήν	small	scan
 1CO 15:24	0	Εἶτα	small	scan
 1CO 15:25	0	Δεῖ	small	scan
 1CO 15:26	0	Ἔσχατος	small	scan
-1CO 15:27	3	ὑπὸ	capital	scan
 1CO 15:27	7	Ὅταν	small	scan
-1CO 15:27	15	ἐκτὸς	capital	scan
-1CO 15:27	19	τὰ	capital	scan
 1CO 15:28	0	Ὅταν	small	read 189
 1CO 15:29	8	Εἰ	small	scan
 1CO 15:30	0	Τί	small	scan
@@ -5108,7 +4937,6 @@ ROM 16:27	11	Ἀμήν	small	scan
 1CO 16:2	0	Κατὰ	small	scan
 1CO 16:3	0	Ὅταν	small	scan
 1CO 16:5	0	Ἐλεύσομαι	small	scan
-1CO 16:6	7	παραχειμάσω	capital	scan
 1CO 16:7	0	Οὐ	small	scan
 1CO 16:8	0	Ἐπιμενῶ	small	scan
 1CO 16:11	0	Μή	small	scan
@@ -5116,7 +4944,6 @@ ROM 16:27	11	Ἀμήν	small	scan
 1CO 16:14	0	Πάντα	small	scan
 1CO 16:17	0	Χαίρω	small	read 193
 1CO 16:18	0	Ἀνέπαυσαν	small	scan
-1CO 16:19	13	Πρίσκιλλα	small	scan
 1CO 16:20	0	Ἀσπάζονται	small	scan
 1CO 16:20	5	Ἀσπάσασθε	small	scan
 1CO 16:22	0	Εἴ	small	scan
@@ -5129,9 +4956,9 @@ ROM 16:27	11	Ἀμήν	small	scan
 2CO 1:9	0	Ἀλλὰ	small	scan
 2CO 1:13	0	Οὐ	small	scan
 2CO 1:17	0	Τοῦτο	small	scan
-2CO 1:17	8	Ἢ	small	scan
-2CO 1:17	19	Ναί	small	scan
-2CO 1:17	23	Οὔ	small	scan
+2CO 1:17	9	Ἢ	small	scan
+2CO 1:17	20	Ναί	small	scan
+2CO 1:17	24	Οὔ	small	scan
 2CO 1:18	0	Πιστὸς	small	scan
 2CO 1:18	13	Ναὶ	small	scan
 2CO 1:19	0	Ὁ	small	scan
@@ -5147,7 +4974,6 @@ ROM 16:27	11	Ἀμήν	small	scan
 2CO 2:1	0	Ἔκρινα	small	scan
 2CO 2:2	0	Εἰ	small	scan
 2CO 2:3	0	Καὶ	small	scan
-2CO 2:3	9	ἔχω	capital	scan
 2CO 2:4	0	Ἐκ	small	scan
 2CO 2:6	0	Ἱκανὸν	small	scan
 2CO 2:8	0	Διὸ	small	scan
@@ -5210,7 +5036,6 @@ ROM 16:27	11	Ἀμήν	small	scan
 2CO 7:4	0	Πολλή	small	scan
 2CO 7:6	0	Ἀλλ	small	scan
 2CO 7:8	0	Ὅτι	small	scan
-2CO 7:8	9	μεταμέλομαι	capital	scan
 2CO 7:9	0	Νῦν	small	scan
 2CO 7:10	0	Ἡ	small	scan
 2CO 7:11	0	Ἰδοὺ	small	scan
@@ -5259,9 +5084,9 @@ ROM 16:27	11	Ἀμήν	small	scan
 2CO 11:7	0	Ἢ	small	scan
 2CO 11:8	0	Ἄλλας	small	scan
 2CO 11:10	0	Ἔστιν	small	scan
-2CO 11:11	0	Διὰ	small	scan
-2CO 11:11	2	Ὅτι	small	scan
-2CO 11:11	6	Ὁ	small	scan
+2CO 11:11	0	Διατί	small	scan
+2CO 11:11	1	Ὅτι	small	scan
+2CO 11:11	5	Ὁ	small	scan
 2CO 11:12	0	Ὃ	small	scan
 2CO 11:13	0	Οἱ	small	scan
 2CO 11:14	0	Καὶ	small	scan
@@ -5300,9 +5125,9 @@ ROM 16:27	11	Ἀμήν	small	scan
 2CO 12:16	0	Ἔστω	small	scan
 2CO 12:17	0	Μή	small	scan
 2CO 12:18	0	Παρεκάλεσα	small	scan
-2CO 12:18	10	Οὐ	small	scan
-2CO 12:18	13	πνεύματι	capital	scan
-2CO 12:18	15	Οὐ	small	scan
+2CO 12:18	11	Οὐ	small	scan
+2CO 12:18	14	πνεύματι	capital	scan
+2CO 12:18	16	Οὐ	small	scan
 2CO 12:19	5	Κατενώπιον	small	scan
 2CO 12:20	0	Φοβοῦμαι	small	read 205
 2CO 13:1	5	Ἐπὶ	small	scan
@@ -5350,7 +5175,7 @@ GAL 3:3	0	Οὕτως	small	scan
 GAL 3:3	3	Ἐναρξάμενοι	small	scan
 GAL 3:3	4	πνεύματι	capital	scan
 GAL 3:4	0	Τοσαῦτα	small	scan
-GAL 3:4	3	Εἴγε	small	scan
+GAL 3:4	3	Εἴ	small	scan
 GAL 3:5	0	Ὁ	small	scan
 GAL 3:5	5	πνεῦμα	capital	scan
 GAL 3:6	0	Καθὼς	small	scan
@@ -5376,7 +5201,6 @@ GAL 3:25	0	Ἐλθούσης	small	scan
 GAL 3:26	0	Πάντες	small	scan
 GAL 3:27	0	Ὅσοι	small	scan
 GAL 3:28	0	Οὐκ	small	scan
-GAL 3:28	4	Ἕλλην	small	scan
 GAL 3:29	0	Εἰ	small	scan
 GAL 4:3	0	Οὕτω	small	scan
 GAL 4:6	0	Ὅτι	small	scan
@@ -5416,7 +5240,6 @@ GAL 5:11	0	Ἐγὼ	small	scan
 GAL 5:11	10	Ἄρα	small	scan
 GAL 5:12	0	Ὄφελον	small	scan
 GAL 5:14	0	Ὁ	small	scan
-GAL 5:14	10	Ἀγαπήσεις	small	scan
 GAL 5:15	0	Εἰ	small	scan
 GAL 5:16	2	πνεύματι	capital	scan
 GAL 5:17	0	Ἡ	small	scan
@@ -5448,8 +5271,6 @@ GAL 6:16	0	Καὶ	small	scan
 GAL 6:18	12	Ἀμήν	small	scan
 EPH 1:13	20	πνεύματι	capital	scan
 EPH 1:13	24	ἁγίῳ	capital	scan
-EPH 2:5	6	συνεζῳοποίησε	capital	scan
-EPH 2:6	7	ἐν	capital	scan
 EPH 2:10	0	Αὐτοῦ	small	scan
 EPH 2:13	0	Νυνὶ	small	scan
 EPH 2:14	0	Αὐτὸς	small	scan
@@ -5496,7 +5317,6 @@ EPH 6:4	0	Καὶ	small	scan
 EPH 6:9	0	Καὶ	small	scan
 EPH 6:11	0	Ἐνδύσασθε	small	scan
 EPH 6:12	0	Ὅτι	small	scan
-EPH 6:12	19	κοσμοκράτορας	capital	scan
 EPH 6:13	0	Διὰ	small	scan
 EPH 6:14	0	Στῆτε	small	scan
 EPH 6:17	0	Καὶ	small	scan
@@ -5521,7 +5341,6 @@ PHP 2:5	0	Τοῦτο	small	scan
 PHP 2:9	0	Διὸ	small	scan
 PHP 2:12	0	Ὥστε	small	scan
 PHP 2:14	0	Πάντα	small	scan
-PHP 2:16	2	ἐπέχοντες	capital	scan
 PHP 2:17	0	Ἀλλ	small	scan
 PHP 2:20	0	Οὐδένα	small	scan
 PHP 2:21	0	Οἱ	small	scan
@@ -5582,7 +5401,6 @@ COL 3:25	0	Ὁ	small	scan
 COL 4:1	0	Οἱ	small	scan
 COL 4:5	0	Ἐν	small	scan
 COL 4:6	0	Ὁ	small	scan
-COL 4:7	14	σύνδουλος	capital	scan
 COL 4:9	11	Πάντα	small	scan
 COL 4:12	0	Ἀσπάζεται	small	scan
 COL 4:13	0	Μαρτυρῶ	small	scan
@@ -5605,7 +5423,6 @@ COL 4:18	14	Ἀμήν	small	scan
 1TH 2:9	0	Μνημονεύετε	small	scan
 1TH 2:10	0	Ὑμεῖς	small	scan
 1TH 2:14	0	Ὑμεῖς	small	scan
-1TH 2:17	18	ἐν	capital	scan
 1TH 2:19	0	Τίς	small	scan
 1TH 2:19	9	Ἢ	small	scan
 1TH 2:20	0	Ὑμεῖς	small	scan
@@ -5629,7 +5446,7 @@ COL 4:18	14	Ἀμήν	small	scan
 1TH 5:8	0	Ἡμεῖς	small	scan
 1TH 5:9	0	Ὅτι	small	scan
 1TH 5:11	0	Διὸ	small	scan
-1TH 5:13	11	Εἰρηνεύετε	small	scan
+1TH 5:13	12	Εἰρηνεύετε	small	scan
 1TH 5:14	0	Παρακαλοῦμεν	small	scan
 1TH 5:15	0	Ὁρᾶτε	small	scan
 1TH 5:16	0	Πάντοτε	small	scan
@@ -5640,7 +5457,6 @@ COL 4:18	14	Ἀμήν	small	scan
 1TH 5:27	0	Ὁρκίζω	small	scan
 1TH 5:28	9	Ἀμήν	small	scan
 2TH 1:11	0	Εἰς	small	scan
-2TH 1:11	18	εὐδοκίαν	capital	scan
 2TH 2:4	8	θεὸν	capital	scan
 2TH 2:5	0	Οὐ	small	scan
 2TH 2:6	0	Καὶ	small	scan
@@ -5724,7 +5540,6 @@ COL 4:18	14	Ἀμήν	small	scan
 1TI 6:13	0	Παραγγέλλω	small	scan
 1TI 6:15	10	βασιλεὺς	capital	scan
 1TI 6:16	19	Ἀμήν	small	scan
-1TI 6:17	13	ἀδηλότητι	capital	scan
 1TI 6:21	11	Ἀμήν	small	scan
 2TI 1:6	0	Δι	small	read 224
 2TI 1:7	0	Οὐ	small	scan
@@ -5754,7 +5569,6 @@ COL 4:18	14	Ἀμήν	small	scan
 2TI 2:23	0	Τὰς	small	scan
 2TI 2:24	0	Δοῦλον	small	scan
 2TI 3:2	0	Ἔσονται	small	scan
-2TI 3:4	2	τετυφωμένοι	capital	scan
 2TI 3:6	0	Ἐκ	small	scan
 2TI 3:8	0	Ὃν	small	scan
 2TI 3:9	0	Ἀλλ	small	scan
@@ -5776,13 +5590,11 @@ COL 4:18	14	Ἀμήν	small	scan
 2TI 4:21	4	Ἀσπάζεταί	small	scan
 2TI 4:22	8	Ἡ	small	scan
 2TI 4:22	12	Ἀμήν	small	scan
-TIT 1:1	12	ἐπίγνωσιν	capital	scan
 TIT 1:7	0	Δεῖ	small	scan
 TIT 1:12	0	Εἶπέ	small	scan
 TIT 1:13	0	Ἡ	small	scan
 TIT 1:13	5	Δι	small	scan
 TIT 1:15	0	Πάντα	small	scan
-TIT 2:3	11	καλοδιδασκάλους	capital	scan
 TIT 2:9	0	Δούλους	small	scan
 TIT 2:11	0	Ἐπεφάνη	small	scan
 TIT 2:15	9	Μηδείς	small	scan
@@ -5796,7 +5608,6 @@ TIT 3:10	0	Αἱρετικὸν	small	scan
 TIT 3:14	0	Μανθανέτωσαν	small	scan
 TIT 3:15	6	Ἄσπασαι	small	scan
 TIT 3:15	17	Ἀμήν	small	scan
-PHM 1:2	2	τῇ	capital	scan
 PHM 1:7	0	Χαρὰν	small	read 227
 PHM 1:10	0	Παρακαλῶ	small	scan
 PHM 1:15	0	Τάχα	small	scan
@@ -5816,7 +5627,6 @@ HEB 1:13	0	Πρὸς	small	scan
 HEB 1:14	0	Οὐχὶ	small	scan
 HEB 2:2	0	Εἰ	small	scan
 HEB 2:3	6	Ἥτις	small	scan
-HEB 2:3	18	ἐβεβαιώθη	capital	scan
 HEB 2:4	11	πνεύματος	capital	scan
 HEB 2:4	12	ἁγίου	capital	scan
 HEB 2:6	0	Διεμαρτύρατο	small	scan
@@ -5839,10 +5649,8 @@ HEB 3:5	0	Καὶ	small	scan
 HEB 3:7	0	Διό	small	scan
 HEB 3:7	4	πνεῦμα	capital	scan
 HEB 3:7	6	ἅγιον	capital	read 228
-HEB 3:8	1	σκληρύνητε	capital	scan
 HEB 3:10	0	Διὸ	small	scan
 HEB 3:12	0	Βλέπετε	small	scan
-HEB 3:13	13	σκληρυνθῇ	capital	scan
 HEB 3:16	0	Τινὲς	small	scan
 HEB 3:17	0	Τίσι	small	scan
 HEB 3:17	5	Οὐχὶ	small	scan
@@ -5851,7 +5659,6 @@ HEB 3:19	0	Καὶ	small	scan
 HEB 4:2	0	Καὶ	small	scan
 HEB 4:3	0	Εἰσερχόμεθα	small	scan
 HEB 4:4	0	Εἴρηκε	small	scan
-HEB 4:5	4	Εἰ	small	scan
 HEB 4:6	0	Ἐπεὶ	small	scan
 HEB 4:8	0	Εἰ	small	scan
 HEB 4:9	0	Ἄρα	small	scan
@@ -6049,7 +5856,6 @@ JAS 3:12	0	Μὴ	small	scan
 JAS 3:12	10	Οὕτως	small	scan
 JAS 3:13	6	Δειξάτω	small	scan
 JAS 3:14	0	Εἰ	small	scan
-JAS 3:14	17	ἀληθείας	capital	scan
 JAS 3:15	0	Οὐκ	small	scan
 JAS 3:16	0	Ὅπου	small	scan
 JAS 3:17	0	Ἡ	small	scan
@@ -6088,7 +5894,6 @@ JAS 5:14	0	Ἀσθενεῖ	small	scan
 JAS 5:14	4	Προσκαλεσάσθω	small	scan
 JAS 5:16	0	Ἐξομολογεῖσθε	small	scan
 JAS 5:16	10	Πολὺ	small	scan
-JAS 5:17	18	τρεῖς	capital	scan
 JAS 5:18	0	Καὶ	small	scan
 1PE 1:2	6	πνεύματος	capital	scan
 1PE 1:6	0	Ἐν	small	scan
@@ -6144,7 +5949,6 @@ JAS 5:18	0	Καὶ	small	scan
 1PE 5:14	12	Ἀμήν	small	scan
 2PE 1:5	0	Καὶ	small	scan
 2PE 1:8	0	Ταῦτα	small	scan
-2PE 1:8	18	ἐπίγνωσιν	capital	scan
 2PE 1:10	0	Διὸ	small	scan
 2PE 1:13	0	Δίκαιον	small	scan
 2PE 1:15	0	Σπουδάσω	small	scan
@@ -6161,7 +5965,6 @@ JAS 5:18	0	Καὶ	small	scan
 2PE 2:12	0	Οὗτοι	small	scan
 2PE 2:17	0	Οὗτοί	small	scan
 2PE 2:18	0	Ὑπέρογκα	small	scan
-2PE 2:19	2	ἐπαγγελλόμενοι	capital	scan
 2PE 2:20	0	Εἰ	small	scan
 2PE 2:21	0	Κρεῖττον	small	scan
 2PE 2:22	0	Συμβέβηκε	small	scan
@@ -6286,7 +6089,6 @@ JAS 5:18	0	Καὶ	small	scan
 2JN 1:6	0	Καὶ	small	scan
 2JN 1:6	11	Αὕτη	small	scan
 2JN 1:7	0	Ὅτι	small	scan
-2JN 1:7	12	ἐρχόμενον	capital	scan
 2JN 1:7	15	Οὗτός	small	scan
 2JN 1:8	0	Βλέπετε	small	scan
 2JN 1:9	0	Πᾶς	small	scan
@@ -6303,7 +6105,6 @@ JAS 5:18	0	Καὶ	small	scan
 3JN 1:14	10	Εἰρήνη	small	scan
 3JN 1:14	12	Ἀσπάζονταί	small	scan
 3JN 1:14	16	Ἀσπάζου	small	scan
-JUD 1:1	13	Ἰησοῦ	small	scan
 JUD 1:4	0	Παρεισέδυσαν	small	scan
 JUD 1:6	0	Ἀγγέλους	small	scan
 JUD 1:7	0	Ὡς	small	scan
@@ -6325,14 +6126,12 @@ REV 1:3	0	Μακάριος	small	scan
 REV 1:5	20	Τῷ	small	scan
 REV 1:6	22	Ἀμήν	small	scan
 REV 1:7	0	Ἰδού	small	scan
-REV 1:7	4	νεφελῶν	capital	scan
 REV 1:7	23	Ναί	small	scan
 REV 1:10	0	Ἐγενόμην	small	scan
 REV 1:10	2	πνεύματι	capital	scan
 REV 1:10	5	κυριακῇ	capital	scan
 REV 1:12	0	Καὶ	small	scan
 REV 1:12	9	Καὶ	small	scan
-REV 1:13	8	ἀνθρώπου	capital	scan
 REV 1:14	0	Ἡ	small	scan
 REV 1:16	0	Καὶ	small	scan
 REV 1:17	0	Καὶ	small	scan
@@ -6350,14 +6149,12 @@ REV 2:10	21	Γίνου	small	read 245
 REV 2:11	0	Ὁ	small	scan
 REV 2:11	6	πνεῦμα	capital	scan
 REV 2:11	10	Ὁ	small	scan
-REV 2:13	42	Σατανᾶς	small	scan
 REV 2:14	0	Ἀλλ	small	scan
 REV 2:15	0	Οὕτως	small	scan
 REV 2:16	0	Μετανόησον	small	scan
 REV 2:17	0	Ὁ	small	scan
 REV 2:17	6	πνεῦμα	capital	scan
 REV 2:17	10	Τῷ	small	scan
-REV 2:18	17	ὀφθαλμοὺς	capital	scan
 REV 2:20	0	Ἀλλ	small	scan
 REV 2:21	0	Καὶ	small	scan
 REV 2:22	0	Ἰδού	small	scan
@@ -6429,7 +6226,6 @@ REV 7:7	0	ἐκ	capital	scan
 REV 7:7	6	ἐκ	capital	scan
 REV 7:7	12	ἐκ	capital	scan
 REV 7:8	0	ἐκ	capital	scan
-REV 7:8	5	ἐσφραγισμένοι	capital	scan
 REV 7:8	6	ἐκ	capital	scan
 REV 7:8	12	ἐκ	capital	scan
 REV 7:11	0	Καὶ	small	scan
@@ -6459,7 +6255,6 @@ REV 9:17	0	Καὶ	small	scan
 REV 9:18	0	Ὑπὸ	small	scan
 REV 9:19	0	Ἡ	small	scan
 REV 9:20	0	Καὶ	small	scan
-REV 9:20	31	ἀργυρᾶ	capital	scan
 REV 10:4	0	Καὶ	small	scan
 REV 10:5	0	Καὶ	small	scan
 REV 10:8	0	Καὶ	small	scan
@@ -6537,12 +6332,9 @@ REV 15:8	0	Καὶ	small	scan
 REV 16:5	0	Καὶ	small	scan
 REV 16:7	0	Καὶ	small	scan
 REV 16:9	0	Καὶ	small	scan
-REV 16:12	16	ἐξηράνθη	capital	scan
 REV 16:13	0	Καὶ	small	scan
-REV 16:13	4	στόματος	capital	scan
 REV 16:15	4	Μακάριος	small	scan
 REV 16:16	0	Καὶ	small	scan
-REV 16:17	19	οὐρανοῦ	capital	scan
 REV 16:18	0	Καὶ	small	scan
 REV 16:19	0	Καὶ	small	scan
 REV 16:20	0	Καὶ	small	scan
@@ -6553,7 +6345,7 @@ REV 17:4	0	Καὶ	small	scan
 REV 17:6	0	Καὶ	small	scan
 REV 17:6	17	Καὶ	small	scan
 REV 17:7	0	Καὶ	small	scan
-REV 17:7	8	Ἐγώ	small	scan
+REV 17:7	7	Ἐγώ	small	scan
 REV 17:8	0	Τὸ	small	scan
 REV 17:8	18	Καὶ	small	read 250
 REV 17:9	0	Ὧδε	small	scan
@@ -6567,7 +6359,6 @@ REV 17:14	15	βασιλεὺς	capital	scan
 REV 17:15	0	Καὶ	small	scan
 REV 17:16	0	Καὶ	small	scan
 REV 17:17	0	Ὁ	small	scan
-REV 17:17	24	τελεσθῇ	capital	scan
 REV 17:18	0	Καὶ	small	scan
 REV 18:2	0	Καὶ	small	scan
 REV 18:3	0	Ὅτι	small	scan
@@ -6576,7 +6367,6 @@ REV 18:7	0	Ὅσα	small	scan
 REV 18:8	0	Διὰ	small	scan
 REV 18:9	0	Καὶ	small	scan
 REV 18:11	0	Καὶ	small	scan
-REV 18:13	13	σεμίδαλιν	capital	scan
 REV 18:14	0	Καὶ	small	scan
 REV 18:15	0	Οἱ	small	scan
 REV 18:17	7	Καὶ	small	scan
@@ -6594,7 +6384,6 @@ REV 19:9	0	Καὶ	small	scan
 REV 19:9	14	Καὶ	small	scan
 REV 19:10	0	Καὶ	small	scan
 REV 19:12	0	Οἱ	small	scan
-REV 19:12	9	τὴν	capital	scan
 REV 19:14	0	Καὶ	small	scan
 REV 19:15	0	Καὶ	small	scan
 REV 19:16	0	Καὶ	small	scan
