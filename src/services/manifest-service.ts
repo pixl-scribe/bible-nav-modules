@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { ModuleConfig } from '../model/module-config';
-import { MODULE_FORMAT_VERSION } from './db-exporter-service';
+import { formatVersionOfFile } from './db-exporter-service';
 import { TextRoots, TREE_VERSION } from './text-tree-service';
 
 /**
@@ -57,7 +57,7 @@ export function buildManifest(
     module: {
       id: moduleId,
       version: config.version,
-      formatVersion: MODULE_FORMAT_VERSION,
+      formatVersion: formatVersionOfFile(dbFile),
       name: config.name,
       abbreviation: config.abbreviation,
       languageCode: config.languageCode,

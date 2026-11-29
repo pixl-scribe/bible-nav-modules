@@ -166,7 +166,10 @@ export function scanUsx(
       } else {
         charStack.push(style);
         const strong = readAttr(token, 'strong');
-        if (target) target.markup += `{${style}${strong ? `:${strong}` : ''}}`;
+        const morph = readAttr(token, 'x-morph');
+        if (target) {
+          target.markup += `{${style}${strong ? `:${strong}` : ''}${morph ? `:${morph}` : ''}}`;
+        }
       }
     }
   }

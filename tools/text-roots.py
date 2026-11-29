@@ -27,8 +27,13 @@ def to_items(stored):
         if isinstance(c, str):
             out.append(c)
         elif c['style'] == 'w':
-            out.append(('w', [('strong', c['strong'])], [c['txt']]))
+            if set(c) not in ({'style', 'strong', 'txt'}, {'style', 'strong', 'morph', 'txt'}):
+                raise ValueError(f'unexpected word {c}')
+            attrs = sorted((k, c[k]) for k in ('strong', 'morph') if k in c)
+            out.append(('w', attrs, [c['txt']]))
         else:
+            if set(c) != {'style', 'children'}:
+                raise ValueError(f'unexpected item {c}')
             out.append((c['style'], [], to_items(c['children'])))
     return out
 

@@ -52,7 +52,7 @@ const ALLOWED_ATTRIBUTES: Record<string, Set<string>> = {
   chapter: new Set(['style', 'number', 'sid', 'eid']),
   verse: new Set(['style', 'number', 'sid', 'eid']),
   para: new Set(['style']),
-  char: new Set(['style', 'strong']),
+  char: new Set(['style', 'strong', 'x-morph']),
   note: new Set(['style', 'caller']),
 };
 
@@ -384,7 +384,15 @@ export default class UsxParserService {
       const strong = attr(node, 'strong');
       const txt = this.plainElementText(node);
       if (!strong || txt === '') this.fail('word needs a strong and text');
-      return { style: 'w', strong, txt };
+      if (!/^[GH]\d+[a-z]?( [GH]\d+[a-z]?)*$/.test(strong)) {
+        this.fail(`unexpected Strong's number "${strong}"`);
+      }
+      const morph = attr(node, 'x-morph');
+      if (morph === undefined) return { style: 'w', strong, txt };
+      if (!/^[^\s|+]+(\|[^\s|+]+)*(\+[^\s|+]+(\|[^\s|+]+)*)*$/.test(morph)) {
+        this.fail(`unexpected morph "${morph}"`);
+      }
+      return { style: 'w', strong, morph, txt };
     }
     if (STYLED_TEXT.has(style)) {
       return {

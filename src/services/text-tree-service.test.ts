@@ -7,7 +7,7 @@ import path from 'node:path';
 import { after, before, describe, test } from 'node:test';
 import ModuleFactory from '../module-factory';
 import { ModuleConfig } from '../model/module-config';
-import { DbExporterService } from './db-exporter-service';
+import { DbExporterService, formatVersionOfFile } from './db-exporter-service';
 import {
   encodeItems,
   headingLeaf,
@@ -49,6 +49,30 @@ describe('encoding', () => {
         65 00000001 ${ascii('w')}
           00000001 00000006 ${ascii('strong')} 00000005 ${ascii('H7225')}
           00000001 74 00000009 ${ascii('beginning')}`)
+    );
+  });
+
+  test('a word with a grammar tag: morph sorts before strong', () => {
+    const items = itemsFromStored([
+      { style: 'w', strong: 'G3756 G2089', morph: 'PRT-N+ADV', txt: 'x' },
+    ]);
+    assert.deepEqual(
+      encodeItems(items),
+      hex(`00000001
+        65 00000001 ${ascii('w')}
+          00000002 00000005 ${ascii('morph')} 00000009 ${ascii('PRT-N+ADV')}
+                   00000006 ${ascii('strong')} 0000000b ${ascii('G3756 G2089')}
+          00000001 74 00000001 ${ascii('x')}`)
+    );
+  });
+
+  test('a word with an unknown key fails rather than being hashed without it', () => {
+    assert.throws(
+      () =>
+        itemsFromStored([
+          { style: 'w', strong: 'G1', lemma: 'x', txt: 'x' } as never,
+        ]),
+      /unexpected word content/
     );
   });
 
@@ -159,6 +183,7 @@ const USX = (parts: {
   layout?: string;
   closing?: string;
   strong?: boolean;
+  morph?: string;
   note?: boolean;
   red?: boolean;
   bookTitle?: string;
@@ -166,7 +191,9 @@ const USX = (parts: {
   const word =
     parts.strong === false
       ? 'LORD'
-      : '<char style="w" strong="H3068">LORD</char>';
+      : parts.morph
+        ? `<char style="w" strong="H3068" x-morph="${parts.morph}">LORD</char>`
+        : '<char style="w" strong="H3068">LORD</char>';
   const note =
     parts.note === false
       ? ''
@@ -289,6 +316,19 @@ describe('moduleRoots', () => {
     );
   });
 
+  test('a grammar tag changes the content root only, and makes format 3', () => {
+    const base = roots({});
+    const tagged = roots({ morph: 'N-NSM' });
+    assert.equal(tagged.textRoot, base.textRoot);
+    assert.notEqual(tagged.contentRoot, base.contentRoot);
+    const dbFile = path.join(dir, `test-${count - 1}.db`);
+    assert.equal(formatVersionOfFile(dbFile), 3);
+    assert.equal(
+      formatVersionOfFile(path.join(dir, `test-${count - 2}.db`)),
+      2
+    );
+  });
+
   test('the independent Python checker gives the same roots', (t) => {
     try {
       execFileSync('python3', ['--version']);
@@ -296,7 +336,11 @@ describe('moduleRoots', () => {
       t.skip('python3 is not installed');
       return;
     }
-    for (const parts of [{}, { strong: false, red: false, closing: 'Fin.' }]) {
+    for (const parts of [
+      {},
+      { strong: false, red: false, closing: 'Fin.' },
+      { morph: 'V-PAI-2P|V-PAM-2P' },
+    ]) {
       const expected = roots(parts);
       const dbFile = path.join(dir, `test-${count - 1}.db`);
       const output = execFileSync('python3', [

@@ -228,3 +228,41 @@ describe('attributes', () => {
     );
   });
 });
+
+describe('words with grammar tags (format 3)', () => {
+  test("a word keeps its grammar tag and several Strong's numbers", () => {
+    const book = parser.parseBookXml(
+      usx(
+        verse(
+          '<char style="w" strong="G3756 G2089" x-morph="PRT-N+ADV">ouketi</char> <char style="w" strong="G2518" x-morph="V-PAI-2P|V-PAM-2P">katheudete</char>'
+        )
+      )
+    );
+    assert.deepEqual(findVerse(book, 'TST 1:1').children, [
+      { style: 'w', strong: 'G3756 G2089', morph: 'PRT-N+ADV', txt: 'ouketi' },
+      ' ',
+      {
+        style: 'w',
+        strong: 'G2518',
+        morph: 'V-PAI-2P|V-PAM-2P',
+        txt: 'katheudete',
+      },
+    ]);
+  });
+
+  test('a malformed tag or number fails', () => {
+    for (const attrs of [
+      'strong="G1" x-morph="N-NSM N-ASM"',
+      'strong="G1" x-morph=""',
+      'strong="G1  G2"',
+      'strong="1"',
+    ]) {
+      assert.throws(
+        () =>
+          parser.parseBookXml(usx(verse(`<char style="w" ${attrs}>x</char>`))),
+        /unexpected|needs a strong/,
+        attrs
+      );
+    }
+  });
+});

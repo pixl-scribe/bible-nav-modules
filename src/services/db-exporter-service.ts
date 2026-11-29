@@ -13,6 +13,59 @@ import fs from 'fs';
  */
 export const MODULE_FORMAT_VERSION = 2;
 
+/**
+ * 3: a word (`w`) may also carry `morph`, its grammar tag, and its `strong`
+ * may hold several numbers separated by spaces. Written only by modules that
+ * use either, so the others stay format 2 and rebuild byte for byte, and an
+ * older reader refuses a format-3 module as too new rather than computing a
+ * different content root by skipping `morph`.
+ */
+export const WORD_DATA_FORMAT_VERSION = 3;
+
+/** The format versions a Bible module may have. */
+export const BIBLE_FORMAT_VERSIONS = [
+  MODULE_FORMAT_VERSION,
+  WORD_DATA_FORMAT_VERSION,
+];
+
+type JsonChild = string | { style: string; [key: string]: unknown };
+
+/** True if stored content has a word with `morph` or several numbers. */
+export function usesWordData(children: JsonChild[]): boolean {
+  return children.some((child) => {
+    if (typeof child === 'string') return false;
+    if (child.style === 'w') {
+      return 'morph' in child || String(child.strong).includes(' ');
+    }
+    return usesWordData((child.children as JsonChild[]) ?? []);
+  });
+}
+
+/** The format version a module's content needs. */
+export function formatVersionOf(db: Database.Database): number {
+  for (const table of ['verses', 'headings']) {
+    const rows = db.prepare(`SELECT children FROM ${table}`).all() as {
+      children: string;
+    }[];
+    for (const row of rows) {
+      if (usesWordData(JSON.parse(row.children) as JsonChild[])) {
+        return WORD_DATA_FORMAT_VERSION;
+      }
+    }
+  }
+  return MODULE_FORMAT_VERSION;
+}
+
+/** The format version of the module in a file, from its content. */
+export function formatVersionOfFile(dbFile: string): number {
+  const db = new Database(dbFile, { readonly: true });
+  try {
+    return formatVersionOf(db);
+  } finally {
+    db.close();
+  }
+}
+
 export class DbExporterService {
   private _db: Database.Database;
 
@@ -240,6 +293,9 @@ export class DbExporterService {
    * then never need -wal or -shm files, which read-only media can't hold.
    */
   public close(): void {
+    this._db
+      .prepare('UPDATE module SET formatVersion = ?')
+      .run(formatVersionOf(this._db));
     this._db.pragma('journal_mode = DELETE');
     this._db.close();
   }

@@ -161,3 +161,8 @@ exports/*.db
 
 # Packaged modules, uploaded to GitHub Releases by hand
 dist/
+
+# Scans of printed editions: kept beside the repository and in GitHub Releases (see assets/*/scans/SOURCES.md)
+assets/*/scans/*.pdf
+# STEPBible asks that its data files not be reposted (see assets/grc_scrivener/tagnt/SOURCE.md)
+assets/*/tagnt/*.txt

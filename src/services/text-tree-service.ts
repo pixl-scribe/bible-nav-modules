@@ -27,7 +27,13 @@ export interface Element {
 /** Content as stored in verses.children and headings.children. */
 type StoredChild =
   | string
-  | { style: string; strong?: string; txt?: string; children?: StoredChild[] };
+  | {
+      style: string;
+      strong?: string;
+      morph?: string;
+      txt?: string;
+      children?: StoredChild[];
+    };
 
 /** Headings that are part of the canonical text, such as Psalm titles. */
 const CANONICAL_HEADING_STYLES = new Set(['d']);
@@ -44,12 +50,20 @@ export function itemsFromStored(children: StoredChild[]): Item[] {
     if (typeof child === 'string') return child;
     const keys = Object.keys(child).sort().join(',');
     if (child.style === 'w') {
-      if (keys !== 'strong,style,txt') {
+      if (keys !== 'strong,style,txt' && keys !== 'morph,strong,style,txt') {
         throw new Error(`unexpected word content: ${JSON.stringify(child)}`);
       }
+      // Attributes in name order (spec, "Inline content").
+      const attributes: [string, string][] =
+        child.morph === undefined
+          ? [['strong', child.strong ?? '']]
+          : [
+              ['morph', child.morph],
+              ['strong', child.strong ?? ''],
+            ];
       return {
         style: 'w',
-        attributes: [['strong', child.strong ?? '']],
+        attributes,
         children: [child.txt ?? ''],
       };
     }

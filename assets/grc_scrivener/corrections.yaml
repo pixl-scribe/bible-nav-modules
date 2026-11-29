@@ -1,0 +1,62 @@
+# Readings settled in the printed editions. Each replaces the exact text
+# in one verse of grctr (after Scrivener's readings are put in) and fails
+# if that text isn't there exactly once. Greek is written as \u escapes so
+# that nothing is retyped. Scans: 1894 = Internet Archive
+# newtestamentinor00scri; 1881 text = parallelnewtesta00scri (1882).
+corrections:
+  - verse: MAT 15:25
+    text: "\u03c0\u03c1\u03bf\u03c3\u03b5\u03ba\u03cd\u03bd\u03b7\u03b5\u03b9"
+    corr: "\u03c0\u03c1\u03bf\u03c3\u03b5\u03ba\u03cd\u03bd\u03b5\u03b9"
+    evidence: "1894 p. 40 and 1882 p. 68 both print prosekunei (checked by the maintainer 2026-11-28); grctr has a stray eta"
+  - verse: MAT 16:28
+    text: "\u1f11\u03c3\u03c4\u1ff6\u03c4\u03b5\u03c2"
+    corr: "\u1f11\u03c3\u03c4\u03b7\u03ba\u03cc\u03c4\u03c9\u03bd"
+    evidence: "1894 p. 44 and 1882 p. 74 both print hesthkotwn (checked by the maintainer 2026-11-28); grctr has Stephanus's hestwtes with no SCR note"
+  - verse: MRK 9:42
+    text: "\u03c4\u03bf\u03cd\u03c4\u03bf\u03bd"
+    corr: "\u03c4\u03bf\u03cd\u03c4\u03c9\u03bd"
+    evidence: "1894 p. 114 prints touton with omega (split tou-twn across the line; checked by the maintainer 2026-11-28); grctr has omicron, a typo"
+  - verse: LUK 8:43
+    text: "\u1f30\u03b1\u03c4\u03c1\u03bf\u1fd6\u03c2"
+    corr: "\u1f30\u03b1\u03c4\u03c1\u03bf\u1f7a\u03c2"
+    evidence: "1894 p. 172 prints eis iatrous, accusative (checked by the maintainer 2026-11-28), as Robinson has it; grctr has the dative"
+  - verse: ACT 24:13
+    text: "\u03c0\u03b1\u03c1\u03b1\u03c3\u03c4\u1fc6\u03c3\u03b1\u03af \u03bc\u03b5 \u03b4\u03cd\u03bd\u03b1\u03bd\u03c4\u03b1\u03b9"
+    corr: "\u03c0\u03b1\u03c1\u03b1\u03c3\u03c4\u1fc6\u03c3\u03b1\u03b9 \u03b4\u03cd\u03bd\u03b1\u03bd\u03c4\u03b1\u03b9"
+    evidence: "1894 p. 374 prints parasthsai dunantai without me (checked by the maintainer 2026-11-28), as Robinson has it; the 1881 text (parallelnewtesta00scri p. 616) omits me too, so grctr's note giving me as Scrivener's reading is wrong; without the enclitic, parasthsai has no second accent"
+  - verse: REV 9:7
+    text: "\u03c7\u03c1\u03c5\u03c3\u03bf\u1fd6"
+    corr: "\u03c7\u03c1\u03c5\u03c3\u1ff7"
+    evidence: "1894 p. 616 prints homoioi chrusw (checked by the maintainer 2026-11-28), as Robinson has it; grctr has chrusoi"
+  - verse: REV 14:2
+    text: "\u03c6\u03c9\u03bd\u1f74 \u1f24\u03ba\u03bf\u03c5\u03c3\u03b1"
+    corr: "\u03c6\u03c9\u03bd\u1f74\u03bd \u1f24\u03ba\u03bf\u03c5\u03c3\u03b1"
+    evidence: "1894 p. 627 prints kai fwnhn hkousa (checked by the maintainer 2026-11-28), as Robinson has it; grctr has fwnh"
+  - verse: REV 22:13
+    text: "\u1f00\u03c1\u03c7\u1f74 \u03ba\u03b1\u1f76 \u03c4\u1f78 \u03c4\u03ad\u03bb\u03bf\u03c2"
+    corr: "\u1f00\u03c1\u03c7\u1f74 \u03ba\u03b1\u1f76 \u03c4\u03ad\u03bb\u03bf\u03c2"
+    evidence: "1894 p. 646 prints to A kai to W, arch kai telos, without the article before telos (checked by the maintainer 2026-11-28), as Robinson has it; the 1881 text (parallelnewtesta00scri p. 1084) agrees, its margin giving the Revised Version's h arch kai to telos"
+  - verse: MRK 4:8
+    text: "\u1f10\u03bd \u03c4\u03c1\u03b9\u03ac\u03ba\u03bf\u03bd\u03c4\u03b1"
+    corr: "\u1f13\u03bd \u03c4\u03c1\u03b9\u03ac\u03ba\u03bf\u03bd\u03c4\u03b1"
+    evidence: "1894 p. 94 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in)"
+  - verse: MRK 4:8
+    text: "\u1f10\u03bd \u1f11\u03be\u03ae\u03ba\u03bf\u03bd\u03c4\u03b1"
+    corr: "\u1f13\u03bd \u1f11\u03be\u03ae\u03ba\u03bf\u03bd\u03c4\u03b1"
+    evidence: "1894 p. 94 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in)"
+  - verse: MRK 4:8
+    text: "\u1f10\u03bd \u1f11\u03ba\u03b1\u03c4\u03cc\u03bd"
+    corr: "\u1f13\u03bd \u1f11\u03ba\u03b1\u03c4\u03cc\u03bd"
+    evidence: "1894 p. 94 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in)"
+  - verse: MRK 4:20
+    text: "\u1f10\u03bd \u03c4\u03c1\u03b9\u03ac\u03ba\u03bf\u03bd\u03c4\u03b1"
+    corr: "\u1f13\u03bd \u03c4\u03c1\u03b9\u03ac\u03ba\u03bf\u03bd\u03c4\u03b1"
+    evidence: "1894 p. 95 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in)"
+  - verse: MRK 4:20
+    text: "\u1f10\u03bd \u1f11\u03be\u03ae\u03ba\u03bf\u03bd\u03c4\u03b1"
+    corr: "\u1f13\u03bd \u1f11\u03be\u03ae\u03ba\u03bf\u03bd\u03c4\u03b1"
+    evidence: "1894 p. 95 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in)"
+  - verse: MRK 4:20
+    text: "\u1f10\u03bd \u1f11\u03ba\u03b1\u03c4\u03cc\u03bd"
+    corr: "\u1f13\u03bd \u1f11\u03ba\u03b1\u03c4\u03cc\u03bd"
+    evidence: "1894 p. 95 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in)"

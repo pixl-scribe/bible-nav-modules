@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import Database from 'better-sqlite3';
-import { MODULE_FORMAT_VERSION } from './db-exporter-service';
+import { formatVersionOf } from './db-exporter-service';
 import {
   collapse,
   ParagraphLayout,
@@ -23,7 +23,13 @@ const squeeze = (text: string): string => text.replace(/\s+/g, '');
 /** A child as stored in verses.children or headings.children. */
 type StoredChild =
   | string
-  | { style: string; txt?: string; strong?: string; children?: StoredChild[] };
+  | {
+      style: string;
+      txt?: string;
+      strong?: string;
+      morph?: string;
+      children?: StoredChild[];
+    };
 
 function storedText(children: StoredChild[]): string {
   return children
@@ -41,7 +47,9 @@ function storedMarkup(children: StoredChild[]): string {
     .map((child) => {
       if (typeof child === 'string') return child;
       const name =
-        child.style === 'w' ? `w:${child.strong}` : (child.style as string);
+        child.style === 'w'
+          ? `w:${child.strong}${child.morph === undefined ? '' : `:${child.morph}`}`
+          : (child.style as string);
       const inner =
         child.style === 'w'
           ? (child.txt ?? '')
@@ -115,8 +123,11 @@ export function verifyModule(dbFile: string, usxDir: string): VerifySummary {
     const { formatVersion } = db
       .prepare('SELECT formatVersion FROM module')
       .get() as { formatVersion: number };
-    if (formatVersion !== MODULE_FORMAT_VERSION) {
-      errors.push(`module has format version ${formatVersion}`);
+    const needed = formatVersionOf(db);
+    if (formatVersion !== needed) {
+      errors.push(
+        `module has format version ${formatVersion}, its content needs ${needed}`
+      );
     }
 
     const books = db.prepare('SELECT * FROM books ORDER BY id').all() as Record<

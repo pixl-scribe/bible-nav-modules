@@ -109,10 +109,18 @@ items like this:
 |---|---|
 | `"..."` | text |
 | `{"style": "w", "strong": S, "txt": T}` | element `w`, attribute `strong` = S, children: one text item T |
+| `{"style": "w", "strong": S, "morph": M, "txt": T}` | element `w`, attributes `morph` = M and `strong` = S, children: one text item T (format 3) |
 | `{"style": X, "children": [...]}` | element X, no attributes, those children |
 
 So a footnote, `{"style": "f", "children": [...]}`, is element `f`, and its
-parts (`fr`, `ft`, ...) are its child elements.
+parts (`fr`, `ft`, ...) are its child elements. Any other key fails: a
+reader that skipped one would compute a different content root.
+
+In format 3, `strong` may hold several numbers separated by single spaces
+(a word the source counts as two), and a word may carry `morph`, its grammar
+tag (with `|` between possible parsings and `+` between the parts of a
+word counted as two; no spaces). Both are attribute values
+like any other; the text view drops them, so the text root doesn't change.
 
 An item is encoded as:
 

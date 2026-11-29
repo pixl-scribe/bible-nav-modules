@@ -4,7 +4,7 @@ import { createPrivateKey } from 'crypto';
 import UsxParserService from './services/usx-parser-service';
 import {
   DbExporterService,
-  MODULE_FORMAT_VERSION,
+  formatVersionOfFile,
 } from './services/db-exporter-service';
 import { VerseCountService } from './services/verse-count-service';
 import ModuleConfigService from './services/module-config-service';
@@ -256,7 +256,7 @@ export default class ModuleFactory {
     expect(
       'module.formatVersion',
       manifest.module?.formatVersion,
-      MODULE_FORMAT_VERSION
+      formatVersionOfFile(files.db)
     );
     expect('file.name', manifest.file?.name, path.basename(files.db));
     expect('file.size', manifest.file?.size, fs.statSync(files.db).size);

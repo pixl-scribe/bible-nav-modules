@@ -1,0 +1,481 @@
+#!/usr/bin/env python3
+"""
+Builds the Scrivener 1894 Textus Receptus (module grc_scrivener) as USX.
+
+Decided with the maintainer 2026-11-28: the target edition is F. H. A.
+Scrivener's 1894 Cambridge text, the one the Trinitarian Bible Society
+still prints. No accented digital Scrivener 1894 with a known source
+exists, so it is put together from two public-domain sources, both locked
+in assets/grc_scrivener/:
+
+- ebible/grctr_usfm.zip: eBible.org's grctr (Robert Adam Boyd, 2022), an
+  accented text that follows the majority of Stephanus 1550, Elzevir 1624
+  and Scrivener 1881 and footnotes the third edition's reading, naming it
+  (ST, ELZ, SCR). tools/import-ebible.py checks eBible's PGP signature and
+  converts it to USX; those files are kept unchanged in grctr/.
+- robinson/*.UTR: Maurice A. Robinson's parsed Textus Receptus
+  (github byztxt/greektext-textus-receptus, commit 33af6e9361f8, "Public
+  Domain. Copy freely"), unaccented, with a Strong's number and a grammar
+  tag on every word, marking Stephanus 1550 against Scrivener 1894 as
+  | A | B |.
+
+What this does, verse by verse:
+
+1. Takes grctr's text and, wherever a footnote names SCR, puts in
+   Scrivener's reading in place of the words it replaces. Every note is then
+   left out (the others name only Stephanus or Elzevir, whose readings
+   Scrivener doesn't share there).
+2. Applies corrections.yaml: readings settled in the 1894 print.
+3. Gives every word Robinson's Strong's number and grammar tag (his B
+   side, Scrivener), matching words chapter by chapter after taking away
+   accents, case, movable nu and the sigma of houto(s). Where the words
+   don't match one for one, they are left untagged and listed.
+   A word's tag is Robinson's code; where he gives two possible parsings
+   they are joined with | (Mt 26:45 V-PAI-2P|V-PAM-2P), and where one word
+   here is two of his, their tags are joined with + and their numbers
+   listed in order (ouketi: G3756 G2089, PRT-N+ADV).
+4. Lays the text out in the KJV's paragraphs (whole verses only), as
+   Webster's was: grctr's own layout is Boyd's (verses split across poetic
+   lines), not Scrivener's. grctr's 14 subscriptions to the epistles
+   ("Pros Rhomaious egraphe apo Korinthou ...") are left out: Scrivener's
+   1894 doesn't print them (checked by the maintainer 2026-11-28 at the end
+   of Romans, 1894 p. 418; the OCR of the whole book has none).
+
+    tools/venv/bin/python -I tools/import-ebible.py convert grc_scrivener   # then move the USX into grctr/
+    tools/venv/bin/python -I tools/build-scrivener.py
+    tools/venv/bin/python -I tools/check-scrivener.py
+
+Writes assets/grc_scrivener/<book>.usx, SHA256SUMS, and report.txt.
+"""
+import collections
+import difflib
+import hashlib
+import re
+import sys
+import unicodedata
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+import yaml
+
+HERE = Path('assets/grc_scrivener')
+KJV = Path('assets/eng_kjv')
+
+BOOKS = [  # USX code, Robinson's file
+    ('MAT', 'MT'), ('MRK', 'MR'), ('LUK', 'LU'), ('JHN', 'JOH'), ('ACT', 'AC'),
+    ('ROM', 'RO'), ('1CO', '1CO'), ('2CO', '2CO'), ('GAL', 'GA'), ('EPH', 'EPH'),
+    ('PHP', 'PHP'), ('COL', 'COL'), ('1TH', '1TH'), ('2TH', '2TH'), ('1TI', '1TI'),
+    ('2TI', '2TI'), ('TIT', 'TIT'), ('PHM', 'PHM'), ('HEB', 'HEB'), ('JAS', 'JAS'),
+    ('1PE', '1PE'), ('2PE', '2PE'), ('1JN', '1JO'), ('2JN', '2JO'), ('3JN', '3JO'),
+    ('JUD', 'JUDE'), ('REV', 'RE')]
+
+WORD = re.compile(r'[^\W\d_]+')
+# Robinson's transliteration (v is final sigma; the stigma of Rev 13:18 is
+# written as v too, after the letters chi and xi).
+LATIN = dict(zip('αβγδεζηθικλμνξοπρσςτυφχψωϛ', 'abgdezhqiklmnxoprsvtufcywv'))
+
+
+def fail(message):
+    sys.exit(f'build-scrivener: {message}')
+
+
+def sha256(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def latin(word):
+    """A Greek word as Robinson writes it: no accents, lower case."""
+    bare = ''.join(c for c in unicodedata.normalize('NFD', word.lower())
+                   if not unicodedata.combining(c))
+    out = ''.join(LATIN.get(c, '') for c in bare)
+    if len(out) != len(bare):
+        fail(f'cannot transliterate {word!r}')
+    return out
+
+
+def key(latin_word):
+    """What two spellings of one word share: movable nu and the sigma of
+    houtos are left out, final sigma is sigma."""
+    w = latin_word.replace('v', 's')
+    if w == 'outws':
+        return 'outw'
+    return re.sub(r'(?<=[ei])n$', '', w)
+
+
+# ---------------------------------------------------------------- grctr --
+
+class Verse:
+    def __init__(self, sid):
+        self.sid = sid
+        self.items = []     # ('w', text, strong or None) or ('t', text)
+        self.notes = []     # (index into items where the note stood, text)
+        self.subscription = None
+
+
+def text_items(text):
+    """Plain text split into words and the rest."""
+    items, at = [], 0
+    for m in WORD.finditer(text):
+        if m.start() > at:
+            items.append(('t', text[at:m.start()]))
+        items.append(('w', m.group(), None))
+        at = m.end()
+    if at < len(text):
+        items.append(('t', text[at:]))
+    return items
+
+
+def read_grctr(code):
+    """[Verse] in order, and the book's front matter {style: [text]}."""
+    root = ET.parse(HERE / 'grctr' / f'{code.lower()}.usx').getroot()
+    verses, front = [], collections.defaultdict(list)
+    current = None
+    target = None       # where text goes: a Verse's items or a subscription
+
+    def add_text(text):
+        if text and target is not None:
+            target.extend(text_items(text))
+        elif text and text.strip():
+            fail(f'{code}: text outside a verse: {text!r}')
+
+    def walk(node):
+        nonlocal current, target
+        for child in node:
+            tag, style = child.tag, child.get('style')
+            if tag == 'verse' and child.get('sid'):
+                current = Verse(child.get('sid'))
+                verses.append(current)
+                target = current.items
+            elif tag == 'verse':
+                target = None
+            elif tag == 'char' and style == 'w':
+                if target is None:
+                    fail(f'{code}: a word outside a verse')
+                words = WORD.findall(child.text or '')
+                if words != [child.text]:
+                    fail(f'{code}: a tagged word that is not one word: {child.text!r}')
+                target.append(('w', child.text, child.get('strong')))
+            elif tag == 'note':
+                body = ''.join(child.itertext())
+                current.notes.append((len(current.items), child))
+            elif tag == 'char':
+                fail(f'{code}: char style {style}')
+            else:
+                fail(f'{code}: element {tag}')
+            add_text(child.tail)
+
+    for node in root:
+        style = node.get('style')
+        if node.tag == 'book' or node.tag == 'chapter':
+            continue
+        if node.tag != 'para':
+            fail(f'{code}: element {node.tag}')
+        if style in ('h', 'toc1', 'toc2', 'toc3', 'mt1', 'mt2'):
+            front[style].append(node.text or '')
+            continue
+        if style == 'b':
+            continue
+        if style == 'd':
+            # A subscription: inside the last verse, as its own paragraph.
+            if current is None or current.subscription is not None:
+                fail(f'{code}: a subscription out of place')
+            current.subscription = []
+            saved, target = target, current.subscription
+            add_text(node.text)
+            walk(node)
+            target = saved
+            continue
+        if style not in ('p', 'q1', 'm', 'nb'):
+            fail(f'{code}: paragraph style {style}')
+        # A verse that runs on into a new paragraph (a quotation set as
+        # poetry) needs a space where the line broke.
+        if target is not None and target and not target[-1][1].endswith(' '):
+            target.append(('t', ' '))
+        add_text(node.text)
+        walk(node)
+    return verses, front
+
+
+NOTE = re.compile(r'(.*?)\s*¦\s*(.*?)\s+((?:ST|ELZ|SCR)(?:\s*,?\s*(?:ST|ELZ|SCR))*)')
+
+
+def apply_scrivener(verse, log):
+    """Puts in the readings grctr footnotes as Scrivener's, and drops all
+    notes."""
+    for at, note in reversed(verse.notes):
+        parts = {c.get('style'): ''.join(c.itertext()).strip() for c in note}
+        if set(parts) != {'fr', 'ft'}:
+            fail(f'{verse.sid}: a note with parts {sorted(parts)}')
+        m = NOTE.fullmatch(parts['ft'])
+        if not m:
+            fail(f'{verse.sid}: cannot read the note {parts["ft"]!r}')
+        base, reading, editions = m.groups()
+        if 'SCR' not in editions:
+            continue
+        # The note stands before the text it is about, and its two readings
+        # are exact text, punctuation included ("γῆν ¦ γῆν, μὴ ..."): the
+        # text after the note must start with the first, which the second
+        # replaces. A dash alone means no words.
+        DASH = '\u2014'
+        after = render_items(verse.items[at:])
+        if base == DASH:
+            changed = reading + ' ' + after
+        elif not after.startswith(base):
+            fail(f'{verse.sid}: the note {parts["ft"]!r} does not match the text after it')
+        elif reading == DASH:
+            changed = after[len(base):].lstrip(' ')
+        else:
+            changed = reading + after[len(base):]
+        verse.items[at:] = text_items(changed)
+        log.append(f'{verse.sid}: {base} -> {reading}')
+    verse.notes = []
+
+
+# ------------------------------------------------------------- Robinson --
+
+def read_robinson(name):
+    """{chapter: [(latin word, [strong], morph, verse number)]} for the
+    Scrivener side."""
+    text = (HERE / 'robinson' / f'{name}.UTR').read_text('ascii')
+    # Choose Scrivener's side of | A | B |.
+    text = re.sub(r'\|([^|]*)\|([^|]*)\|', lambda m: f' {m.group(2)} ', text)
+    if '|' in text:
+        fail(f'{name}: an unpaired |')
+    chapters = collections.defaultdict(list)
+    tokens = text.split()
+    chapter = verse = None
+    word = None
+    for tok in tokens:
+        if m := re.fullmatch(r'(\d+):(\d+)', tok):
+            chapter, verse = int(m.group(1)), int(m.group(2))
+        elif re.fullmatch(r'\(\d+:\d+\)', tok):
+            continue    # where Robinson's other edition starts a verse
+        elif re.fullmatch(r'[a-z]+', tok):
+            # [latin, [parsings], verse]; a parsing is [numbers, tag]. A
+            # number after a tag starts another parsing of the same word
+            # (Robinson gives two where a form is ambiguous, Mt 26:45).
+            word = [tok, [[[], None]], verse]
+            chapters[chapter].append(word)
+        elif re.fullmatch(r'\d+', tok):
+            if word[1][-1][1] is not None:
+                word[1].append([[], None])
+            word[1][-1][0].append(tok)
+        elif m := re.fullmatch(r'\{([A-Z0-9-]+)\}', tok):
+            if word[1][-1][1] is not None:
+                fail(f'{name} {chapter}:{verse}: two tags in a row')
+            word[1][-1][1] = m.group(1)
+        else:
+            fail(f'{name} {chapter}:{verse}: unexpected {tok!r}')
+    out = {}
+    for chapter, words in chapters.items():
+        out[chapter] = []
+        for latin_word, parsings, v in words:
+            strongs, tags = [], []
+            for numbers, tag in parsings:
+                if tag is None or not numbers:
+                    fail(f'{name} {chapter}:{v}: {latin_word} has no tag or number')
+                # A verb has its Strong's number and then a tense-voice-mood
+                # number, which the tag already says; drop it. A 0 marks a
+                # word Strong's gives no number of its own (eanper).
+                if tag.startswith('V-'):
+                    if len(numbers) != 2:
+                        fail(f'{name} {chapter}:{v}: verb {latin_word} with numbers {numbers}')
+                    numbers = numbers[:1]
+                for n in numbers:
+                    g = 'G' + n.zfill(4)
+                    if n != '0' and g not in strongs:
+                        strongs.append(g)
+                tags.append(tag)
+            if not strongs:
+                fail(f'{name} {chapter}:{v}: {latin_word} has no Strong\'s number')
+            out[chapter].append((latin_word, strongs, '|'.join(tags), v))
+    return out
+
+
+# ---------------------------------------------------------- corrections --
+
+def load_corrections():
+    path = HERE / 'corrections.yaml'
+    if not path.exists():
+        return []
+    data = yaml.safe_load(path.read_text('utf-8')) or {}
+    return data.get('corrections', [])
+
+
+def apply_corrections(verses, corrections, log):
+    by_sid = {v.sid: v for v in verses}
+    used = 0
+    for c in corrections:
+        verse = by_sid.get(c['verse'])
+        if verse is None:
+            continue
+        old, new = c['text'], c['corr']
+        joined = render_items(verse.items)
+        if joined.count(old) != 1:
+            fail(f'{c["verse"]}: correction text {old!r} found {joined.count(old)} times')
+        verse.items = text_items(joined.replace(old, new))
+        log.append(f'{c["verse"]}: {old} -> {new} ({c["evidence"]})')
+        used += 1
+    return used
+
+
+def render_items(items):
+    return ''.join(i[1] for i in items)
+
+
+# ---------------------------------------------------------------- align --
+
+def tag_chapter(verses, robinson, report):
+    """Gives each word of the chapter Robinson's number and tag."""
+    ours = [(v, n) for v in verses for n, it in enumerate(v.items) if it[0] == 'w']
+    a = [key(latin(v.items[n][1])) for v, n in ours]
+    b = [key(w[0]) for w in robinson]
+    tags = {}
+    sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        if op == 'equal':
+            for i, j in zip(range(i1, i2), range(j1, j2)):
+                tags[i] = robinson[j]
+            continue
+        here = ' '.join(ours[i][0].items[ours[i][1]][1] for i in range(i1, i2))
+        there = ' '.join(robinson[j][0] for j in range(j1, j2))
+        if ''.join(a[i1:i2]) == ''.join(b[j1:j2]) and i2 - i1 == 1:
+            # One word here for two or more in Robinson (ouketi, ek
+            # perissou): keep every number, and the tags joined.
+            j = range(j1, j2)
+            tags[i1] = ('', [n for k in j for n in robinson[k][1]],
+                        '+'.join(robinson[k][2] for k in j), None)
+            report['joined'].append(f'{ours[i1][0].sid}: {here} = {there}')
+            continue
+        sid = ours[i1][0].sid if i1 < len(ours) else verses[-1].sid
+        report['untagged'].append(f'{sid}: ours "{here}" | Robinson "{there}"')
+    for i, (v, n) in enumerate(ours):
+        it = v.items[n]
+        if i in tags:
+            _, numbers, morph, _ = tags[i]
+            v.items[n] = ('w', it[1], ' '.join(numbers), morph)
+            if it[2] and it[2] != numbers[0]:
+                report['strong'][(it[2], numbers[0])] += 1
+        else:
+            v.items[n] = ('t', it[1])
+
+
+# --------------------------------------------------------------- output --
+
+def esc(text):
+    return text.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+
+
+def inline(items):
+    out = []
+    for it in items:
+        if it[0] == 'w' and len(it) == 4:
+            out.append(f'<char style="w" strong="{it[2]}" x-morph="{it[3]}">{esc(it[1])}</char>')
+        else:
+            out.append(esc(it[1]))
+    return ''.join(out).strip()
+
+
+def kjv_layout(code):
+    """[(chapter sid, [(style, [verse sids])])] from the KJV's USX."""
+    xml = (KJV / f'{code.lower()}.usx').read_text('utf-8')
+    layout, chapter = [], None
+    for m in re.finditer(r'<chapter [^>]*sid="([^"]+)"[^>]*/>|<para style="([a-z0-9]+)"\s*/>|'
+                         r'<para style="([a-z0-9]+)"[^>]*>(.*?)</para>', xml, re.S):
+        if m.group(1):
+            chapter = (m.group(1), [])
+            layout.append(chapter)
+        elif m.group(3) in ('p', 'q1'):
+            chapter[1].append((m.group(3), re.findall(r'<verse [^>]*sid="([^"]+)"', m.group(4))))
+    return layout
+
+
+def kjv_front(code):
+    xml = (KJV / f'{code.lower()}.usx').read_text('utf-8')
+    return {s: t for s, t in re.findall(r'<para style="(toc2|toc3)">([^<]*)</para>', xml)}
+
+
+def write_book(code, verses, front):
+    by_sid = {v.sid: v for v in verses}
+    kjv = kjv_front(code)
+    lines = ['<?xml version="1.0" encoding="utf-8"?>',
+             f'<usx version="3.1"><book style="id" code="{code}">Scrivener 1894 Textus Receptus</book>']
+    for style in ('h', 'toc1'):
+        if len(front[style]) != 1:
+            fail(f'{code}: {style} given {len(front[style])} times')
+        lines.append(f'  <para style="{style}">{esc(front[style][0])}</para>')
+    # Book names stay Greek; the short names used for references are the
+    # KJV's, since references are typed in English everywhere.
+    for style in ('toc2', 'toc3'):
+        lines.append(f'  <para style="{style}">{esc(kjv[style])}</para>')
+    lines.append(f'  <para style="mt1">{esc(" ".join(front["mt1"]))}</para>')
+    for t in front.get('mt2', []):
+        lines.append(f'  <para style="mt2">{esc(t)}</para>')
+    seen = set()
+    for chapter, paras in kjv_layout(code):
+        number = chapter.split()[1]
+        lines.append(f'  <chapter style="c" number="{number}" sid="{chapter}" />')
+        for style, sids in paras:
+            body = []
+            for sid in sids:
+                v = by_sid.get(sid)
+                if v is None:
+                    fail(f'{sid} is in the KJV but not in grctr')
+                seen.add(sid)
+                n = sid.split(':')[1]
+                body.append(f'<verse style="v" number="{n}" sid="{sid}" />{inline(v.items)}<verse eid="{sid}" />')
+            lines.append(f'  <para style="{style}">' + ' '.join(body) + '</para>')
+        lines.append(f'  <chapter eid="{chapter}" />')
+    missing = set(by_sid) - seen
+    if missing:
+        fail(f'{code}: verses not in the KJV layout: {sorted(missing)}')
+    lines[-1] += '</usx>'
+    (HERE / f'{code.lower()}.usx').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+
+
+def main():
+    corrections = load_corrections()
+    log, used = [], 0
+    report = {'joined': [], 'untagged': [], 'strong': collections.Counter()}
+    words = tagged = 0
+    sums = []
+    for code, rname in BOOKS:
+        verses, front = read_grctr(code)
+        for v in verses:
+            apply_scrivener(v, log)
+        used += apply_corrections(verses, corrections, log)
+        robinson = read_robinson(rname)
+        chapters = collections.defaultdict(list)
+        for v in verses:
+            chapters[int(v.sid.split()[1].split(':')[0])].append(v)
+        if set(chapters) != set(robinson):
+            fail(f'{code}: chapters differ from Robinson\'s')
+        for ch, vs in chapters.items():
+            tag_chapter(vs, robinson[ch], report)
+        for v in verses:
+            for it in v.items:
+                if it[0] == 'w' or (it[0] == 't' and WORD.fullmatch(it[1])):
+                    words += 1
+                    tagged += it[0] == 'w'
+        write_book(code, verses, front)
+        name = f'{code.lower()}.usx'
+        sums.append(f'{sha256((HERE / name).read_bytes())}  {name}')
+    if used != len(corrections):
+        fail(f'{len(corrections) - used} corrections name verses not found')
+    sums.sort(key=lambda line: line[66:])
+    (HERE / 'SHA256SUMS').write_text('\n'.join(sums) + '\n')
+    out = [f'Words {words}, tagged {tagged} ({100 * tagged / words:.2f}%).',
+           f'\nScrivener readings put in from grctr\'s notes and corrections ({len(log)}):']
+    out += log
+    out.append(f'\nOne word here, several in Robinson ({len(report["joined"])}):')
+    out += report['joined']
+    out.append(f'\nLeft untagged ({len(report["untagged"])}):')
+    out += report['untagged']
+    out.append('\nStrong\'s numbers where grctr and Robinson differ (grctr -> Robinson, count):')
+    out += [f'{a} -> {b}  {n}' for (a, b), n in report['strong'].most_common()]
+    (HERE / 'report.txt').write_text('\n'.join(out) + '\n', encoding='utf-8')
+    print(out[0], f'{len(log)} readings, {len(report["untagged"])} untagged runs; see {HERE}/report.txt')
+
+
+if __name__ == '__main__':
+    main()

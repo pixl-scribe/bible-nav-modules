@@ -1,0 +1,278 @@
+Words 140651, tagged 140627 (99.98%).
+
+Scrivener readings put in from grctr's notes and corrections (122):
+MAT 2:11: εὗρον -> εἶδον
+MAT 2:23: Ναζαρέτ -> Ναζαρέθ
+MAT 4:13: Ναζαρέτ -> Ναζαρέθ
+MAT 9:18: ἄρχων -> ἄρχων εἷς
+MAT 9:33: ὅτι -> —
+MAT 10:10: ῥάβδον -> ῥάβδους
+MAT 10:25: Βεελζεβοὺλ -> Βεελζεβοὺβ
+MAT 11:21: Βηθσαϊδάν -> Βηθσαϊδά
+MAT 13:24: σπείροντι -> σπείραντι
+MAT 15:25: προσεκύνηει -> προσεκύνει (1894 p. 40 and 1882 p. 68 both print prosekunei (checked by the maintainer 2026-11-28); grctr has a stray eta)
+MAT 16:28: ἑστῶτες -> ἑστηκότων (1894 p. 44 and 1882 p. 74 both print hesthkotwn (checked by the maintainer 2026-11-28); grctr has Stephanus's hestwtes with no SCR note)
+MRK 4:18: οὗτοί εἰσιν -> —
+MRK 5:38: κλαίοντας -> καὶ κλαίοντας
+MRK 6:45: Βηθσαϊδάν -> Βηθσαϊδά
+MRK 6:53: Γενησαρέτ -> Γεννησαρέτ
+MRK 8:14: ἐπελάθοντο -> ἐπελάθοντο οἱ μαθηταὶ
+MRK 8:22: Βηθσαϊδάν -> Βηθσαϊδά
+MRK 8:24: ἀνθρώπους, ὅτι ὡς δένδρα ὁρῶ -> ἀνθρώπους ὡς δένδρα
+MRK 9:42: μικρῶν -> μικρῶν τούτον
+MRK 13:9: σταθήσεσθε -> ἀχθήσεσθε
+MRK 15:3: πολλά· -> πολλά· αὐτὸς δὲ οὐδὲν ἀπεκρίνατο.
+MRK 9:42: τούτον -> τούτων (1894 p. 114 prints touton with omega (split tou-twn across the line; checked by the maintainer 2026-11-28); grctr has omicron, a typo)
+MRK 4:8: ἐν τριάκοντα -> ἓν τριάκοντα (1894 p. 94 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in))
+MRK 4:8: ἐν ἑξήκοντα -> ἓν ἑξήκοντα (1894 p. 94 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in))
+MRK 4:8: ἐν ἑκατόν -> ἓν ἑκατόν (1894 p. 94 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in))
+MRK 4:20: ἐν τριάκοντα -> ἓν τριάκοντα (1894 p. 95 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in))
+MRK 4:20: ἐν ἑξήκοντα -> ἓν ἑξήκοντα (1894 p. 95 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in))
+MRK 4:20: ἐν ἑκατόν -> ἓν ἑκατόν (1894 p. 95 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in))
+LUK 1:35: γεννώμενον -> γεννώμενον ἐκ σοῦ
+LUK 2:25: Συμεών -> Σιμεών
+LUK 2:34: Συμεών -> Σιμεών
+LUK 3:30: Συμεών -> Σιμεών
+LUK 3:31: Μαϊνάν -> Μενάμ
+LUK 6:34: ἐλπίζετε -> ἐλπίζητε
+LUK 6:37: Καὶ μὴ -> Μὴ
+LUK 8:31: παρεκάλει -> παρεκάλουν
+LUK 12:20: Ἄφρων -> Ἄφρον
+LUK 12:56: τῆς γῆς καὶ τοῦ οὐρανοῦ -> τοῦ οὐρανοῦ καὶ τῆς γῆς
+LUK 16:8: τὴν -> —
+LUK 20:32: δὲ -> —
+LUK 22:42: βούλει παρενεγκεῖν -> βούλει, παρένεγκε
+LUK 8:43: ἰατροῖς -> ἰατροὺς (1894 p. 172 prints eis iatrous, accusative (checked by the maintainer 2026-11-28), as Robinson has it; grctr has the dative)
+JHN 4:37: ὁ -> —
+JHN 5:5: τριακονταοκτὼ -> τριάκοντα καὶ ὀκτὼ
+JHN 8:6: γῆν -> γῆν, μὴ προσποιούμενος
+JHN 8:42: οὖν -> —
+JHN 12:6: ἀλλ᾿ -> ἀλλὰ
+JHN 12:19: οὐδέν; -> οὐδέν·
+JHN 16:25: ἀλλ᾿ -> —
+JHN 18:15: ὁ -> —
+JHN 19:31: ἵνα μὴ μείνῃ ἐπὶ τοῦ σταυροῦ τὰ σώματα ἐν τῷ σαββάτῳ, ἐπεὶ Παρασκευὴ ἦν -> ἐπεὶ Παρασκευὴ ἦν, ἵνα μὴ μείνῃ ἐπὶ τοῦ σταυροῦ τὰ σώματα ἐν τῷ σαββάτῳ
+ACT 1:4: συναλιζόμενος -> συναλιζόμενος μετ᾿ αὐτῶν
+ACT 1:24: ἕνα ὃν -> ὃν ἕνα
+ACT 3:3: λαβεῖν -> —
+ACT 7:16: Συχέμ -> Σιχέμ
+ACT 7:16: Ἐμμὸρ -> Ἐμὸρ
+ACT 7:16: Συχέμ -> Σιχέμ
+ACT 7:44: ἐν -> —
+ACT 8:13: σημεῖα καὶ δυνάμεις μεγάλας γινομένας -> δυνάμεις καὶ σημεῖα γινόμενα
+ACT 8:28: καὶ -> —
+ACT 21:4: τοὺς -> —
+ACT 22:25: προέτεινεν -> προέτειναν
+ACT 25:5: ἐστὶν -> ἐστὶν ἄτοπον
+ACT 26:3: σὲ -> σὲ εἰδὼς
+ACT 26:18: τοῦ ἐπιστρέψαι -> καὶ ἐπιστρέψαι
+ACT 27:3: φίλους -> τοὺς φίλους
+ACT 27:29: ἐκπέσωσιν -> ἐκπέσωμεν
+ACT 24:13: παραστῆσαί με δύνανται -> παραστῆσαι δύνανται (1894 p. 374 prints parasthsai dunantai without me (checked by the maintainer 2026-11-28), as Robinson has it; the 1881 text (parallelnewtesta00scri p. 616) omits me too, so grctr's note giving me as Scrivener's reading is wrong; without the enclitic, parasthsai has no second accent)
+ROM 16:27: ᾧ -> —
+1CO 14:10: αὐτῶν -> —
+2CO 3:1: Εἰ -> Ἢ
+EPH 6:7: τῷ -> ὡς τῷ
+EPH 6:24: Ἀμήν. -> —
+PHP 1:30: ἴδετε -> εἴδετε
+PHP 4:12: δὲ -> καὶ
+COL 1:24: Νῦν -> Ὃς νῦν
+COL 2:13: συνεζωποίησε -> συνεζῳοποίησε
+1TH 1:9: ἔχομεν -> ἔσχομεν
+2TH 2:4: πάντα -> πᾶν τὸ
+2TH 3:5: ὑπομονὴν -> τὴν ὑπομονὴν
+1TI 1:2: Χριστοῦ Ἰησοῦ -> Ἰησοῦ Χριστοῦ
+HEB 6:10: ἐνεδείξασθε -> ἐνδείξασθε
+HEB 9:1: σκηνὴ -> —
+HEB 11:4: λαλεῖται -> λαλεῖ
+HEB 12:24: τὸν -> τὸ
+JAS 2:18: ἐκ -> χωρὶς
+JAS 2:24: μόνον; -> μόνον.
+JAS 4:15: ζήσωμεν -> ζήσομεν
+JAS 5:9: κριτὴς -> ὁ κριτὴς
+1PE 1:4: ἡμᾶς -> ὑμᾶς
+1PE 1:8: εἰδότες -> ἰδόντες
+2PE 1:1: Συμεὼν -> Σίμων
+2PE 1:21: οἱ -> —
+2PE 2:9: πειρασμοῦ -> πειρασμῶν
+1JN 1:5: ἐπαγγελία -> ἀγγελία
+1JN 2:23: ἔχει. -> ἔχει· ὁ ὁμολογῶν τὸν υἱὸν καὶ τὸν πατέρα ἔχει.
+1JN 3:16: ἀγάπην -> ἀγάπην τοῦ Θεοῦ
+JUD 1:12: συνευωχούμενοι -> συνευωχούμενοι ὑμῖν
+REV 1:11: ἐκκλησίαις -> ἑπτὰ ἐκκλησίαις
+REV 7:2: ἀναβάντα -> ἀναβαίνοντα
+REV 7:14: στολὰς αὐτῶν -> αὐτὰς
+REV 8:6: ἔχοντες -> οἱ ἔχοντες
+REV 9:11: ἐφ᾿ -> ἐπ᾿
+REV 9:19: Αἱ γὰρ ἐξουσίαι αὐτῶν ἐν τῷ στόματι αὐτῶν εἰσιν· -> Ἡ γὰρ ἐξουσία αὐτῶν ἐν τῷ στόματι αὐτῶν ἐστί, καὶ ἐν ταῖς οὐραῖς αὐτῶν·
+REV 9:20: οὔτε -> οὐ
+REV 11:4: δύο -> αἱ δύο
+REV 11:14: ἰδού -> καὶ ἰδού
+REV 14:7: θάλασσαν -> τὴν θάλασσαν
+REV 15:3: δούλου -> τοῦ δούλου
+REV 16:5: ὅσιος -> ἐσόμενος
+REV 16:14: πόλεμον -> τὸν πόλεμον
+REV 17:4: ἡ -> ἦν
+REV 17:8: Θηρίον -> Τὸ θηρίον,
+REV 18:1: ἄγγελον -> ἄλλον ἄγγελον
+REV 18:5: ἠκολούθησαν -> ἐκολλήθησαν
+REV 19:16: τὸ -> —
+REV 19:18: καὶ -> τε καὶ
+REV 20:4: τὰ -> —
+REV 21:13: ἀπὸ -> καὶ ἀπὸ
+REV 9:7: χρυσοῖ -> χρυσῷ (1894 p. 616 prints homoioi chrusw (checked by the maintainer 2026-11-28), as Robinson has it; grctr has chrusoi)
+REV 14:2: φωνὴ ἤκουσα -> φωνὴν ἤκουσα (1894 p. 627 prints kai fwnhn hkousa (checked by the maintainer 2026-11-28), as Robinson has it; grctr has fwnh)
+REV 22:13: ἀρχὴ καὶ τὸ τέλος -> ἀρχὴ καὶ τέλος (1894 p. 646 prints to A kai to W, arch kai telos, without the article before telos (checked by the maintainer 2026-11-28), as Robinson has it; the 1881 text (parallelnewtesta00scri p. 1084) agrees, its margin giving the Revised Version's h arch kai to telos)
+
+One word here, several in Robinson (19):
+MAT 16:17: Βαριωνᾶ = bar iwna
+MRK 6:51: ἐκπερισσοῦ = ek perissou
+MRK 14:31: ἐκπερισσοῦ = ek perissou
+JHN 11:54: οὐκέτι = ouk eti
+JHN 14:19: οὐκέτι = ouk eti
+JHN 14:30: Οὐκέτι = ouk eti
+JHN 16:10: οὐκέτι = ouk eti
+JHN 16:21: οὐκέτι = ouk eti
+JHN 16:25: οὐκέτι = ouk eti
+JHN 17:11: οὐκέτι = ouk eti
+JHN 21:6: οὐκέτι = ouk eti
+1CO 7:5: μήτι = mh ti
+2CO 1:17: μήτι = mh ti
+2CO 11:16: μήγε = mh ge
+2CO 12:18: μήτι = mh ti
+2CO 13:5: μήτι = mh ti
+EPH 3:20: ἐκπερισσοῦ = ek perissou
+1TH 3:10: ἐκπερισσοῦ = ek perissou
+1TH 5:13: ἐκπερισσοῦ = ek perissou
+
+Left untagged (12):
+MAT 7:20: ours "Ἄρα γε" | Robinson "arage"
+MAT 17:26: ours "Ἄρα γε" | Robinson "arage"
+LUK 2:37: ours "ὀγδοήκοντα τεσσάρων" | Robinson "ogdohkontatessarwn"
+JHN 6:19: ours "εἴκοσι πέντε" | Robinson "eikosipente"
+JHN 21:11: ours "πεντήκοντα τριῶν" | Robinson "penthkontatriwn"
+ACT 11:18: ours "Ἄρα γε" | Robinson "arage"
+ACT 17:27: ours "ἄρα γε" | Robinson "arage"
+ACT 27:12: ours "εἴ πως" | Robinson "eipwv"
+ACT 27:37: ours "ἑβδομήκοντα ἕξ" | Robinson "ebdomhkontaex"
+ROM 1:10: ours "εἴ πως" | Robinson "eipwv"
+1CO 10:8: ours "εἴκοσι τρεῖς" | Robinson "eikositreiv"
+REV 5:8: ours "εἴκοσι τέσσαρες" | Robinson "eikositessarev"
+
+Strong's numbers where grctr and Robinson differ (grctr -> Robinson, count):
+G3588 -> G2228  354
+G3588 -> G3739  324
+G5100 -> G5101  200
+G5101 -> G5100  117
+G3756 -> G3739  116
+G1519 -> G1520  101
+G1487 -> G1510  92
+G1510 -> G3739  91
+G0846 -> G3778  80
+G1722 -> G1520  65
+G3739 -> G1510  56
+G4119 -> G4183  55
+G3588 -> G1510  41
+G4219 -> G4218  29
+G3756 -> G3757  27
+G3397 -> G3398  22
+G3415 -> G3403  21
+G0686 -> G0687  18
+G3739 -> G5599  17
+G0235 -> G0243  16
+G5224 -> G5225  16
+G3063 -> G3062  14
+G3739 -> G3775  13
+G1537 -> G1803  11
+G5399 -> G5401  9
+G4280 -> G4302  9
+G5485 -> G5484  9
+G4236 -> G4240  9
+G2455 -> G2448  7
+G4412 -> G4413  7
+G3765 -> G3756  7
+G1473 -> G1699  7
+G4226 -> G4225  6
+G0567 -> G0568  6
+G4055 -> G1537  5
+G1432 -> G1431  5
+G3440 -> G3441  5
+G4160 -> G4169  5
+G1520 -> G1762  5
+G1510 -> G3775  4
+G4771 -> G4674  4
+G1622 -> G1623  4
+G0091 -> G0094  4
+G3144 -> G3140  4
+G4735 -> G4736  4
+G3385 -> G3361  4
+G4118 -> G4183  3
+G3309 -> G3308  3
+G4597 -> G4674  3
+G0846 -> G0847  3
+G3112 -> G3117  3
+G5368 -> G5384  3
+G2449 -> G2453  3
+G2046 -> G2054  3
+G3739 -> G0001  3
+G3739 -> G5598  3
+G4335 -> G4336  2
+G5495 -> G5501  2
+G2246 -> G2243  2
+G3628 -> G3629  2
+G0471 -> G0483  2
+G1391 -> G1380  2
+G4275 -> G4308  2
+G5438 -> G5441  2
+G5013 -> G5014  2
+G0770 -> G0772  2
+G1342 -> G1344  2
+G2205 -> G2206  2
+G4706 -> G4705  2
+G4277 -> G4302  2
+G4235 -> G4239  1
+G1080 -> G1083  1
+G0451 -> G0452  1
+G2241 -> G2242  1
+G2489 -> G2490  1
+G1060 -> G1062  1
+G2067 -> G2066  1
+G4208 -> G4206  1
+G3441 -> G3438  1
+G5280 -> G5279  1
+G0137 -> G0134  1
+G5083 -> G5084  1
+G1223 -> G2203  1
+G2303 -> G2304  1
+G3464 -> G3460  1
+G4119 -> G4126  1
+G0789 -> G0788  1
+G1726 -> G1727  1
+G3958 -> G3806  1
+G0142 -> G0685  1
+G1656 -> G1653  1
+G4719 -> G4720  1
+G5292 -> G5293  1
+G5319 -> G5321  1
+G1490 -> G3361  1
+G3064 -> G3062  1
+G4387 -> G4386  1
+G2902 -> G2904  1
+G0455 -> G0457  1
+G0950 -> G0951  1
+G0602 -> G0601  1
+G2570 -> G2564  1
+G3554 -> G3552  1
+G3624 -> G3611  1
+G3588 -> G2229  1
+G3376 -> G3375  1
+G0507 -> G0447  1
+G4160 -> G4162  1
+G0015 -> G0017  1
+G1080 -> G1096  1
+G1124 -> G1125  1
+G2555 -> G2554  1
+G1108 -> G1097  1
+G5557 -> G5552  1
+G3184 -> G3182  1
+G4116 -> G4113  1
