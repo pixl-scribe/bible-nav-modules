@@ -1,6 +1,6 @@
 Words 140651, tagged 140627 (99.98%).
 
-Scrivener readings put in from grctr's notes and corrections (122):
+Scrivener readings put in from grctr's notes and corrections (124):
 MAT 2:11: εὗρον -> εἶδον
 MAT 2:23: Ναζαρέτ -> Ναζαρέθ
 MAT 4:13: Ναζαρέτ -> Ναζαρέθ
@@ -12,6 +12,8 @@ MAT 11:21: Βηθσαϊδάν -> Βηθσαϊδά
 MAT 13:24: σπείροντι -> σπείραντι
 MAT 15:25: προσεκύνηει -> προσεκύνει (1894 p. 40 and 1882 p. 68 both print prosekunei (checked by the maintainer 2026-11-28); grctr has a stray eta)
 MAT 16:28: ἑστῶτες -> ἑστηκότων (1894 p. 44 and 1882 p. 74 both print hesthkotwn (checked by the maintainer 2026-11-28); grctr has Stephanus's hestwtes with no SCR note)
+MAT 17:15: καὶ λέγων, moved to MAT 17:14 (1894 p. 46: verse 14's line ends kai le- and the line marked 15 begins gwn, Kurie, so verse 15 starts at Kurie (checked by the maintainer 2026-11-29); as Robinson, Stephanus 1550 and the KJV)
+MAT 20:5: Οἱ δὲ ἀπῆλθον. moved to MAT 20:4 (1894 p. 52: the line marked 5 begins hoi de aphlthon. with a wider space before palin, which starts verse 5 (checked by the maintainer 2026-11-29); as Robinson, Stephanus 1550 and the KJV)
 MRK 4:18: οὗτοί εἰσιν -> —
 MRK 5:38: κλαίοντας -> καὶ κλαίοντας
 MRK 6:45: Βηθσαϊδάν -> Βηθσαϊδά
@@ -130,7 +132,7 @@ MRK 6:51: ἐκπερισσοῦ = ek perissou
 MRK 14:31: ἐκπερισσοῦ = ek perissou
 JHN 11:54: οὐκέτι = ouk eti
 JHN 14:19: οὐκέτι = ouk eti
-JHN 14:30: Οὐκέτι = ouk eti
+JHN 14:30: οὐκέτι = ouk eti
 JHN 16:10: οὐκέτι = ouk eti
 JHN 16:21: οὐκέτι = ouk eti
 JHN 16:25: οὐκέτι = ouk eti
@@ -146,7 +148,7 @@ EPH 3:20: ἐκπερισσοῦ = ek perissou
 1TH 5:13: ἐκπερισσοῦ = ek perissou
 
 Left untagged (12):
-MAT 7:20: ours "Ἄρα γε" | Robinson "arage"
+MAT 7:20: ours "ἄρα γε" | Robinson "arage"
 MAT 17:26: ours "Ἄρα γε" | Robinson "arage"
 LUK 2:37: ours "ὀγδοήκοντα τεσσάρων" | Robinson "ogdohkontatessarwn"
 JHN 6:19: ours "εἴκοσι πέντε" | Robinson "eikosipente"
@@ -161,7 +163,7 @@ REV 5:8: ours "εἴκοσι τέσσαρες" | Robinson "eikositessarev"
 
 Strong's numbers where grctr and Robinson differ (grctr -> Robinson, count):
 G3588 -> G2228  354
-G3588 -> G3739  324
+G3588 -> G3739  323
 G5100 -> G5101  200
 G5101 -> G5100  117
 G3756 -> G3739  116
@@ -172,7 +174,7 @@ G0846 -> G3778  80
 G1722 -> G1520  65
 G3739 -> G1510  56
 G4119 -> G4183  55
-G3588 -> G1510  41
+G3588 -> G1510  40
 G4219 -> G4218  29
 G3756 -> G3757  27
 G3397 -> G3398  22

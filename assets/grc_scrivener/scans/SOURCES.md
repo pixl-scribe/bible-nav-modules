@@ -19,3 +19,22 @@ Page numbers in the corrections are the printed page numbers, which the
 Archive's viewer also shows (its own image numbers differ).
 
 Downloaded 2026-11-28; the SHA-1s matched the Archive's.
+
+## Capital letters (capitals.tsv)
+
+`../capitals.tsv` records where Scrivener's 1894 capitals differ from
+grctr's. It was made from our own OCR of the 1894 page images
+(`newtestamentinor00scri_jp2.zip`, SHA-1
+`ea84ec051232e6fd1efac0e978c544dafc83d2d0` as the Archive lists it),
+each page converted to greyscale and read by Tesseract 5.5.4 with its
+Ancient Greek model (`-l grc`, hOCR output, kept beside the repository in
+`ocr-1894/`, one file per page image, ignored by git). The OCR was aligned
+word by word with our text (98.6% of words); where it was trusted it set the
+case, and for Κ/κ, Ο/ο and other letters whose small form stays at
+x-height, the first letter's height on the page was measured against the
+page's small letters (capital about 1.7 times, small about 1.0; checked on
+4,000 words of known case: 99.4% right). The 261 words left were read by eye
+in crops of the scan (`capitals-review/`, ignored by git) and confirmed against
+the scan by the maintainer (2026-11-29), who overturned two
+readings, both now left capital as grctr has them: 2 Th 3:17 Ὁ ἀσπασμὸς
+(p. 520) and Rev 6:3 Καὶ ὅτε (p. 613).

@@ -1,7 +1,9 @@
 # Readings settled in the printed editions. Each replaces the exact text
 # in one verse of grctr (after Scrivener's readings are put in) and fails
 # if that text isn't there exactly once. Greek is written as \u escapes so
-# that nothing is retyped. Scans: 1894 = Internet Archive
+# that nothing is retyped. `move: to_previous` instead moves `text`, which
+# must begin the verse, to the end of the verse before (a verse boundary
+# placed as the print places it); the words themselves don't change. Scans: 1894 = Internet Archive
 # newtestamentinor00scri; 1881 text = parallelnewtesta00scri (1882).
 corrections:
   - verse: MAT 15:25
@@ -60,3 +62,11 @@ corrections:
     text: "\u1f10\u03bd \u1f11\u03ba\u03b1\u03c4\u03cc\u03bd"
     corr: "\u1f13\u03bd \u1f11\u03ba\u03b1\u03c4\u03cc\u03bd"
     evidence: "1894 p. 95 prints hen (one: rough breathing, grave) before each number (checked by the maintainer 2026-11-28), as Robinson parses it; grctr has en (in)"
+  - verse: MAT 17:15
+    move: to_previous
+    text: "\u03ba\u03b1\u1f76 \u03bb\u03ad\u03b3\u03c9\u03bd,"
+    evidence: "1894 p. 46: verse 14's line ends kai le- and the line marked 15 begins gwn, Kurie, so verse 15 starts at Kurie (checked by the maintainer 2026-11-29); as Robinson, Stephanus 1550 and the KJV"
+  - verse: MAT 20:5
+    move: to_previous
+    text: "\u039f\u1f31 \u03b4\u1f72 \u1f00\u03c0\u1fc6\u03bb\u03b8\u03bf\u03bd."
+    evidence: "1894 p. 52: the line marked 5 begins hoi de aphlthon. with a wider space before palin, which starts verse 5 (checked by the maintainer 2026-11-29); as Robinson, Stephanus 1550 and the KJV"

@@ -9,7 +9,8 @@ its own reader. It confirms:
 1. Text: every verse's text (tags removed) equals grctr's verse with the
    readings its notes give for Scrivener (SCR) put in, the notes left out,
    and corrections.yaml applied. grctr's 14 subscriptions are left out
-   (Scrivener 1894 doesn't print them), so there are no headings.
+   (Scrivener 1894 doesn't print them), so there are no headings; and
+   capitals.tsv gives words the case Scrivener printed them with.
 2. Numbers and tags: in each chapter, the words' (Strong's numbers, tag)
    pairs appear in Robinson's Scrivener side in the same order, nothing
    added (a word joined from two of Robinson's carries both).
@@ -190,12 +191,35 @@ def main():
     corrections = (yaml.safe_load((BASE / 'corrections.yaml').read_text('utf-8')) or {}).get('corrections', []) \
         if (BASE / 'corrections.yaml').exists() else []
     expected, expected_subs = grctr_verses(usfx)
+    sids = list(expected)
     for c in corrections:
         t = expected.get(c['verse'])
+        if c.get('move') == 'to_previous':
+            i = sids.index(c['verse']) if t is not None else 0
+            before = sids[i - 1] if i else None
+            if before is None or before.split()[0] != c['verse'].split()[0] or not t.startswith(c['text']):
+                problem(f'move {c["verse"]} {c["text"]!r} does not apply')
+            else:
+                expected[before] = expected[before].rstrip() + ' ' + c['text']
+                expected[c['verse']] = t[len(c['text']):].lstrip()
+            continue
         if t is None or t.count(c['text']) != 1:
             problem(f'correction {c["verse"]} {c["text"]!r} does not apply')
         else:
             expected[c['verse']] = t.replace(c['text'], c['corr'])
+    # capitals.tsv: the nth word of the verse takes the case given.
+    for line in (BASE / 'capitals.tsv').read_text('utf-8').split('\n'):
+        if not line or line[0] == '#' or line.startswith('verse\t'):
+            continue
+        sid, n, word, case, _ = line.split('\t')
+        t = expected.get(sid)
+        spans = [m for m in re.finditer(r'[^\W\d_]+', t or '')]
+        if t is None or int(n) >= len(spans) or spans[int(n)].group() != word:
+            problem(f'capitals.tsv {sid} {n} {word!r} does not apply')
+            continue
+        m = spans[int(n)]
+        first = word[0].title() if case == 'capital' else word[0].lower()
+        expected[sid] = t[:m.start()] + first + word[1:] + t[m.end():]
     got, got_subs, tags, order = ours()
     print(f'Text: {len(expected)} verses in grctr, {len(got)} here.')
     for sid, text in expected.items():

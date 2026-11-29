@@ -166,3 +166,6 @@ dist/
 assets/*/scans/*.pdf
 # STEPBible asks that its data files not be reposted (see assets/grc_scrivener/tagnt/SOURCE.md)
 assets/*/tagnt/*.txt
+# OCR and review data for the 1894 scan (large; see scans/SOURCES.md)
+assets/*/scans/ocr-1894/
+assets/*/scans/capitals-review/

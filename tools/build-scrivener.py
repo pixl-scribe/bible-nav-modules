@@ -309,6 +309,22 @@ def apply_corrections(verses, corrections, log):
         verse = by_sid.get(c['verse'])
         if verse is None:
             continue
+        if c.get('move') == 'to_previous':
+            # Words that begin this verse belong to the end of the one
+            # before (where the print starts the verse); the text itself is
+            # unchanged.
+            at = verses.index(verse)
+            if at == 0 or verses[at - 1].sid.split()[0] != verse.sid.split()[0]:
+                fail(f'{c["verse"]}: no verse before it in the book')
+            joined = render_items(verse.items)
+            if not joined.lstrip().startswith(c['text']):
+                fail(f'{c["verse"]}: does not start with {c["text"]!r}')
+            prev = verses[at - 1]
+            prev.items = text_items(render_items(prev.items).rstrip() + ' ' + c['text'])
+            verse.items = text_items(joined.lstrip()[len(c['text']):].lstrip())
+            log.append(f'{c["verse"]}: {c["text"]} moved to {prev.sid} ({c["evidence"]})')
+            used += 1
+            continue
         old, new = c['text'], c['corr']
         joined = render_items(verse.items)
         if joined.count(old) != 1:
@@ -316,6 +332,48 @@ def apply_corrections(verses, corrections, log):
         verse.items = text_items(joined.replace(old, new))
         log.append(f'{c["verse"]}: {old} -> {new} ({c["evidence"]})')
         used += 1
+    return used
+
+
+def load_capitals():
+    """{verse: [(word number, word, 'capital'|'small', evidence)]}"""
+    out = collections.defaultdict(list)
+    path = HERE / 'capitals.tsv'
+    for line in path.read_text('utf-8').splitlines():
+        if line.startswith('#') or line.startswith('verse\t'):
+            continue
+        sid, n, word, case, evidence = line.split('\t')
+        if case not in ('capital', 'small'):
+            fail(f'capitals.tsv: {sid} {n}: case {case!r}')
+        out[sid].append((int(n), word, case, evidence))
+    return out
+
+
+def apply_capitals(verses, capitals):
+    """Gives words the case Scrivener printed them with. A capital is the
+    letter's title case, so a letter with iota subscript stays one letter."""
+    used = 0
+    for v in verses:
+        changes = {n: (word, case) for n, word, case, _ in capitals.get(v.sid, [])}
+        if not changes:
+            continue
+        n = -1
+        for k, it in enumerate(v.items):
+            if it[0] != 'w':
+                continue
+            n += 1
+            if n not in changes:
+                continue
+            word, case = changes.pop(n)
+            if it[1] != word:
+                fail(f'{v.sid}: word {n} is {it[1]!r}, capitals.tsv expects {word!r}')
+            first = it[1][0].title() if case == 'capital' else it[1][0].lower()
+            if len(first) != 1 or first == it[1][0]:
+                fail(f'{v.sid}: cannot make {it[1]!r} {case}')
+            v.items[k] = (it[0], first + it[1][1:]) + tuple(it[2:])
+            used += 1
+        if changes:
+            fail(f'{v.sid}: capitals.tsv names words {sorted(changes)} that are not there')
     return used
 
 
@@ -435,6 +493,8 @@ def write_book(code, verses, front):
 
 def main():
     corrections = load_corrections()
+    capitals = load_capitals()
+    capitalized = 0
     log, used = [], 0
     report = {'joined': [], 'untagged': [], 'strong': collections.Counter()}
     words = tagged = 0
@@ -444,6 +504,7 @@ def main():
         for v in verses:
             apply_scrivener(v, log)
         used += apply_corrections(verses, corrections, log)
+        capitalized += apply_capitals(verses, capitals)
         robinson = read_robinson(rname)
         chapters = collections.defaultdict(list)
         for v in verses:
@@ -460,6 +521,8 @@ def main():
         write_book(code, verses, front)
         name = f'{code.lower()}.usx'
         sums.append(f'{sha256((HERE / name).read_bytes())}  {name}')
+    if capitalized != sum(len(v) for v in capitals.values()):
+        fail('capitals.tsv names verses that are not there')
     if used != len(corrections):
         fail(f'{len(corrections) - used} corrections name verses not found')
     sums.sort(key=lambda line: line[66:])
@@ -474,7 +537,8 @@ def main():
     out.append('\nStrong\'s numbers where grctr and Robinson differ (grctr -> Robinson, count):')
     out += [f'{a} -> {b}  {n}' for (a, b), n in report['strong'].most_common()]
     (HERE / 'report.txt').write_text('\n'.join(out) + '\n', encoding='utf-8')
-    print(out[0], f'{len(log)} readings, {len(report["untagged"])} untagged runs; see {HERE}/report.txt')
+    out.insert(1, f'Case changed in {capitalized} words (capitals.tsv).')
+    print(out[0], f'{capitalized} capitals changed;', f'{len(log)} readings, {len(report["untagged"])} untagged runs; see {HERE}/report.txt')
 
 
 if __name__ == '__main__':
