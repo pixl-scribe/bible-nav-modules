@@ -1,6 +1,6 @@
 Words 140628, tagged 140628 (100.00%).
 
-Scrivener readings put in from grctr's notes and corrections (202):
+Scrivener readings put in from grctr's notes and corrections (693):
 MAT 2:11: εὗρον -> εἶδον
 MAT 2:23: Ναζαρέτ -> Ναζαρέθ
 MAT 4:13: Ναζαρέτ -> Ναζαρέθ
@@ -26,6 +26,80 @@ MAT 15:3: Διὰ τί -> Διατί (1894 p. 40 (image 56) prints διατι as
 MAT 17:19: Διὰ τί -> Διατί (1894 p. 46 (image 62) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 MAT 21:25: Διὰ τί -> Διατί (1894 p. 57 (image 73) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 MAT 27:46: ἵνα τί -> ἱνατί (1894 p. 81 (image 97) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MAT 1:16: Ἰησοῦς, ὁ -> Ἰησοῦς ὁ (1894 p. 2 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 1:17: Χριστοῦ, γενεαὶ -> Χριστοῦ γενεαὶ (1894 p. 2 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 1:18: ἦν· μνηστευθείσης -> ἦν. μνηστευθείσης (1894 p. 2 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 1:24: ὕπνου, ἐποίησεν -> ὕπνου ἐποίησεν (1894 p. 3 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 2:23: προφητῶν, ὅτι -> προφητῶν ὅτι (1894 p. 5 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 4:6: σοῦ· καί -> σοῦ, καί (1894 p. 7 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 4:6: καί, Ἐπὶ -> καί Ἐπὶ (1894 p. 7 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 5:1: ὄχλους, ἀνέβη -> ὄχλους ἀνέβη (1894 p. 8 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 5:32: ὑμῖν ὅτι -> ὑμῖν, ὅτι (1894 p. 11 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 6:9: σου. -> σου· (1894 p. 13 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 6:10: σου. Γενηθήτω -> σου· Γενηθήτω (1894 p. 13 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 6:10: γῆς. -> γῆς· (1894 p. 13 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 6:12: ἡμῶν. -> ἡμῶν· (1894 p. 13 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 7:23: αὐτοῖς ὅτι -> αὐτοῖς, ὅτι (1894 p. 17 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 8:29: Ἰησοῦ υἱὲ -> Ἰησοῦ, υἱὲ (1894 p. 20 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 9:6: ἁμαρτίας — τότε -> ἁμαρτίας (τότε (1894 p. 21 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 9:6: παραλυτικῷ — Ἐγερθεὶς -> παραλυτικῷ), Ἐγερθεὶς (1894 p. 21 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 9:33: λέγοντες Οὐδέποτε -> λέγοντες, Οὐδέποτε (1894 p. 23 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 10:15: κρίσεως, ἢ -> κρίσεως ἢ (1894 p. 24 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 10:26: ἀποκαλυφθήσεται, καὶ -> ἀποκαλυφθήσεται· καὶ (1894 p. 25 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 11:24: κρίσεως, ἢ -> κρίσεως ἢ (1894 p. 28 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 12:30: ἐμοῦ κατ -> ἐμοῦ, κατ (1894 p. 30 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 12:30: ἐστι· καὶ -> ἐστι, καὶ (1894 p. 30 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 13:6: ῥίζαν ἐξηράνθη -> ῥίζαν, ἐξηράνθη (1894 p. 33 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 13:8: καλήν· καὶ -> καλήν, καὶ (1894 p. 33 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 13:12: ἔχει ἀρθήσεται -> ἔχει, ἀρθήσεται (1894 p. 33 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 14:6: Ἡρῴδῃ· -> Ἡρῴδῃ. (1894 p. 37 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 15:4: σοῦ καὶ -> σοῦ, καὶ (1894 p. 40 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 15:6: ὑμῶν· -> ὑμῶν. (1894 p. 40 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 15:17: νοεῖτε ὅτι -> νοεῖτε, ὅτι (1894 p. 41 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 15:25: αὐτῷ λέγουσα -> αὐτῷ, λέγουσα (1894 p. 41 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 15:26: τέκνων καὶ -> τέκνων, καὶ (1894 p. 41 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 16:16: Χριστὸς ὁ -> Χριστὸς, ὁ (1894 p. 44 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 18:25: ἀποδοῦναι ἐκέλευσεν -> ἀποδοῦναι, ἐκέλευσεν (1894 p. 49 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 20:27: πρῶτος, ἔστω -> πρῶτος ἔστω (1894 p. 55 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 21:7: πῶλον· καὶ -> πῶλον, καὶ (1894 p. 56 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 21:18: ἐπείνασε. -> ἐπείνασε· (1894 p. 57 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 21:34: αὐτοῦ. -> αὐτοῦ· (1894 p. 58 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 22:21: Καίσαρι, καὶ -> Καίσαρι· καὶ (1894 p. 60 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 23:35: δικαίου ἕως -> δικαίου, ἕως (1894 p. 65 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 23:35: θυσιαστηρίου. -> θυσιαστηρίου· (1894 p. 65 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 24:15: ἁγίῳ — ὁ -> ἁγίῳ (ὁ (1894 p. 66 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 24:15: νοείτω — -> νοείτω), (1894 p. 66 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 24:44: δοκεῖτε ὁ -> δοκεῖτε, ὁ (1894 p. 68 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 24:47: ὑμῖν ὅτι -> ὑμῖν, ὅτι (1894 p. 68 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 25:20: αὐτοῖς. -> αὐτοῖς· (1894 p. 70 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 25:29: δοθήσεται καὶ -> δοθήσεται, καὶ (1894 p. 71 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 25:29: ἔχει ἀρθήσεται -> ἔχει, ἀρθήσεται (1894 p. 71 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 26:13: αὕτη εἰς -> αὕτη, εἰς (1894 p. 73 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 26:27: ποτήριον καὶ -> ποτήριον, καὶ (1894 p. 74 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 26:43: καθεύδοντας· ἦσαν -> καθεύδοντας, ἦσαν (1894 p. 75 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 26:47: Ἰούδας, εἷς -> Ἰούδας εἷς (1894 p. 75 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 26:47: δώδεκα, ἦλθε -> δώδεκα ἦλθε (1894 p. 75 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 26:58: ἀρχιερέως· καὶ -> ἀρχιερέως, καὶ (1894 p. 76 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 26:59: θανατώσωσιν, -> θανατώσωσιν. (1894 p. 76 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 26:60: εὗρον. Καὶ -> εὗρον· Καὶ (1894 p. 76 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 26:68: Χριστέ. Τίς -> Χριστέ, Τίς (1894 p. 77 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 27:45: ἐννάτης. -> ἐννάτης· (1894 p. 81 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 27:55: αὐτῷ, -> αὐτῷ· (1894 p. 82 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 1:17: Βαβυλῶνος, γενεαὶ -> Βαβυλῶνος γενεαὶ (1894 p. 2 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 2:3: αὐτοῦ· -> αὐτοῦ. (1894 p. 3 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 5:28: ὑμῖν ὅτι -> ὑμῖν, ὅτι (1894 p. 11 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 6:11: σήμερον. -> σήμερον· (1894 p. 13 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 11:26: Ναί, ὁ -> Ναί ὁ (1894 p. 28 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 12:44: ἐξῆλθον. Καὶ -> ἐξῆλθον· Καὶ (1894 p. 32 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 12:44: σεσαρωμένον καὶ -> σεσαρωμένον, καὶ (1894 p. 32 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 13:4: ὁδόν, καὶ -> ὁδόν· καὶ (1894 p. 33 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 15:8: τιμᾷ, ἡ -> τιμᾷ· ἡ (1894 p. 40 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 21:31: ὑμῖν ὅτι -> ὑμῖν, ὅτι (1894 p. 58 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 23:39: ἄρτι ἕως -> ἄρτι, ἕως (1894 p. 65 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 24:4: Βλέπετε μή -> Βλέπετε, μή (1894 p. 65 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 24:6: γενέσθαι, ἀλλ -> γενέσθαι· ἀλλ (1894 p. 66 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 24:9: ὑμᾶς. Καὶ -> ὑμᾶς· Καὶ (1894 p. 66 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MAT 26:40: μαθητὰς καὶ -> μαθητὰς, καὶ (1894 p. 75 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 MRK 4:18: οὗτοί εἰσιν -> —
 MRK 5:38: κλαίοντας -> καὶ κλαίοντας
 MRK 6:45: Βηθσαϊδάν -> Βηθσαϊδά
@@ -50,6 +124,58 @@ MRK 11:31: Διὰ τί -> Διατί (1894 p. 122 (image 138) prints διατι
 MRK 14:19: εἷς, Μήτι -> εἷς, Μή τι (1894 p. 130 (image 146) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 MRK 14:19: ἄλλος, Μήτι -> ἄλλος, Μή τι (1894 p. 130 (image 146) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 MRK 14:31: ἐκπερισσοῦ -> ἐκ περισσοῦ (1894 p. 131 (image 147) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+MRK 1:44: Ὅρα μηδενὶ -> Ὅρα, μηδενὶ (1894 p. 87 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 2:10: ἁμαρτίας — λέγει -> ἁμαρτίας (λέγει (1894 p. 88 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 2:10: παραλυτικῷ — -> παραλυτικῷ), (1894 p. 88 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 2:11: ἔγειραι καὶ -> ἔγειραι, καὶ (1894 p. 89 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 3:4: ἀγαθοποιῆσαι ἢ -> ἀγαθοποιῆσαι, ἢ (1894 p. 91 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 3:4: σῶσαι ἢ -> σῶσαι, ἢ (1894 p. 91 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 3:28: ὑμῖν ὅτι -> ὑμῖν, ὅτι (1894 p. 92 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 4:3: σπεῖραι. -> σπεῖραι· (1894 p. 93 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 5:10: πολλὰ ἵνα -> πολλὰ, ἵνα (1894 p. 97 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 5:36: φοβοῦ· μόνον -> φοβοῦ, μόνον (1894 p. 99 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 7:19: κοιλίαν, καὶ -> κοιλίαν· καὶ (1894 p. 106 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 7:21: ἀνθρώπων οἱ -> ἀνθρώπων, οἱ (1894 p. 106 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 8:2: ὄχλον, ὅτι -> ὄχλον· ὅτι (1894 p. 108 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 9:1: ὑμῖν ὅτι -> ὑμῖν, ὅτι (1894 p. 111 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 9:12: πάντα· καὶ -> πάντα. καὶ (1894 p. 111 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 9:23: αὐτῷ, Τὸ -> αὐτῷ Τὸ (1894 p. 112 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 9:23: Τὸ εἰ -> Τὸ, εἰ (1894 p. 112 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 9:40: ἡμῶν ὑπὲρ -> ἡμῶν, ὑπὲρ (1894 p. 114 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 10:13: παιδία, ἵνα -> παιδία ἵνα (1894 p. 115 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 10:28: πάντα καὶ -> πάντα, καὶ (1894 p. 117 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 10:42: αὐτῶν, καὶ -> αὐτῶν· καὶ (1894 p. 118 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 11:7: Ἰησοῦν· καὶ -> Ἰησοῦν, καὶ (1894 p. 120 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 12:19: ἡμῖν ὅτι -> ἡμῖν, ὅτι (1894 p. 124 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 12:32: αὐτοῦ· -> αὐτοῦ. (1894 p. 125 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 13:14: δεῖ — ὁ -> δεῖ (ὁ (1894 p. 127 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 13:14: νοείτω — τότε -> νοείτω), τότε (1894 p. 127 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 13:28: γένηται, καὶ -> γένηται καὶ (1894 p. 128 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 14:1: ἀποκτείνωσιν. -> ἀποκτείνωσιν· (1894 p. 129 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 14:22: ἄρτον, εὐλογήσας -> ἄρτον εὐλογήσας (1894 p. 131 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 14:22: ἔκλασε καὶ -> ἔκλασε, καὶ (1894 p. 131 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 14:23: ποτήριον, εὐχαριστήσας -> ποτήριον εὐχαριστήσας (1894 p. 131 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 14:23: αὐτοῖς, καὶ -> αὐτοῖς· καὶ (1894 p. 131 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 14:30: σοι ὅτι -> σοι, ὅτι (1894 p. 131 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 14:41: ὥρα. Ἰδού -> ὥρα· Ἰδού (1894 p. 132 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 14:42: ἄγωμεν. Ἰδού -> ἄγωμεν· Ἰδού (1894 p. 132 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 14:55: αὐτόν, καὶ -> αὐτόν· καὶ (1894 p. 133 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 14:64: βλασφημίας. Τί -> βλασφημίας· Τί (1894 p. 134 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 15:11: ὄχλον ἵνα -> ὄχλον, ἵνα (1894 p. 135 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 15:15: Ἰησοῦν φραγελλώσας -> Ἰησοῦν, φραγελλώσας (1894 p. 136 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 15:29: ναὸν καὶ -> ναὸν, καὶ (1894 p. 137 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 1:16: αὐτοῦ βάλλοντας -> αὐτοῦ, βάλλοντας (1894 p. 85 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 9:2: μόνους. Καὶ -> μόνους· Καὶ (1894 p. 111 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 9:2: αὐτῶν, -> αὐτῶν· (1894 p. 111 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 10:7: μητέρα, καὶ -> μητέρα· καὶ (1894 p. 115 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 10:14: με· καὶ -> με, καὶ (1894 p. 116 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 11:10: Δαβίδ. Ὡσαννὰ -> Δαβίδ· Ὡσαννὰ (1894 p. 120 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 12:19: αὐτοῦ. -> αὐτοῦ· (1894 p. 124 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 13:12: αὐτούς. -> αὐτούς· (1894 p. 127 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 14:11: δοῦναι, καὶ -> δοῦναι· καὶ (1894 p. 130 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 14:65: Προφήτευσον. Καὶ -> Προφήτευσον· Καὶ (1894 p. 134 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 15:20: ἴδια, καὶ -> ἴδια. καὶ (1894 p. 136 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+MRK 15:22: μεθερμηνευόμενον Κρανίου -> μεθερμηνευόμενον, Κρανίου (1894 p. 136 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 LUK 1:35: γεννώμενον -> γεννώμενον ἐκ σοῦ
 LUK 2:25: Συμεών -> Σιμεών
 LUK 2:34: Συμεών -> Σιμεών
@@ -72,6 +198,66 @@ LUK 19:23: διὰ τί -> διατί (1894 p. 210 (image 226) prints διατι
 LUK 19:31: Διὰ τί -> Διατί (1894 p. 210 (image 226) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 LUK 20:5: Διὰ τί -> Διατί (1894 p. 212 (image 228) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 LUK 24:38: διὰ τί -> διατί (1894 p. 230 (image 246) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+LUK 1:54: ἐλέους, -> ἐλέους (1894 p. 144 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 1:55: καθὼς -> (καθὼς (1894 p. 144 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 1:55: ἡμῶν, τῷ -> ἡμῶν) τῷ (1894 p. 144 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 1:70: καθὼς -> (καθὼς (1894 p. 145 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 1:70: αὐτοῦ — -> αὐτοῦ), (1894 p. 145 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 2:22: Κυρίῳ — -> Κυρίῳ (1894 p. 147 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 2:23: καθὼς -> (καθὼς (1894 p. 147 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 2:23: κληθήσεται — -> κληθήσεται), (1894 p. 147 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 2:36: Ἀσήρ — αὕτη -> Ἀσήρ (αὕτη (1894 p. 148 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 2:37: ὀγδοηκοντατεσσάρων — ἣ -> ὀγδοηκοντατεσσάρων), ἣ (1894 p. 148 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 3:23: ὢν — ὡς -> ὢν (ὡς (1894 p. 151 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 3:23: ἐνομίζετο — υἱὸς -> ἐνομίζετο) υἱὸς (1894 p. 151 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 4:36: ἀλλήλους, λέγοντες -> ἀλλήλους λέγοντες (1894 p. 155 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 5:24: ἁμαρτίας — εἶπε -> ἁμαρτίας (εἶπε (1894 p. 158 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 5:24: παραλελυμένῳ — Σοὶ -> παραλελυμένῳ), Σοὶ (1894 p. 158 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 6:9: σάββασιν ἀγαθοποιῆσαι -> σάββασιν, ἀγαθοποιῆσαι (1894 p. 160 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 6:12: ταύταις ἐξῆλθεν -> ταύταις, ἐξῆλθεν (1894 p. 160 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 6:16: προδότης. -> προδότης, (1894 p. 160 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 7:3: αὐτὸν ὅπως -> αὐτὸν, ὅπως (1894 p. 164 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 7:15: λαλεῖν. Καὶ -> λαλεῖν, Καὶ (1894 p. 165 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 7:33: ἔχει· -> ἔχει. (1894 p. 166 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 8:22: λίμνης. Καὶ -> λίμνης· Καὶ (1894 p. 169 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 9:12: κλίνειν· προσελθόντες -> κλίνειν. προσελθόντες (1894 p. 174 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 9:19: δὲ ὅτι -> δὲ, ὅτι (1894 p. 174 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 9:24: αὐτήν· ὃς -> αὐτήν. ὃς (1894 p. 175 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 11:17: οἶκον, πίπτει -> οἶκον πίπτει (1894 p. 183 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 11:18: λέγετε ἐν -> λέγετε, ἐν (1894 p. 183 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 11:51: οἴκου. Ναί -> οἴκου· Ναί (1894 p. 186 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 12:2: ἐστὶν ὃ -> ἐστὶν, ὃ (1894 p. 187 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 12:2: κρυπτὸν ὃ -> κρυπτὸν, ὃ (1894 p. 187 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 13:34: προφήτας καὶ -> προφήτας, καὶ (1894 p. 194 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 13:35: ἔρημος. Ἀμὴν -> ἔρημος· Ἀμὴν (1894 p. 194 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 18:13: Θεός, ἱλάσθητί -> Θεός. ἱλάσθητί (1894 p. 207 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 18:28: πάντα καὶ -> πάντα, καὶ (1894 p. 207 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 19:26: ὑμῖν ὅτι -> ὑμῖν, ὅτι (1894 p. 210 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 19:40: ὅτι ἐὰν -> ὅτι, ἐὰν (1894 p. 211 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 20:1: ἀρχιερεῖς καὶ -> ἀρχιερεῖς, καὶ (1894 p. 212 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 20:10: αὐτῷ. Οἱ -> αὐτῷ· Οἱ (1894 p. 212 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 20:37: λέγει, Κύριον -> λέγει Κύριον (1894 p. 214 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 21:3: ὑμῖν ὅτι -> ὑμῖν, ὅτι (1894 p. 215 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 21:4: Θεοῦ· αὕτη -> Θεοῦ, αὕτη (1894 p. 215 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 21:7: σημεῖον ὅταν -> σημεῖον, ὅταν (1894 p. 215 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 22:19: ἔκλασε καὶ -> ἔκλασε, καὶ (1894 p. 219 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 22:19: μου τὸ -> μου, τὸ (1894 p. 219 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 22:47: ὄχλος καὶ -> ὄχλος, καὶ (1894 p. 221 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 22:64: Προφήτευσον. Τίς -> Προφήτευσον· Τίς (1894 p. 222 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 23:50: δίκαιος — -> δίκαιος (1894 p. 227 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 23:51: οὗτος -> (οὗτος (1894 p. 227 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 23:51: αὐτῶν — ἀπὸ -> αὐτῶν), ἀπὸ (1894 p. 227 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 24:38: ἐστέ, καὶ -> ἐστέ; καὶ (1894 p. 230 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 1:69: αὐτοῦ — -> αὐτοῦ (1894 p. 144 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+LUK 6:44: γινώσκεται. Οὐ -> γινώσκεται, Οὐ (1894 p. 163 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 8:5: αὐτοῦ. Καὶ -> αὐτοῦ· Καὶ (1894 p. 168 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 8:30: Λεγεών, ὅτι -> Λεγεών· ὅτι (1894 p. 170 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 10:16: ἀθετεῖ· ὁ -> ἀθετεῖ. ὁ (1894 p. 179 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 12:46: γινώσκει, καὶ -> γινώσκει· καὶ (1894 p. 190 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 20:29: γυναῖκα, ἀπέθανεν -> γυναῖκα ἀπέθανεν (1894 p. 214 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 21:8: ἤγγικε, μὴ -> ἤγγικε. μὴ (1894 p. 216 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 22:13: αὐτοῖς, καὶ -> αὐτοῖς· καὶ (1894 p. 219 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+LUK 22:54: ἀρχιερέως· ὁ -> ἀρχιερέως. ὁ (1894 p. 222 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 JHN 4:37: ὁ -> —
 JHN 5:5: τριακονταοκτὼ -> τριάκοντα καὶ ὀκτὼ
 JHN 8:6: γῆν -> γῆν, μὴ προσποιούμενος
@@ -89,6 +275,60 @@ JHN 8:43: Διὰ τί -> Διατί (1894 p. 260 (image 276) prints διατι 
 JHN 8:46: διὰ τί -> διατί (1894 p. 260 (image 276) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 JHN 12:5: Διὰ τί -> Διατί (1894 p. 272 (image 288) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 JHN 13:37: διὰ τί -> διατί (1894 p. 278 (image 294) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+JHN 1:14: ἡμῖν — καὶ -> ἡμῖν (καὶ (1894 p. 232 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 1:14: πατρός — πλήρης -> πατρός), πλήρης (1894 p. 232 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 1:38: Ῥαββί — ὃ -> Ῥαββί (ὃ (1894 p. 234 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 1:38: Διδάσκαλε — ποῦ -> Διδάσκαλε), ποῦ (1894 p. 234 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 1:41: Μεσσίαν — ὅ -> Μεσσίαν (ὅ (1894 p. 234 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 1:41: Χριστός. -> Χριστός). (1894 p. 235 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 1:42: Κηφᾶς — ὃ -> Κηφᾶς (ὃ (1894 p. 235 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 2:9: ἐστίν — οἱ -> ἐστίν (οἱ (1894 p. 236 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 2:9: ὕδωρ — φωνεῖ -> ὕδωρ), φωνεῖ (1894 p. 236 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 3:15: ἀπόληται, ἀλλ -> ἀπόληται ἀλλ (1894 p. 238 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 3:36: υἱῷ, οὐκ -> υἱῷ οὐκ (1894 p. 240 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 4:1: Ἰωάννης — -> Ἰωάννης (1894 p. 240 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 4:2: καίτοιγε -> (καίτοιγε (1894 p. 240 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 4:2: αὐτοῦ — -> αὐτοῦ), (1894 p. 240 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 4:9: Σαμαρείτιδος; — Οὐ -> Σαμαρείτιδος; (Οὐ (1894 p. 240 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 4:9: Σαμαρείταις. -> Σαμαρείταις.) (1894 p. 240 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 4:25: ἔρχεται — ὁ -> ἔρχεται (ὁ (1894 p. 242 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 4:25: Χριστός· ὅταν -> Χριστός)· ὅταν (1894 p. 242 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 6:22: ἀπῆλθον — -> ἀπῆλθον, (1894 p. 249 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 6:23: Κυρίου — -> Κυρίου)· (1894 p. 249 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 7:22: πατέρων — καὶ -> πατέρων)· καὶ (1894 p. 254 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 7:50: αὐτούς — ὁ -> αὐτούς (ὁ (1894 p. 256 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 7:50: αὐτῶν — -> αὐτῶν), (1894 p. 256 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 8:28: λαλῶ· -> λαλῶ. (1894 p. 259 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 8:38: μου, λαλῶ -> μου; λαλῶ (1894 p. 259 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 9:7: Σιλωάμ — ὃ -> Σιλωάμ (ὃ (1894 p. 262 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 10:35: ἐγένετο — καὶ -> ἐγένετο (καὶ (1894 p. 267 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 10:35: γραφή — -> γραφή), (1894 p. 267 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 11:30: Οὔπω -> (Οὔπω (1894 p. 269 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 11:30: Μάρθα. -> Μάρθα.) (1894 p. 269 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 11:40: σοι ὅτι -> σοι, ὅτι (1894 p. 270 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 14:3: ἐμαυτόν, ἵνα -> ἐμαυτόν· ἵνα (1894 p. 278 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 17:24: ἐγὼ κἀκεῖνοι -> ἐγὼ, κἀκεῖνοι (1894 p. 287 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 17:24: ἐμὴν ἣν -> ἐμὴν, ἣν (1894 p. 287 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 18:37: λέγεις, ὅτι -> λέγεις ὅτι (1894 p. 290 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 19:16: αὐτοῖς ἵνα -> αὐτοῖς, ἵνα (1894 p. 291 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 19:31: σαββάτῳ — ἦν -> σαββάτῳ (ἦν (1894 p. 293 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 19:31: σαββάτου — ἠρώτησαν -> σαββάτου), ἠρώτησαν (1894 p. 293 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 20:16: Ῥαββουνί — ὃ -> Ῥαββουνί· ὃ (1894 p. 295 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 21:7: διεζώσατο — ἦν -> διεζώσατο (ἦν (1894 p. 297 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 21:7: γυμνός — καὶ -> γυμνός), καὶ (1894 p. 297 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 21:8: ἦλθον — οὐ -> ἦλθον (οὐ (1894 p. 297 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 21:8: διακοσίων — σύροντες -> διακοσίων), σύροντες (1894 p. 297 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 7:22: περιτομήν — οὐχ -> περιτομήν (οὐχ (1894 p. 254 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+JHN 9:7: Ἀπεσταλμένος. Ἀπῆλθεν -> Ἀπεσταλμένος). Ἀπῆλθεν (1894 p. 262 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+JHN 6:23: ἄλλα δὲ ἦλθε -> (ἄλλα δὲ ἦλθε (1894 p. 249 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+JHN 1:42: Πέτρος. -> Πέτρος). (1894 p. 246 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+JHN 3:29: νύμφην, νυμφίος -> νύμφην νυμφίος (1894 p. 239 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 7:30: πιάσαι. Καὶ -> πιάσαι· Καὶ (1894 p. 255 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 8:3: κατειλημμένην· καὶ -> κατειλημμένην, καὶ (1894 p. 257 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 10:18: αὐτήν. Ταύτην -> αὐτήν· Ταύτην (1894 p. 266 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 11:32: αὐτοῦ λέγουσα -> αὐτοῦ, λέγουσα (1894 p. 270 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 14:17: αὐτό. Ὑμεῖς -> αὐτό· Ὑμεῖς (1894 p. 279 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+JHN 19:23: χιτῶνα. Ἦν -> χιτῶνα· Ἦν (1894 p. 292 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 ACT 1:4: συναλιζόμενος -> συναλιζόμενος μετ᾿ αὐτῶν
 ACT 1:24: ἕνα ὃν -> ὃν ἕνα
 ACT 3:3: λαβεῖν -> —
@@ -114,15 +354,93 @@ ACT 4:25: Ἵνα τί -> Ἱνατί (1894 p. 310 (image 326) prints ινατι
 ACT 5:3: διὰ τί -> διατί (1894 p. 311 (image 327) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 ACT 7:26: ἵνα τί -> ἱνατί (1894 p. 318 (image 334) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 ACT 27:42: μή τις -> μήτις (1894 p. 384 (image 400) prints μητις as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+ACT 1:15: εἶπεν — ἦν -> εἶπεν (ἦν (1894 p. 300 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 1:15: εἴκοσιν — -> εἴκοσιν), (1894 p. 300 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 1:17: ταύτης — -> ταύτης. (1894 p. 300 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 1:18: Οὗτος -> (Οὗτος (1894 p. 300 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 1:19: αἵματος — -> αἵματος.) (1894 p. 301 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 4:36: ἀποστόλων — ὅ -> ἀποστόλων (ὅ (1894 p. 310 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 4:36: παρακλήσεως — Λευΐτης -> παρακλήσεως), Λευΐτης (1894 p. 311 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 5:17: αὐτῷ — ἡ -> αὐτῷ (ἡ (1894 p. 312 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 10:36: Χριστοῦ — οὗτός -> Χριστοῦ (οὗτός (1894 p. 331 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 12:3: Πέτρον — ἦσαν -> Πέτρον· ἦσαν (1894 p. 334 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 12:3: ἀζύμων — -> ἀζύμων· (1894 p. 335 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 13:8: μάγος — οὕτω -> μάγος (οὕτω (1894 p. 337 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 13:8: αὐτοῦ — ζητῶν -> αὐτοῦ), ζητῶν (1894 p. 337 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 13:35: διαφθοράν· -> διαφθοράν. (1894 p. 340 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 18:21: Ἐφέσου, -> Ἐφέσου. (1894 p. 356 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 26:4: Ἰουδαῖοι, -> Ἰουδαῖοι (1894 p. 379 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 26:19: ὀπτασίᾳ, -> ὀπτασίᾳ· (1894 p. 380 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 28:8: κατακεῖσθαι· πρὸς -> κατακεῖσθαι. πρὸς (1894 p. 385 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 28:28: ὑμῖν ὅτι -> ὑμῖν, ὅτι (1894 p. 387 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 5:17: Σαδδουκαίων — ἐπλήσθησαν -> Σαδδουκαίων), ἐπλήσθησαν (1894 p. 312 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+ACT 10:36: Κύριος — -> Κύριος)— (1894 p. 331 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+ACT 17:20: εἶναι — -> εἶναι. (1894 p. 352 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+ACT 17:21: Ἀθηναῖοι δὲ -> (Ἀθηναῖοι δὲ (1894 p. 352 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+ACT 17:21: καινότερον. -> καινότερον.) (1894 p. 352 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+ACT 5:8: ἀπέδοσθε; Ἡ -> ἀπέδοσθε. Ἡ (1894 p. 311 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 13:4: Σελεύκειαν· ἐκεῖθέν -> Σελεύκειαν, ἐκεῖθέν (1894 p. 337 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+ACT 28:26: ἴδητε. -> ἴδητε· (1894 p. 387 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 ROM 16:27: ᾧ -> —
 ROM 1:10: εἴ πως -> εἴπως (1894 p. 388 (image 404) prints eipws as one word; Rom 11:14 and Php 3:11 keep ei pws as two, as Robinson (read by Claude in the scan and our OCR 2026-11-29), as Robinson)
 ROM 9:32: Διὰ τί -> Διατί (1894 p. 406 (image 422) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+ROM 1:13: ὑμᾶς — καὶ -> ὑμᾶς (καὶ (1894 p. 389 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 1:13: δεῦρο — ἵνα -> δεῦρο), ἵνα (1894 p. 389 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 2:8: ἀληθείᾳ πειθομένοις -> ἀληθείᾳ, πειθομένοις (1894 p. 391 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 3:5: ὀργήν; — κατὰ -> ὀργήν (κατὰ (1894 p. 393 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 3:5: λέγω — -> λέγω); (1894 p. 393 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 3:8: μή — καθὼς -> μή (καθὼς (1894 p. 393 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 3:8: λέγειν — ὅτι -> λέγειν ὅτι (1894 p. 393 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 3:8: ὅτι Ποιήσωμεν -> ὅτι), Ποιήσωμεν (1894 p. 393 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 4:16: ἡμῶν — -> ἡμῶν (1894 p. 395 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 4:17: καθὼς -> (καθὼς (1894 p. 395 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 4:17: σε — κατέναντι -> σε) κατέναντι (1894 p. 395 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 4:19: νενεκρωμένον — ἑκατονταέτης -> νενεκρωμένον (ἑκατονταέτης (1894 p. 395 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 4:19: ὑπάρχων — καὶ -> ὑπάρχων), καὶ (1894 p. 395 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 7:1: ἀδελφοί — γινώσκουσι -> ἀδελφοί (γινώσκουσι (1894 p. 399 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 7:1: λαλῶ — ὅτι -> λαλῶ), ὅτι (1894 p. 399 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 7:13: θάνατον — ἵνα -> θάνατον,—ἵνα (1894 p. 400 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 9:30: ἔθνη τὰ -> ἔθνη, τὰ (1894 p. 406 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 10:6: οὐρανόν; — τοῦτ -> οὐρανόν; (τοῦτ (1894 p. 407 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 10:6: καταγαγεῖν — -> καταγαγεῖν·) (1894 p. 407 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 10:7: ἄβυσσον; — τοῦτ -> ἄβυσσον; (τοῦτ (1894 p. 407 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 10:7: ἀναγαγεῖν. -> ἀναγαγεῖν.) (1894 p. 407 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 11:9: παγίδα καὶ -> παγίδα, καὶ (1894 p. 409 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 15:21: αὐτοῦ, ὄψονται -> αὐτοῦ ὄψονται (1894 p. 416 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM 5:12: ἥμαρτον — -> ἥμαρτον·— (1894 p. 397 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+ROM 9:10: ἡμῶν — -> ἡμῶν— (1894 p. 405 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+ROM 9:32: νόμου· προσέκοψαν -> νόμου. προσέκοψαν (1894 p. 406 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 1CO 14:10: αὐτῶν -> —
 1CO 10:8: εἴκοσι τρεῖς -> εἰκοσιτρεῖς (1894 p. 435 (image 451) prints eikositreis as one word (read by Claude in the scan and our OCR 2026-11-29), as Robinson)
 1CO 6:7: ἑαυτῶν. Διὰ τί -> ἑαυτῶν. Διατί (1894 p. 428 (image 444) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 1CO 6:7: ἀδικεῖσθε; Διὰ τί -> ἀδικεῖσθε; Διατί (1894 p. 428 (image 444) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 1CO 7:5: μήτι -> μή τι (1894 p. 429 (image 445) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 1CO 10:29: ἵνα τί -> ἱνατί (1894 p. 437 (image 453) prints ινατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+1CO 5:10: τούτου ἢ -> τούτου, ἢ (1894 p. 427 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 6:14: ἤγειρε καὶ -> ἤγειρε, καὶ (1894 p. 428 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 7:11: ἐὰν -> (ἐὰν (1894 p. 429 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 7:11: καταλλαγήτω — καὶ -> καταλλαγήτω)· καὶ (1894 p. 430 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 7:12: λέγω, οὐχ -> λέγω. οὐχ (1894 p. 430 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 7:37: αὐτοῦ, τοῦ -> αὐτοῦ τοῦ (1894 p. 431 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 8:5: οὐρανῷ εἴτε -> οὐρανῷ, εἴτε (1894 p. 432 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 9:26: τρέχω ὡς -> τρέχω, ὡς (1894 p. 435 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 10:28: ἐσθίετε δι -> ἐσθίετε, δι (1894 p. 437 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 11:23: Κυρίου ὃ -> Κυρίου, ὃ (1894 p. 438 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 11:24: ἔκλασε καὶ -> ἔκλασε, καὶ (1894 p. 438 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 11:24: φάγετε· τοῦτό -> φάγετε, τοῦτό (1894 p. 438 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 11:25: ποτήριον μετὰ -> ποτήριον, μετὰ (1894 p. 439 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 12:3: ὑμῖν ὅτι -> ὑμῖν, ὅτι (1894 p. 439 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 12:9: ἰαμάτων ἐν -> ἰαμάτων, ἐν (1894 p. 440 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 14:6: προφητείᾳ ἢ -> προφητείᾳ, ἢ (1894 p. 443 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 15:34: δικαίως καὶ -> δικαίως, καὶ (1894 p. 447 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 15:36: ζῳοποιεῖται ἐὰν -> ζῳοποιεῖται, ἐὰν (1894 p. 447 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 15:47: ἄνθρωπος ὁ -> ἄνθρωπος, ὁ (1894 p. 448 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 16:15: ἀδελφοί — οἴδατε -> ἀδελφοί (οἴδατε (1894 p. 450 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 16:15: ἑαυτούς — -> ἑαυτούς), (1894 p. 450 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 9:12: ταύτῃ, ἀλλὰ -> ταύτῃ· ἀλλὰ (1894 p. 434 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 12:3: εἰπεῖν, Κύριον -> εἰπεῖν Κύριον (1894 p. 439 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 12:14: μέλος ἀλλὰ -> μέλος, ἀλλὰ (1894 p. 440 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+1CO 15:48: χοϊκοί, καὶ -> χοϊκοί· καὶ (1894 p. 448 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 2CO 3:1: Εἰ -> Ἢ
 2CO 1:17: μήτι -> μή τι (1894 p. 452 (image 468) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 2CO 2:7: μήπως -> μή πως (1894 p. 453 (image 469) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
@@ -135,23 +453,146 @@ ROM 9:32: Διὰ τί -> Διατί (1894 p. 406 (image 422) prints διατι 
 2CO 12:20: γάρ, μήπως -> γάρ, μή πως (1894 p. 470 (image 486) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 2CO 12:20: θέλετε· μήπως -> θέλετε· μή πως (1894 p. 470 (image 486) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 2CO 13:5: μήτι -> μή τι (1894 p. 470 (image 486) prints μη τι as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+2CO 1:9: ἑαυτοῖς ἀλλ -> ἑαυτοῖς, ἀλλ (1894 p. 452 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 1:12: σαρκικῇ ἀλλ -> σαρκικῇ, ἀλλ (1894 p. 452 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 1:17: Ναί, ναὶ -> Ναί ναὶ (1894 p. 452 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 1:17: Οὔ, οὔ -> Οὔ οὔ (1894 p. 452 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 2:5: μέρους — ἵνα -> μέρους· ἵνα (1894 p. 453 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 2:5: ἐπιβαρῶ — πάντας -> ἐπιβαρῶ πάντας (1894 p. 453 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 4:6: ἡμῶν πρὸς -> ἡμῶν, πρὸς (1894 p. 456 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 4:13: ἐλάλησα, καὶ -> ἐλάλησα. καὶ (1894 p. 456 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 5:6: Κυρίου — -> Κυρίου (1894 p. 457 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 5:7: διὰ πίστεως -> (διὰ πίστεως (1894 p. 457 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 5:7: εἴδους — -> εἴδους), (1894 p. 457 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 5:15: ἀπέθανεν ἵνα -> ἀπέθανεν, ἵνα (1894 p. 458 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 5:17: ἰδού, γέγονε -> ἰδού γέγονε (1894 p. 458 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 6:1: ὑμᾶς — -> ὑμᾶς (1894 p. 459 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 6:2: λέγει -> (λέγει (1894 p. 459 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 6:8: πλάνοι καὶ -> πλάνοι, καὶ (1894 p. 459 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 6:13: ἀντιμισθίαν — ὡς -> ἀντιμισθίαν (ὡς (1894 p. 459 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 6:13: λέγω — πλατύνθητε -> λέγω), πλατύνθητε (1894 p. 459 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 6:17: Διό, Ἐξέλθετε -> Διό Ἐξέλθετε (1894 p. 460 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 7:14: ἡμῶν ἡ -> ἡμῶν, ἡ (1894 p. 461 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 7:14: Τίτου ἀλήθεια -> Τίτου, ἀλήθεια (1894 p. 461 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 8:19: δόξαν καὶ -> δόξαν, καὶ (1894 p. 463 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 9:4: ἡμεῖς — ἵνα -> ἡμεῖς (ἵνα (1894 p. 463 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 9:4: ὑμεῖς — ἐν -> ὑμεῖς) ἐν (1894 p. 463 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 9:5: εὐλογίαν καὶ -> εὐλογίαν, καὶ (1894 p. 463 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 10:4: τὰ γὰρ -> (τὰ γὰρ (1894 p. 465 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 10:4: ὀχυρωμάτων — -> ὀχυρωμάτων), (1894 p. 465 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 10:8: ἡμῶν — ἧς -> ἡμῶν (ἧς (1894 p. 465 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 10:8: ὑμῶν — οὐκ -> ὑμῶν), οὐκ (1894 p. 465 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 10:10: Ὅτι, Αἱ -> Ὅτι Αἱ (1894 p. 465 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 10:13: μέτρου, ἐφικέσθαι -> μέτρου ἐφικέσθαι (1894 p. 465 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 11:3: πως ὡς -> πως, ὡς (1894 p. 466 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 11:21: τολμᾷ — ἐν -> τολμᾷ (ἐν (1894 p. 467 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 11:21: λέγω — τολμῶ -> λέγω), τολμῶ (1894 p. 467 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 11:22: Κἀγώ. Σπέρμα -> Κἀγώ· Σπέρμα (1894 p. 467 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 11:23: εἰσι; — παραφρονῶν -> εἰσι; (παραφρονῶν (1894 p. 467 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 11:23: λαλῶ — Ὑπὲρ -> λαλῶ) Ὑπὲρ (1894 p. 467 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 11:33: τείχους καὶ -> τείχους, καὶ (1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 12:2: δεκατεσσάρων — εἴτε -> δεκατεσσάρων (εἴτε (1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 12:2: σώματι οὐκ -> σώματι, οὐκ (1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 12:2: σώματος οὐκ -> σώματος, οὐκ (1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 12:2: οἶδεν — ἁρπαγέντα -> οἶδεν), ἁρπαγέντα (1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 12:3: ἄνθρωπον — εἴτε -> ἄνθρωπον (εἴτε (1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 12:3: οἶδεν — -> οἶδεν), (1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 12:7: Σατᾶν, ἵνα -> Σατᾶν ἵνα (1894 p. 469 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 12:8: παρεκάλεσα ἵνα -> παρεκάλεσα, ἵνα (1894 p. 469 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 6:2: σωτηρίας — -> σωτηρίας)· (1894 p. 459 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+2CO 10:3: στρατευόμεθα — -> στρατευόμεθα (1894 p. 465 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+2CO 1:10: ῥύσεται, -> ῥύσεται· (1894 p. 452 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 3:7: καταργουμένην, -> καταργουμένην· (1894 p. 455 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 4:16: ἐκκακοῦμεν, ἀλλ -> ἐκκακοῦμεν· ἀλλ (1894 p. 457 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 11:22: Κἀγώ. Ἰσραηλῖταί -> Κἀγώ· Ἰσραηλῖταί (1894 p. 467 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 11:22: Κἀγώ. -> Κἀγώ· (1894 p. 467 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 11:23: ἐγώ. Ἐν -> ἐγώ· Ἐν (1894 p. 467 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO 11:23: πολλάκις, -> πολλάκις. (1894 p. 467 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 GAL 2:2: μήπως -> μή πως (1894 p. 473 (image 489) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 GAL 3:4: Εἴγε -> Εἴ γε (1894 p. 475 (image 491) prints ει γε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 GAL 4:11: μήπως -> μή πως (1894 p. 477 (image 493) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+GAL 1:1: ἀπόστολος οὐκ -> ἀπόστολος (οὐκ (1894 p. 471 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 1:1: νεκρῶν, -> νεκρῶν), (1894 p. 471 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 1:15: Θεὸς ὁ -> Θεὸς, ὁ (1894 p. 472 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 1:16: ἐμοὶ ἵνα -> ἐμοὶ, ἵνα (1894 p. 472 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 1:20: Θεοῦ ὅτι -> Θεοῦ, ὅτι (1894 p. 473 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 2:1: Τίτον· -> Τίτον. (1894 p. 473 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 2:6: τι — ὁποῖοί -> τι (ὁποῖοί (1894 p. 473 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 2:7: περιτομῆς — -> περιτομῆς (1894 p. 473 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 2:8: ὁ -> (ὁ (1894 p. 473 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 2:8: ἔθνη — -> ἔθνη), (1894 p. 473 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 2:15: Ἰουδαῖοι καὶ -> Ἰουδαῖοι, καὶ (1894 p. 474 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 4:26: ἡμῶν· -> ἡμῶν. (1894 p. 478 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 4:27: στεῖρα, ἡ -> στεῖρα ἡ (1894 p. 478 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 5:24: Χριστοῦ, τὴν -> Χριστοῦ τὴν (1894 p. 480 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 6:13: φυλάσσουσιν, ἀλλὰ -> φυλάσσουσιν· ἀλλὰ (1894 p. 481 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+GAL 2:6: λαμβάνει — ἐμοὶ -> λαμβάνει)—ἐμοὶ (1894 p. 473 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
 EPH 6:7: τῷ -> ὡς τῷ
 EPH 6:24: Ἀμήν. -> —
 EPH 3:20: ἐκπερισσοῦ -> ἐκ περισσοῦ (1894 p. 486 (image 502) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+EPH 1:11: ἐκληρώθημεν προορισθέντες -> ἐκληρώθημεν, προορισθέντες (1894 p. 482 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+EPH 2:5: Χριστῷ — χάριτί -> Χριστῷ (χάριτί (1894 p. 483 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+EPH 2:11: μνημονεύετε ὅτι -> μνημονεύετε, ὅτι (1894 p. 484 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+EPH 3:21: Ἰησοῦ, εἰς -> Ἰησοῦ εἰς (1894 p. 486 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+EPH 4:9: Τὸ -> (Τὸ (1894 p. 487 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+EPH 4:10: πάντα. -> πάντα.) (1894 p. 487 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+EPH 4:14: πανουργίᾳ πρὸς -> πανουργίᾳ, πρὸς (1894 p. 487 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+EPH 5:8: περιπατεῖτε — -> περιπατεῖτε (1894 p. 489 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+EPH 5:9: ὁ -> (ὁ (1894 p. 489 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+EPH 5:28: γυναῖκα, ἑαυτὸν -> γυναῖκα ἑαυτὸν (1894 p. 490 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+EPH 5:32: Χριστὸν καὶ -> Χριστὸν, καὶ (1894 p. 490 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+EPH 6:2: μητέρα ἥτις -> μητέρα (ἥτις (1894 p. 491 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+EPH 6:5: σάρκα, μετὰ -> σάρκα μετὰ (1894 p. 491 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+EPH 2:5: σεσῳσμένοι — -> σεσῳσμένοι), (1894 p. 483 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+EPH 5:9: ἀληθείᾳ — -> ἀληθείᾳ), (1894 p. 489 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+EPH 6:2: ἐπαγγελίᾳ, -> ἐπαγγελίᾳ), (1894 p. 491 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
 PHP 1:30: ἴδετε -> εἴδετε
 PHP 4:12: δὲ -> καὶ
+PHP 2:27: θανάτῳ, ἀλλ -> θανάτῳ· ἀλλ (1894 p. 497 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+PHP 3:10: αὐτὸν καὶ -> αὐτὸν, καὶ (1894 p. 498 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+PHP 4:7: Θεοῦ ἡ -> Θεοῦ, ἡ (1894 p. 499 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 COL 1:24: Νῦν -> Ὃς νῦν
 COL 2:13: συνεζωποίησε -> συνεζῳοποίησε
+COL 1:6: ὑμῖν ἀφ -> ὑμῖν, ἀφ (1894 p. 501 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+COL 1:11: δυναμούμενοι κατὰ -> δυναμούμενοι, κατὰ (1894 p. 502 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+COL 2:20: τί ὡς -> τί, ὡς (1894 p. 505 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+COL 2:21: θίγῃς — -> θίγῃς (1894 p. 505 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+COL 2:22: ἅ -> (ἅ (1894 p. 505 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+COL 2:22: ἀποχρήσει — κατὰ -> ἀποχρήσει), κατὰ (1894 p. 505 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+COL 4:10: Βαρνάβᾳ, περὶ -> Βαρνάβᾳ (περὶ (1894 p. 508 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+COL 4:10: ἐντολάς — ἐὰν -> ἐντολάς· ἐὰν (1894 p. 508 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+COL 4:10: αὐτόν· -> αὐτόν), (1894 p. 508 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 1TH 1:9: ἔχομεν -> ἔσχομεν
 1TH 3:5: μήπως -> μή πως (1894 p. 512 (image 528) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 1TH 3:10: ἐκπερισσοῦ -> ἐκ περισσοῦ (1894 p. 512 (image 528) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 1TH 5:13: ἐκπερισσοῦ -> ἐκ περισσοῦ (1894 p. 515 (image 531) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+1TH 2:6: ἀπόστολοι, -> ἀπόστολοι. (1894 p. 510 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1TH 2:7: ὑμῶν ὡς -> ὑμῶν, ὡς (1894 p. 510 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1TH 4:16: Θεοῦ, καταβήσεται -> Θεοῦ καταβήσεται (1894 p. 514 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1TH 5:7: μεθυσκόμενοι, νυκτὸς -> μεθυσκόμενοι νυκτὸς (1894 p. 515 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 2TH 2:4: πάντα -> πᾶν τὸ
 2TH 3:5: ὑπομονὴν -> τὴν ὑπομονὴν
+2TH 1:10: πιστεύουσιν ὅτι -> πιστεύουσιν (ὅτι (1894 p. 517 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2TH 1:10: ὑμᾶς ἐν -> ὑμᾶς) ἐν (1894 p. 517 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2TH 2:5: ὑμᾶς, ταῦτα -> ὑμᾶς ταῦτα (1894 p. 518 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2TH 2:7: γένηται, -> γένηται. (1894 p. 518 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2TH 2:16: ἡμᾶς, καὶ -> ἡμᾶς καὶ (1894 p. 518 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2TH 2:17: καρδίας, καὶ -> καρδίας καὶ (1894 p. 518 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2TH 3:4: ὑμῖν, καὶ -> ὑμῖν καὶ (1894 p. 519 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2TH 3:12: παραγγέλλομεν καὶ -> παραγγέλλομεν, καὶ (1894 p. 519 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 1TI 1:2: Χριστοῦ Ἰησοῦ -> Ἰησοῦ Χριστοῦ
+1TI 2:7: ἀπόστολος· ἀλήθειαν -> ἀπόστολος (ἀλήθειαν (1894 p. 522 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1TI 2:10: ἀλλ᾿ ὃ -> ἀλλ᾿ (ὃ (1894 p. 522 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1TI 3:5: Εἰ -> (Εἰ (1894 p. 523 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1TI 2:7: ψεύδομαι· διδάσκαλος -> ψεύδομαι), διδάσκαλος (1894 p. 522 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+1TI 2:10: θεοσέβειαν, δι -> θεοσέβειαν) δι (1894 p. 522 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+1TI 3:5: ἐπιμελήσεται; -> ἐπιμελήσεται;)· (1894 p. 523 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+1TI 5:18: φιμώσεις· καί -> φιμώσεις. καί (1894 p. 526 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+2TI 1:17: εὗρε — -> εὗρε (1894 p. 530 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2TI 1:18: ἡμέρᾳ — καὶ -> ἡμέρᾳ)· καὶ (1894 p. 530 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2TI 4:1: νεκρούς, κατὰ -> νεκρούς κατὰ (1894 p. 533 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2TI 1:18: δῴη αὐτῷ -> (δῴη αὐτῷ (1894 p. 530 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+TIT 1:14: μύθοις, καὶ -> μύθοις καὶ (1894 p. 536 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 PHM 1:11: ὃν ἀνέπεμψα· moved to PHM 1:12 (1894 p. 538: the line marked 12 begins soi kai emoi euchrhston, hon anepempsa; Scrivener's marginal numbers don't show which word starts verse 12, so it follows Stephanus 1550 (the maintainer's Accordance), Robinson and the KJV (checked by the maintainer 2026-11-29); grctr ends verse 11 with these words)
 HEB 6:10: ἐνεδείξασθε -> ἐνδείξασθε
 HEB 9:1: σκηνὴ -> —
@@ -161,18 +602,46 @@ HEB 2:1: μήποτε -> μή ποτε (1894 p. 541 (image 557) prints μη πο
 HEB 3:12: μήποτε -> μή ποτε (1894 p. 543 (image 559) prints μη ποτε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 HEB 4:1: μήποτε -> μή ποτε (1894 p. 544 (image 560) prints μη ποτε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 HEB 9:17: μήποτε -> μή ποτε (1894 p. 553 (image 569) prints μη ποτε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+HEB 2:8: πάντα, οὐδὲν -> πάντα οὐδὲν (1894 p. 542 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+HEB 3:12: ἀπιστίας ἐν -> ἀπιστίας, ἐν (1894 p. 544 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+HEB 7:2: Ἀβραάμ — πρῶτον -> Ἀβραάμ (πρῶτον (1894 p. 548 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+HEB 7:11: ἦν — ὁ -> ἦν (ὁ (1894 p. 549 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+HEB 7:11: νενομοθέτητο — τίς -> νενομοθέτητο), τίς (1894 p. 549 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+HEB 7:20: ὁρκωμοσίας — οἱ -> ὁρκωμοσίας (οἱ (1894 p. 549 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+HEB 10:7: ἥκω — ἐν -> ἥκω (ἐν (1894 p. 554 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+HEB 10:7: ἐμοῦ — τοῦ -> ἐμοῦ) τοῦ (1894 p. 554 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+HEB 10:8: εὐδόκησας — αἵτινες -> εὐδόκησας (αἵτινες (1894 p. 554 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+HEB 10:8: προσφέρονται — -> προσφέρονται), (1894 p. 554 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+HEB 11:18: ἐλαλήθη, ὅτι -> ἐλαλήθη ὅτι (1894 p. 558 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+HEB 11:38: ὧν -> (ὧν (1894 p. 559 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+HEB 11:38: κόσμος — ἐν -> κόσμος), ἐν (1894 p. 559 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+HEB 7:3: Θεοῦ — μένει -> Θεοῦ), μένει (1894 p. 548 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+HEB 7:21: Μελχισεδέκ — -> Μελχισεδέκ)· (1894 p. 549 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+HEB 11:37: κακουχούμενοι — -> κακουχούμενοι (1894 p. 559 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+HEB 8:2: ἄνθρωπος· -> ἄνθρωπος. (1894 p. 550 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 JAS 2:18: ἐκ -> χωρὶς
 JAS 2:24: μόνον; -> μόνον.
 JAS 4:15: ζήσωμεν -> ζήσομεν
 JAS 5:9: κριτὴς -> ὁ κριτὴς
+JAS 1:8: δίψυχος, ἀκατάστατος -> δίψυχος ἀκατάστατος (1894 p. 564 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 1PE 1:4: ἡμᾶς -> ὑμᾶς
 1PE 1:8: εἰδότες -> ἰδόντες
+1PE 1:24: Διότι, Πᾶσα -> Διότι Πᾶσα (1894 p. 574 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1PE 5:8: γρηγορήσατε· ὅτι -> γρηγορήσατε, ὅτι (1894 p. 580 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 2PE 1:1: Συμεὼν -> Σίμων
 2PE 1:21: οἱ -> —
 2PE 2:9: πειρασμοῦ -> πειρασμῶν
+2PE 2:8: βλέμματι -> (βλέμματι (1894 p. 583 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+2PE 2:8: ἐβασάνιζεν· -> ἐβασάνιζεν)· (1894 p. 583 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
 1JN 1:5: ἐπαγγελία -> ἀγγελία
 1JN 2:23: ἔχει. -> ἔχει· ὁ ὁμολογῶν τὸν υἱὸν καὶ τὸν πατέρα ἔχει.
 1JN 3:16: ἀγάπην -> ἀγάπην τοῦ Θεοῦ
+1JN 1:1: ζωῆς. -> ζωῆς (1894 p. 587 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1JN 1:2: Καὶ -> (Καὶ (1894 p. 587 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1JN 2:21: ὑμῖν ὅτι -> ὑμῖν, ὅτι (1894 p. 589 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1JN 3:13: κόσμος· -> κόσμος. (1894 p. 591 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+1JN 1:2: ἡμῖν. -> ἡμῖν)· (1894 p. 587 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+2JN 1:12: γράφειν, οὐκ -> γράφειν οὐκ (1894 p. 597 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 JUD 1:12: συνευωχούμενοι -> συνευωχούμενοι ὑμῖν
 REV 1:11: ἐκκλησίαις -> ἑπτὰ ἐκκλησίαις
 REV 7:2: ἀναβάντα -> ἀναβαίνοντα
@@ -203,6 +672,28 @@ REV 14:1: τεσσαράκοντα τέσσαρες -> τεσσαρακοντα�
 REV 14:3: τεσσαράκοντα τέσσαρες -> τεσσαρακοντατέσσαρες (1894 p. 627 (image 643) prints τεssαρακοντατεssαρες as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 REV 17:7: Διὰ τί -> Διατί (1894 p. 633 (image 649) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 REV 21:17: τεσσαράκοντα τεσσάρων -> τεσσαρακοντατεσσάρων (1894 p. 643 (image 659) prints τεssαρακοντατεssαρων as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
+REV 2:9: πτωχείαν, πλούσιος -> πτωχείαν (πλούσιος (1894 p. 604 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 2:19: διακονίαν καὶ -> διακονίαν, καὶ (1894 p. 605 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 3:8: αὐτήν, ὅτι -> αὐτήν), ὅτι (1894 p. 607 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 4:8: ἅγιος, Κύριος -> ἅγιος Κύριος (1894 p. 609 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 8:3: ἦλθε, καὶ -> ἦλθε καὶ (1894 p. 615 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 11:10: αὐτοῖς καὶ -> αὐτοῖς, καὶ (1894 p. 621 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 11:15: κόσμου τοῦ -> κόσμου, τοῦ (1894 p. 622 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 11:15: ἡμῶν καὶ -> ἡμῶν, καὶ (1894 p. 622 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 12:12: σκηνοῦντες. Οὐαὶ -> σκηνοῦντες· Οὐαὶ (1894 p. 624 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 13:1: θαλάσσης· καὶ -> θαλάσσης. καὶ (1894 p. 624 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 15:6: χρυσᾶς· -> χρυσᾶς. (1894 p. 630 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 16:14: παντοκράτορος — -> παντοκράτορος. (1894 p. 632 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 16:15: αὐτοῦ — -> αὐτοῦ.) (1894 p. 632 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 18:4: οὐρανοῦ, λέγουσαν -> οὐρανοῦ λέγουσαν (1894 p. 635 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 18:13: σωμάτων, καὶ -> σωμάτων· καὶ (1894 p. 636 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 21:25: ἡμέρας — νὺξ -> ἡμέρας (νὺξ (1894 p. 644 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 21:25: ἐκεῖ — -> ἐκεῖ)· (1894 p. 644 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+REV 16:15: Ἰδού, ἔρχομαι -> (Ἰδού, ἔρχομαι (1894 p. 632 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+REV 3:8: ἔργα· ἰδού -> ἔργα (ἰδού (1894 p. 607 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+REV 2:9: εἶ· καὶ -> εἶ), καὶ (1894 p. 606 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+REV 3:7: ἀνοίγει. -> ἀνοίγει· (1894 p. 607 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+REV 21:17: ἀγγέλου. -> ἀγγέλου· (1894 p. 643 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 
 One word here, several in Robinson (46):
 MAT 9:4: Ἱνατί = ina ti
@@ -273,40 +764,40 @@ HEB 9:17: μή ποτε = mhpote
 Left untagged (0):
 
 Strong's numbers where grctr and Robinson differ (grctr -> Robinson, count):
-G3588 -> G2228  348
-G3588 -> G3739  319
-G5100 -> G5101  199
-G3756 -> G3739  116
-G5101 -> G5100  115
-G1519 -> G1520  99
-G1487 -> G1510  91
-G1510 -> G3739  91
-G0846 -> G3778  79
-G1722 -> G1520  65
-G3739 -> G1510  56
-G4119 -> G4183  54
-G3588 -> G1510  39
+G3588 -> G2228  326
+G3588 -> G3739  282
+G5100 -> G5101  191
+G3756 -> G3739  113
+G5101 -> G5100  110
+G1519 -> G1520  95
+G1510 -> G3739  89
+G1487 -> G1510  86
+G0846 -> G3778  73
+G1722 -> G1520  62
+G4119 -> G4183  51
+G3739 -> G1510  48
+G3588 -> G1510  38
 G3756 -> G3757  27
-G4219 -> G4218  27
-G3415 -> G3403  21
+G4219 -> G4218  24
 G3397 -> G3398  21
+G3415 -> G3403  20
 G3739 -> G5599  17
 G0686 -> G0687  17
-G0235 -> G0243  16
-G5224 -> G5225  15
-G3063 -> G3062  14
+G5224 -> G5225  14
 G3739 -> G3775  13
-G1537 -> G1803  11
-G5399 -> G5401  9
+G3063 -> G3062  13
+G0235 -> G0243  12
+G1537 -> G1803  9
 G4280 -> G4302  9
 G5485 -> G5484  9
 G4236 -> G4240  9
+G5399 -> G5401  8
 G2455 -> G2448  7
 G4412 -> G4413  7
 G3765 -> G3756  7
 G1473 -> G1699  7
-G4226 -> G4225  6
 G0567 -> G0568  6
+G4226 -> G4225  5
 G1432 -> G1431  5
 G3440 -> G3441  5
 G4160 -> G4169  5
@@ -337,13 +828,11 @@ G5013 -> G5014  2
 G0770 -> G0772  2
 G1342 -> G1344  2
 G2205 -> G2206  2
-G4706 -> G4705  2
 G2046 -> G2054  2
 G4277 -> G4302  2
 G4235 -> G4239  1
 G1080 -> G1083  1
 G0451 -> G0452  1
-G2241 -> G2242  1
 G2489 -> G2490  1
 G1060 -> G1062  1
 G2067 -> G2066  1
@@ -365,6 +854,7 @@ G1656 -> G1653  1
 G4719 -> G4720  1
 G5292 -> G5293  1
 G5319 -> G5321  1
+G4706 -> G4705  1
 G3064 -> G3062  1
 G4387 -> G4386  1
 G2902 -> G2904  1

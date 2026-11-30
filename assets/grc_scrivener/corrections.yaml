@@ -384,3 +384,1967 @@ corrections:
     text: "\u03c4\u03b5\u03c3\u03c3\u03b1\u03c1\u03ac\u03ba\u03bf\u03bd\u03c4\u03b1 \u03c4\u03b5\u03c3\u03c3\u03ac\u03c1\u03c9\u03bd"
     corr: "\u03c4\u03b5\u03c3\u03c3\u03b1\u03c1\u03b1\u03ba\u03bf\u03bd\u03c4\u03b1\u03c4\u03b5\u03c3\u03c3\u03ac\u03c1\u03c9\u03bd"
     evidence: "1894 p. 643 (image 659) prints τεssαρακοντατεssαρων as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division)"
+  - verse: MAT 1:16
+    text: "\u1f38\u03b7\u03c3\u03bf\u1fe6\u03c2, \u1f41"
+    corr: "\u1f38\u03b7\u03c3\u03bf\u1fe6\u03c2 \u1f41"
+    evidence: "1894 p. 2 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 1:17
+    text: "\u03a7\u03c1\u03b9\u03c3\u03c4\u03bf\u1fe6, \u03b3\u03b5\u03bd\u03b5\u03b1\u1f76"
+    corr: "\u03a7\u03c1\u03b9\u03c3\u03c4\u03bf\u1fe6 \u03b3\u03b5\u03bd\u03b5\u03b1\u1f76"
+    evidence: "1894 p. 2 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 1:18
+    text: "\u1f26\u03bd\u00b7 \u03bc\u03bd\u03b7\u03c3\u03c4\u03b5\u03c5\u03b8\u03b5\u03af\u03c3\u03b7\u03c2"
+    corr: "\u1f26\u03bd. \u03bc\u03bd\u03b7\u03c3\u03c4\u03b5\u03c5\u03b8\u03b5\u03af\u03c3\u03b7\u03c2"
+    evidence: "1894 p. 2 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 1:24
+    text: "\u1f55\u03c0\u03bd\u03bf\u03c5, \u1f10\u03c0\u03bf\u03af\u03b7\u03c3\u03b5\u03bd"
+    corr: "\u1f55\u03c0\u03bd\u03bf\u03c5 \u1f10\u03c0\u03bf\u03af\u03b7\u03c3\u03b5\u03bd"
+    evidence: "1894 p. 3 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 2:23
+    text: "\u03c0\u03c1\u03bf\u03c6\u03b7\u03c4\u1ff6\u03bd, \u1f45\u03c4\u03b9"
+    corr: "\u03c0\u03c1\u03bf\u03c6\u03b7\u03c4\u1ff6\u03bd \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 5 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 4:6
+    text: "\u03c3\u03bf\u1fe6\u00b7 \u03ba\u03b1\u03af"
+    corr: "\u03c3\u03bf\u1fe6, \u03ba\u03b1\u03af"
+    evidence: "1894 p. 7 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 4:6
+    text: "\u03ba\u03b1\u03af, \u1f18\u03c0\u1f76"
+    corr: "\u03ba\u03b1\u03af \u1f18\u03c0\u1f76"
+    evidence: "1894 p. 7 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 5:1
+    text: "\u1f44\u03c7\u03bb\u03bf\u03c5\u03c2, \u1f00\u03bd\u03ad\u03b2\u03b7"
+    corr: "\u1f44\u03c7\u03bb\u03bf\u03c5\u03c2 \u1f00\u03bd\u03ad\u03b2\u03b7"
+    evidence: "1894 p. 8 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 5:32
+    text: "\u1f51\u03bc\u1fd6\u03bd \u1f45\u03c4\u03b9"
+    corr: "\u1f51\u03bc\u1fd6\u03bd, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 11 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 6:9
+    text: "\u03c3\u03bf\u03c5."
+    corr: "\u03c3\u03bf\u03c5\u00b7"
+    evidence: "1894 p. 13 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 6:10
+    text: "\u03c3\u03bf\u03c5. \u0393\u03b5\u03bd\u03b7\u03b8\u03ae\u03c4\u03c9"
+    corr: "\u03c3\u03bf\u03c5\u00b7 \u0393\u03b5\u03bd\u03b7\u03b8\u03ae\u03c4\u03c9"
+    evidence: "1894 p. 13 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 6:10
+    text: "\u03b3\u1fc6\u03c2."
+    corr: "\u03b3\u1fc6\u03c2\u00b7"
+    evidence: "1894 p. 13 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 6:12
+    text: "\u1f21\u03bc\u1ff6\u03bd."
+    corr: "\u1f21\u03bc\u1ff6\u03bd\u00b7"
+    evidence: "1894 p. 13 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 7:23
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fd6\u03c2 \u1f45\u03c4\u03b9"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fd6\u03c2, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 17 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 8:29
+    text: "\u1f38\u03b7\u03c3\u03bf\u1fe6 \u03c5\u1f31\u1f72"
+    corr: "\u1f38\u03b7\u03c3\u03bf\u1fe6, \u03c5\u1f31\u1f72"
+    evidence: "1894 p. 20 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 9:6
+    text: "\u1f01\u03bc\u03b1\u03c1\u03c4\u03af\u03b1\u03c2 \u2014 \u03c4\u03cc\u03c4\u03b5"
+    corr: "\u1f01\u03bc\u03b1\u03c1\u03c4\u03af\u03b1\u03c2 (\u03c4\u03cc\u03c4\u03b5"
+    evidence: "1894 p. 21 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 9:6
+    text: "\u03c0\u03b1\u03c1\u03b1\u03bb\u03c5\u03c4\u03b9\u03ba\u1ff7 \u2014 \u1f18\u03b3\u03b5\u03c1\u03b8\u03b5\u1f76\u03c2"
+    corr: "\u03c0\u03b1\u03c1\u03b1\u03bb\u03c5\u03c4\u03b9\u03ba\u1ff7), \u1f18\u03b3\u03b5\u03c1\u03b8\u03b5\u1f76\u03c2"
+    evidence: "1894 p. 21 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 9:33
+    text: "\u03bb\u03ad\u03b3\u03bf\u03bd\u03c4\u03b5\u03c2 \u039f\u1f50\u03b4\u03ad\u03c0\u03bf\u03c4\u03b5"
+    corr: "\u03bb\u03ad\u03b3\u03bf\u03bd\u03c4\u03b5\u03c2, \u039f\u1f50\u03b4\u03ad\u03c0\u03bf\u03c4\u03b5"
+    evidence: "1894 p. 23 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 10:15
+    text: "\u03ba\u03c1\u03af\u03c3\u03b5\u03c9\u03c2, \u1f22"
+    corr: "\u03ba\u03c1\u03af\u03c3\u03b5\u03c9\u03c2 \u1f22"
+    evidence: "1894 p. 24 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 10:26
+    text: "\u1f00\u03c0\u03bf\u03ba\u03b1\u03bb\u03c5\u03c6\u03b8\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9, \u03ba\u03b1\u1f76"
+    corr: "\u1f00\u03c0\u03bf\u03ba\u03b1\u03bb\u03c5\u03c6\u03b8\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 25 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 11:24
+    text: "\u03ba\u03c1\u03af\u03c3\u03b5\u03c9\u03c2, \u1f22"
+    corr: "\u03ba\u03c1\u03af\u03c3\u03b5\u03c9\u03c2 \u1f22"
+    evidence: "1894 p. 28 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 12:30
+    text: "\u1f10\u03bc\u03bf\u1fe6 \u03ba\u03b1\u03c4"
+    corr: "\u1f10\u03bc\u03bf\u1fe6, \u03ba\u03b1\u03c4"
+    evidence: "1894 p. 30 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 12:30
+    text: "\u1f10\u03c3\u03c4\u03b9\u00b7 \u03ba\u03b1\u1f76"
+    corr: "\u1f10\u03c3\u03c4\u03b9, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 30 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 13:6
+    text: "\u1fe5\u03af\u03b6\u03b1\u03bd \u1f10\u03be\u03b7\u03c1\u03ac\u03bd\u03b8\u03b7"
+    corr: "\u1fe5\u03af\u03b6\u03b1\u03bd, \u1f10\u03be\u03b7\u03c1\u03ac\u03bd\u03b8\u03b7"
+    evidence: "1894 p. 33 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 13:8
+    text: "\u03ba\u03b1\u03bb\u03ae\u03bd\u00b7 \u03ba\u03b1\u1f76"
+    corr: "\u03ba\u03b1\u03bb\u03ae\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 33 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 13:12
+    text: "\u1f14\u03c7\u03b5\u03b9 \u1f00\u03c1\u03b8\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9"
+    corr: "\u1f14\u03c7\u03b5\u03b9, \u1f00\u03c1\u03b8\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9"
+    evidence: "1894 p. 33 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 14:6
+    text: "\u1f29\u03c1\u1ff4\u03b4\u1fc3\u00b7"
+    corr: "\u1f29\u03c1\u1ff4\u03b4\u1fc3."
+    evidence: "1894 p. 37 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 15:4
+    text: "\u03c3\u03bf\u1fe6 \u03ba\u03b1\u1f76"
+    corr: "\u03c3\u03bf\u1fe6, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 40 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 15:6
+    text: "\u1f51\u03bc\u1ff6\u03bd\u00b7"
+    corr: "\u1f51\u03bc\u1ff6\u03bd."
+    evidence: "1894 p. 40 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 15:17
+    text: "\u03bd\u03bf\u03b5\u1fd6\u03c4\u03b5 \u1f45\u03c4\u03b9"
+    corr: "\u03bd\u03bf\u03b5\u1fd6\u03c4\u03b5, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 41 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 15:25
+    text: "\u03b1\u1f50\u03c4\u1ff7 \u03bb\u03ad\u03b3\u03bf\u03c5\u03c3\u03b1"
+    corr: "\u03b1\u1f50\u03c4\u1ff7, \u03bb\u03ad\u03b3\u03bf\u03c5\u03c3\u03b1"
+    evidence: "1894 p. 41 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 15:26
+    text: "\u03c4\u03ad\u03ba\u03bd\u03c9\u03bd \u03ba\u03b1\u1f76"
+    corr: "\u03c4\u03ad\u03ba\u03bd\u03c9\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 41 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 16:16
+    text: "\u03a7\u03c1\u03b9\u03c3\u03c4\u1f78\u03c2 \u1f41"
+    corr: "\u03a7\u03c1\u03b9\u03c3\u03c4\u1f78\u03c2, \u1f41"
+    evidence: "1894 p. 44 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 18:25
+    text: "\u1f00\u03c0\u03bf\u03b4\u03bf\u1fe6\u03bd\u03b1\u03b9 \u1f10\u03ba\u03ad\u03bb\u03b5\u03c5\u03c3\u03b5\u03bd"
+    corr: "\u1f00\u03c0\u03bf\u03b4\u03bf\u1fe6\u03bd\u03b1\u03b9, \u1f10\u03ba\u03ad\u03bb\u03b5\u03c5\u03c3\u03b5\u03bd"
+    evidence: "1894 p. 49 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 20:27
+    text: "\u03c0\u03c1\u1ff6\u03c4\u03bf\u03c2, \u1f14\u03c3\u03c4\u03c9"
+    corr: "\u03c0\u03c1\u1ff6\u03c4\u03bf\u03c2 \u1f14\u03c3\u03c4\u03c9"
+    evidence: "1894 p. 55 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 21:7
+    text: "\u03c0\u1ff6\u03bb\u03bf\u03bd\u00b7 \u03ba\u03b1\u1f76"
+    corr: "\u03c0\u1ff6\u03bb\u03bf\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 56 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 21:18
+    text: "\u1f10\u03c0\u03b5\u03af\u03bd\u03b1\u03c3\u03b5."
+    corr: "\u1f10\u03c0\u03b5\u03af\u03bd\u03b1\u03c3\u03b5\u00b7"
+    evidence: "1894 p. 57 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 21:34
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6."
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6\u00b7"
+    evidence: "1894 p. 58 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 22:21
+    text: "\u039a\u03b1\u03af\u03c3\u03b1\u03c1\u03b9, \u03ba\u03b1\u1f76"
+    corr: "\u039a\u03b1\u03af\u03c3\u03b1\u03c1\u03b9\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 60 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 23:35
+    text: "\u03b4\u03b9\u03ba\u03b1\u03af\u03bf\u03c5 \u1f15\u03c9\u03c2"
+    corr: "\u03b4\u03b9\u03ba\u03b1\u03af\u03bf\u03c5, \u1f15\u03c9\u03c2"
+    evidence: "1894 p. 65 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 23:35
+    text: "\u03b8\u03c5\u03c3\u03b9\u03b1\u03c3\u03c4\u03b7\u03c1\u03af\u03bf\u03c5."
+    corr: "\u03b8\u03c5\u03c3\u03b9\u03b1\u03c3\u03c4\u03b7\u03c1\u03af\u03bf\u03c5\u00b7"
+    evidence: "1894 p. 65 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 24:15
+    text: "\u1f01\u03b3\u03af\u1ff3 \u2014 \u1f41"
+    corr: "\u1f01\u03b3\u03af\u1ff3 (\u1f41"
+    evidence: "1894 p. 66 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 24:15
+    text: "\u03bd\u03bf\u03b5\u03af\u03c4\u03c9 \u2014"
+    corr: "\u03bd\u03bf\u03b5\u03af\u03c4\u03c9),"
+    evidence: "1894 p. 66 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 24:44
+    text: "\u03b4\u03bf\u03ba\u03b5\u1fd6\u03c4\u03b5 \u1f41"
+    corr: "\u03b4\u03bf\u03ba\u03b5\u1fd6\u03c4\u03b5, \u1f41"
+    evidence: "1894 p. 68 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 24:47
+    text: "\u1f51\u03bc\u1fd6\u03bd \u1f45\u03c4\u03b9"
+    corr: "\u1f51\u03bc\u1fd6\u03bd, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 68 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 25:20
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fd6\u03c2."
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fd6\u03c2\u00b7"
+    evidence: "1894 p. 70 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 25:29
+    text: "\u03b4\u03bf\u03b8\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9 \u03ba\u03b1\u1f76"
+    corr: "\u03b4\u03bf\u03b8\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 71 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 25:29
+    text: "\u1f14\u03c7\u03b5\u03b9 \u1f00\u03c1\u03b8\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9"
+    corr: "\u1f14\u03c7\u03b5\u03b9, \u1f00\u03c1\u03b8\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9"
+    evidence: "1894 p. 71 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 26:13
+    text: "\u03b1\u1f55\u03c4\u03b7 \u03b5\u1f30\u03c2"
+    corr: "\u03b1\u1f55\u03c4\u03b7, \u03b5\u1f30\u03c2"
+    evidence: "1894 p. 73 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 26:27
+    text: "\u03c0\u03bf\u03c4\u03ae\u03c1\u03b9\u03bf\u03bd \u03ba\u03b1\u1f76"
+    corr: "\u03c0\u03bf\u03c4\u03ae\u03c1\u03b9\u03bf\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 74 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 26:43
+    text: "\u03ba\u03b1\u03b8\u03b5\u03cd\u03b4\u03bf\u03bd\u03c4\u03b1\u03c2\u00b7 \u1f26\u03c3\u03b1\u03bd"
+    corr: "\u03ba\u03b1\u03b8\u03b5\u03cd\u03b4\u03bf\u03bd\u03c4\u03b1\u03c2, \u1f26\u03c3\u03b1\u03bd"
+    evidence: "1894 p. 75 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 26:47
+    text: "\u1f38\u03bf\u03cd\u03b4\u03b1\u03c2, \u03b5\u1f37\u03c2"
+    corr: "\u1f38\u03bf\u03cd\u03b4\u03b1\u03c2 \u03b5\u1f37\u03c2"
+    evidence: "1894 p. 75 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 26:47
+    text: "\u03b4\u03ce\u03b4\u03b5\u03ba\u03b1, \u1f26\u03bb\u03b8\u03b5"
+    corr: "\u03b4\u03ce\u03b4\u03b5\u03ba\u03b1 \u1f26\u03bb\u03b8\u03b5"
+    evidence: "1894 p. 75 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 26:58
+    text: "\u1f00\u03c1\u03c7\u03b9\u03b5\u03c1\u03ad\u03c9\u03c2\u00b7 \u03ba\u03b1\u1f76"
+    corr: "\u1f00\u03c1\u03c7\u03b9\u03b5\u03c1\u03ad\u03c9\u03c2, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 76 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 26:59
+    text: "\u03b8\u03b1\u03bd\u03b1\u03c4\u03ce\u03c3\u03c9\u03c3\u03b9\u03bd,"
+    corr: "\u03b8\u03b1\u03bd\u03b1\u03c4\u03ce\u03c3\u03c9\u03c3\u03b9\u03bd."
+    evidence: "1894 p. 76 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 26:60
+    text: "\u03b5\u1f57\u03c1\u03bf\u03bd. \u039a\u03b1\u1f76"
+    corr: "\u03b5\u1f57\u03c1\u03bf\u03bd\u00b7 \u039a\u03b1\u1f76"
+    evidence: "1894 p. 76 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 26:68
+    text: "\u03a7\u03c1\u03b9\u03c3\u03c4\u03ad. \u03a4\u03af\u03c2"
+    corr: "\u03a7\u03c1\u03b9\u03c3\u03c4\u03ad, \u03a4\u03af\u03c2"
+    evidence: "1894 p. 77 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 27:45
+    text: "\u1f10\u03bd\u03bd\u03ac\u03c4\u03b7\u03c2."
+    corr: "\u1f10\u03bd\u03bd\u03ac\u03c4\u03b7\u03c2\u00b7"
+    evidence: "1894 p. 81 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 27:55
+    text: "\u03b1\u1f50\u03c4\u1ff7,"
+    corr: "\u03b1\u1f50\u03c4\u1ff7\u00b7"
+    evidence: "1894 p. 82 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 1:44
+    text: "\u1f4d\u03c1\u03b1 \u03bc\u03b7\u03b4\u03b5\u03bd\u1f76"
+    corr: "\u1f4d\u03c1\u03b1, \u03bc\u03b7\u03b4\u03b5\u03bd\u1f76"
+    evidence: "1894 p. 87 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 2:10
+    text: "\u1f01\u03bc\u03b1\u03c1\u03c4\u03af\u03b1\u03c2 \u2014 \u03bb\u03ad\u03b3\u03b5\u03b9"
+    corr: "\u1f01\u03bc\u03b1\u03c1\u03c4\u03af\u03b1\u03c2 (\u03bb\u03ad\u03b3\u03b5\u03b9"
+    evidence: "1894 p. 88 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 2:10
+    text: "\u03c0\u03b1\u03c1\u03b1\u03bb\u03c5\u03c4\u03b9\u03ba\u1ff7 \u2014"
+    corr: "\u03c0\u03b1\u03c1\u03b1\u03bb\u03c5\u03c4\u03b9\u03ba\u1ff7),"
+    evidence: "1894 p. 88 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 2:11
+    text: "\u1f14\u03b3\u03b5\u03b9\u03c1\u03b1\u03b9 \u03ba\u03b1\u1f76"
+    corr: "\u1f14\u03b3\u03b5\u03b9\u03c1\u03b1\u03b9, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 89 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 3:4
+    text: "\u1f00\u03b3\u03b1\u03b8\u03bf\u03c0\u03bf\u03b9\u1fc6\u03c3\u03b1\u03b9 \u1f22"
+    corr: "\u1f00\u03b3\u03b1\u03b8\u03bf\u03c0\u03bf\u03b9\u1fc6\u03c3\u03b1\u03b9, \u1f22"
+    evidence: "1894 p. 91 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 3:4
+    text: "\u03c3\u1ff6\u03c3\u03b1\u03b9 \u1f22"
+    corr: "\u03c3\u1ff6\u03c3\u03b1\u03b9, \u1f22"
+    evidence: "1894 p. 91 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 3:28
+    text: "\u1f51\u03bc\u1fd6\u03bd \u1f45\u03c4\u03b9"
+    corr: "\u1f51\u03bc\u1fd6\u03bd, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 92 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 4:3
+    text: "\u03c3\u03c0\u03b5\u1fd6\u03c1\u03b1\u03b9."
+    corr: "\u03c3\u03c0\u03b5\u1fd6\u03c1\u03b1\u03b9\u00b7"
+    evidence: "1894 p. 93 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 5:10
+    text: "\u03c0\u03bf\u03bb\u03bb\u1f70 \u1f35\u03bd\u03b1"
+    corr: "\u03c0\u03bf\u03bb\u03bb\u1f70, \u1f35\u03bd\u03b1"
+    evidence: "1894 p. 97 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 5:36
+    text: "\u03c6\u03bf\u03b2\u03bf\u1fe6\u00b7 \u03bc\u03cc\u03bd\u03bf\u03bd"
+    corr: "\u03c6\u03bf\u03b2\u03bf\u1fe6, \u03bc\u03cc\u03bd\u03bf\u03bd"
+    evidence: "1894 p. 99 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 7:19
+    text: "\u03ba\u03bf\u03b9\u03bb\u03af\u03b1\u03bd, \u03ba\u03b1\u1f76"
+    corr: "\u03ba\u03bf\u03b9\u03bb\u03af\u03b1\u03bd\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 106 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 7:21
+    text: "\u1f00\u03bd\u03b8\u03c1\u03ce\u03c0\u03c9\u03bd \u03bf\u1f31"
+    corr: "\u1f00\u03bd\u03b8\u03c1\u03ce\u03c0\u03c9\u03bd, \u03bf\u1f31"
+    evidence: "1894 p. 106 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 8:2
+    text: "\u1f44\u03c7\u03bb\u03bf\u03bd, \u1f45\u03c4\u03b9"
+    corr: "\u1f44\u03c7\u03bb\u03bf\u03bd\u00b7 \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 108 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 9:1
+    text: "\u1f51\u03bc\u1fd6\u03bd \u1f45\u03c4\u03b9"
+    corr: "\u1f51\u03bc\u1fd6\u03bd, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 111 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 9:12
+    text: "\u03c0\u03ac\u03bd\u03c4\u03b1\u00b7 \u03ba\u03b1\u1f76"
+    corr: "\u03c0\u03ac\u03bd\u03c4\u03b1. \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 111 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 9:23
+    text: "\u03b1\u1f50\u03c4\u1ff7, \u03a4\u1f78"
+    corr: "\u03b1\u1f50\u03c4\u1ff7 \u03a4\u1f78"
+    evidence: "1894 p. 112 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 9:23
+    text: "\u03a4\u1f78 \u03b5\u1f30"
+    corr: "\u03a4\u1f78, \u03b5\u1f30"
+    evidence: "1894 p. 112 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 9:40
+    text: "\u1f21\u03bc\u1ff6\u03bd \u1f51\u03c0\u1f72\u03c1"
+    corr: "\u1f21\u03bc\u1ff6\u03bd, \u1f51\u03c0\u1f72\u03c1"
+    evidence: "1894 p. 114 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 10:13
+    text: "\u03c0\u03b1\u03b9\u03b4\u03af\u03b1, \u1f35\u03bd\u03b1"
+    corr: "\u03c0\u03b1\u03b9\u03b4\u03af\u03b1 \u1f35\u03bd\u03b1"
+    evidence: "1894 p. 115 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 10:28
+    text: "\u03c0\u03ac\u03bd\u03c4\u03b1 \u03ba\u03b1\u1f76"
+    corr: "\u03c0\u03ac\u03bd\u03c4\u03b1, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 117 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 10:42
+    text: "\u03b1\u1f50\u03c4\u1ff6\u03bd, \u03ba\u03b1\u1f76"
+    corr: "\u03b1\u1f50\u03c4\u1ff6\u03bd\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 118 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 11:7
+    text: "\u1f38\u03b7\u03c3\u03bf\u1fe6\u03bd\u00b7 \u03ba\u03b1\u1f76"
+    corr: "\u1f38\u03b7\u03c3\u03bf\u1fe6\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 120 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 12:19
+    text: "\u1f21\u03bc\u1fd6\u03bd \u1f45\u03c4\u03b9"
+    corr: "\u1f21\u03bc\u1fd6\u03bd, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 124 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 12:32
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6\u00b7"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6."
+    evidence: "1894 p. 125 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 13:14
+    text: "\u03b4\u03b5\u1fd6 \u2014 \u1f41"
+    corr: "\u03b4\u03b5\u1fd6 (\u1f41"
+    evidence: "1894 p. 127 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 13:14
+    text: "\u03bd\u03bf\u03b5\u03af\u03c4\u03c9 \u2014 \u03c4\u03cc\u03c4\u03b5"
+    corr: "\u03bd\u03bf\u03b5\u03af\u03c4\u03c9), \u03c4\u03cc\u03c4\u03b5"
+    evidence: "1894 p. 127 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 13:28
+    text: "\u03b3\u03ad\u03bd\u03b7\u03c4\u03b1\u03b9, \u03ba\u03b1\u1f76"
+    corr: "\u03b3\u03ad\u03bd\u03b7\u03c4\u03b1\u03b9 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 128 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 14:1
+    text: "\u1f00\u03c0\u03bf\u03ba\u03c4\u03b5\u03af\u03bd\u03c9\u03c3\u03b9\u03bd."
+    corr: "\u1f00\u03c0\u03bf\u03ba\u03c4\u03b5\u03af\u03bd\u03c9\u03c3\u03b9\u03bd\u00b7"
+    evidence: "1894 p. 129 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 14:22
+    text: "\u1f04\u03c1\u03c4\u03bf\u03bd, \u03b5\u1f50\u03bb\u03bf\u03b3\u03ae\u03c3\u03b1\u03c2"
+    corr: "\u1f04\u03c1\u03c4\u03bf\u03bd \u03b5\u1f50\u03bb\u03bf\u03b3\u03ae\u03c3\u03b1\u03c2"
+    evidence: "1894 p. 131 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 14:22
+    text: "\u1f14\u03ba\u03bb\u03b1\u03c3\u03b5 \u03ba\u03b1\u1f76"
+    corr: "\u1f14\u03ba\u03bb\u03b1\u03c3\u03b5, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 131 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 14:23
+    text: "\u03c0\u03bf\u03c4\u03ae\u03c1\u03b9\u03bf\u03bd, \u03b5\u1f50\u03c7\u03b1\u03c1\u03b9\u03c3\u03c4\u03ae\u03c3\u03b1\u03c2"
+    corr: "\u03c0\u03bf\u03c4\u03ae\u03c1\u03b9\u03bf\u03bd \u03b5\u1f50\u03c7\u03b1\u03c1\u03b9\u03c3\u03c4\u03ae\u03c3\u03b1\u03c2"
+    evidence: "1894 p. 131 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 14:23
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fd6\u03c2, \u03ba\u03b1\u1f76"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fd6\u03c2\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 131 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 14:30
+    text: "\u03c3\u03bf\u03b9 \u1f45\u03c4\u03b9"
+    corr: "\u03c3\u03bf\u03b9, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 131 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 14:41
+    text: "\u1f65\u03c1\u03b1. \u1f38\u03b4\u03bf\u03cd"
+    corr: "\u1f65\u03c1\u03b1\u00b7 \u1f38\u03b4\u03bf\u03cd"
+    evidence: "1894 p. 132 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 14:42
+    text: "\u1f04\u03b3\u03c9\u03bc\u03b5\u03bd. \u1f38\u03b4\u03bf\u03cd"
+    corr: "\u1f04\u03b3\u03c9\u03bc\u03b5\u03bd\u00b7 \u1f38\u03b4\u03bf\u03cd"
+    evidence: "1894 p. 132 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 14:55
+    text: "\u03b1\u1f50\u03c4\u03cc\u03bd, \u03ba\u03b1\u1f76"
+    corr: "\u03b1\u1f50\u03c4\u03cc\u03bd\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 133 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 14:64
+    text: "\u03b2\u03bb\u03b1\u03c3\u03c6\u03b7\u03bc\u03af\u03b1\u03c2. \u03a4\u03af"
+    corr: "\u03b2\u03bb\u03b1\u03c3\u03c6\u03b7\u03bc\u03af\u03b1\u03c2\u00b7 \u03a4\u03af"
+    evidence: "1894 p. 134 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 15:11
+    text: "\u1f44\u03c7\u03bb\u03bf\u03bd \u1f35\u03bd\u03b1"
+    corr: "\u1f44\u03c7\u03bb\u03bf\u03bd, \u1f35\u03bd\u03b1"
+    evidence: "1894 p. 135 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 15:15
+    text: "\u1f38\u03b7\u03c3\u03bf\u1fe6\u03bd \u03c6\u03c1\u03b1\u03b3\u03b5\u03bb\u03bb\u03ce\u03c3\u03b1\u03c2"
+    corr: "\u1f38\u03b7\u03c3\u03bf\u1fe6\u03bd, \u03c6\u03c1\u03b1\u03b3\u03b5\u03bb\u03bb\u03ce\u03c3\u03b1\u03c2"
+    evidence: "1894 p. 136 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 15:29
+    text: "\u03bd\u03b1\u1f78\u03bd \u03ba\u03b1\u1f76"
+    corr: "\u03bd\u03b1\u1f78\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 137 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 1:54
+    text: "\u1f10\u03bb\u03ad\u03bf\u03c5\u03c2,"
+    corr: "\u1f10\u03bb\u03ad\u03bf\u03c5\u03c2"
+    evidence: "1894 p. 144 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 1:55
+    text: "\u03ba\u03b1\u03b8\u1f7c\u03c2"
+    corr: "(\u03ba\u03b1\u03b8\u1f7c\u03c2"
+    evidence: "1894 p. 144 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 1:55
+    text: "\u1f21\u03bc\u1ff6\u03bd, \u03c4\u1ff7"
+    corr: "\u1f21\u03bc\u1ff6\u03bd) \u03c4\u1ff7"
+    evidence: "1894 p. 144 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 1:70
+    text: "\u03ba\u03b1\u03b8\u1f7c\u03c2"
+    corr: "(\u03ba\u03b1\u03b8\u1f7c\u03c2"
+    evidence: "1894 p. 145 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 1:70
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6 \u2014"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6),"
+    evidence: "1894 p. 145 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 2:22
+    text: "\u039a\u03c5\u03c1\u03af\u1ff3 \u2014"
+    corr: "\u039a\u03c5\u03c1\u03af\u1ff3"
+    evidence: "1894 p. 147 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 2:23
+    text: "\u03ba\u03b1\u03b8\u1f7c\u03c2"
+    corr: "(\u03ba\u03b1\u03b8\u1f7c\u03c2"
+    evidence: "1894 p. 147 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 2:23
+    text: "\u03ba\u03bb\u03b7\u03b8\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9 \u2014"
+    corr: "\u03ba\u03bb\u03b7\u03b8\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9),"
+    evidence: "1894 p. 147 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 2:36
+    text: "\u1f08\u03c3\u03ae\u03c1 \u2014 \u03b1\u1f55\u03c4\u03b7"
+    corr: "\u1f08\u03c3\u03ae\u03c1 (\u03b1\u1f55\u03c4\u03b7"
+    evidence: "1894 p. 148 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 2:37
+    text: "\u1f40\u03b3\u03b4\u03bf\u03b7\u03ba\u03bf\u03bd\u03c4\u03b1\u03c4\u03b5\u03c3\u03c3\u03ac\u03c1\u03c9\u03bd \u2014 \u1f23"
+    corr: "\u1f40\u03b3\u03b4\u03bf\u03b7\u03ba\u03bf\u03bd\u03c4\u03b1\u03c4\u03b5\u03c3\u03c3\u03ac\u03c1\u03c9\u03bd), \u1f23"
+    evidence: "1894 p. 148 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 3:23
+    text: "\u1f62\u03bd \u2014 \u1f61\u03c2"
+    corr: "\u1f62\u03bd (\u1f61\u03c2"
+    evidence: "1894 p. 151 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 3:23
+    text: "\u1f10\u03bd\u03bf\u03bc\u03af\u03b6\u03b5\u03c4\u03bf \u2014 \u03c5\u1f31\u1f78\u03c2"
+    corr: "\u1f10\u03bd\u03bf\u03bc\u03af\u03b6\u03b5\u03c4\u03bf) \u03c5\u1f31\u1f78\u03c2"
+    evidence: "1894 p. 151 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 4:36
+    text: "\u1f00\u03bb\u03bb\u03ae\u03bb\u03bf\u03c5\u03c2, \u03bb\u03ad\u03b3\u03bf\u03bd\u03c4\u03b5\u03c2"
+    corr: "\u1f00\u03bb\u03bb\u03ae\u03bb\u03bf\u03c5\u03c2 \u03bb\u03ad\u03b3\u03bf\u03bd\u03c4\u03b5\u03c2"
+    evidence: "1894 p. 155 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 5:24
+    text: "\u1f01\u03bc\u03b1\u03c1\u03c4\u03af\u03b1\u03c2 \u2014 \u03b5\u1f36\u03c0\u03b5"
+    corr: "\u1f01\u03bc\u03b1\u03c1\u03c4\u03af\u03b1\u03c2 (\u03b5\u1f36\u03c0\u03b5"
+    evidence: "1894 p. 158 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 5:24
+    text: "\u03c0\u03b1\u03c1\u03b1\u03bb\u03b5\u03bb\u03c5\u03bc\u03ad\u03bd\u1ff3 \u2014 \u03a3\u03bf\u1f76"
+    corr: "\u03c0\u03b1\u03c1\u03b1\u03bb\u03b5\u03bb\u03c5\u03bc\u03ad\u03bd\u1ff3), \u03a3\u03bf\u1f76"
+    evidence: "1894 p. 158 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 6:9
+    text: "\u03c3\u03ac\u03b2\u03b2\u03b1\u03c3\u03b9\u03bd \u1f00\u03b3\u03b1\u03b8\u03bf\u03c0\u03bf\u03b9\u1fc6\u03c3\u03b1\u03b9"
+    corr: "\u03c3\u03ac\u03b2\u03b2\u03b1\u03c3\u03b9\u03bd, \u1f00\u03b3\u03b1\u03b8\u03bf\u03c0\u03bf\u03b9\u1fc6\u03c3\u03b1\u03b9"
+    evidence: "1894 p. 160 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 6:12
+    text: "\u03c4\u03b1\u03cd\u03c4\u03b1\u03b9\u03c2 \u1f10\u03be\u1fc6\u03bb\u03b8\u03b5\u03bd"
+    corr: "\u03c4\u03b1\u03cd\u03c4\u03b1\u03b9\u03c2, \u1f10\u03be\u1fc6\u03bb\u03b8\u03b5\u03bd"
+    evidence: "1894 p. 160 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 6:16
+    text: "\u03c0\u03c1\u03bf\u03b4\u03cc\u03c4\u03b7\u03c2."
+    corr: "\u03c0\u03c1\u03bf\u03b4\u03cc\u03c4\u03b7\u03c2,"
+    evidence: "1894 p. 160 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 7:3
+    text: "\u03b1\u1f50\u03c4\u1f78\u03bd \u1f45\u03c0\u03c9\u03c2"
+    corr: "\u03b1\u1f50\u03c4\u1f78\u03bd, \u1f45\u03c0\u03c9\u03c2"
+    evidence: "1894 p. 164 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 7:15
+    text: "\u03bb\u03b1\u03bb\u03b5\u1fd6\u03bd. \u039a\u03b1\u1f76"
+    corr: "\u03bb\u03b1\u03bb\u03b5\u1fd6\u03bd, \u039a\u03b1\u1f76"
+    evidence: "1894 p. 165 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 7:33
+    text: "\u1f14\u03c7\u03b5\u03b9\u00b7"
+    corr: "\u1f14\u03c7\u03b5\u03b9."
+    evidence: "1894 p. 166 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 8:22
+    text: "\u03bb\u03af\u03bc\u03bd\u03b7\u03c2. \u039a\u03b1\u1f76"
+    corr: "\u03bb\u03af\u03bc\u03bd\u03b7\u03c2\u00b7 \u039a\u03b1\u1f76"
+    evidence: "1894 p. 169 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 9:12
+    text: "\u03ba\u03bb\u03af\u03bd\u03b5\u03b9\u03bd\u00b7 \u03c0\u03c1\u03bf\u03c3\u03b5\u03bb\u03b8\u03cc\u03bd\u03c4\u03b5\u03c2"
+    corr: "\u03ba\u03bb\u03af\u03bd\u03b5\u03b9\u03bd. \u03c0\u03c1\u03bf\u03c3\u03b5\u03bb\u03b8\u03cc\u03bd\u03c4\u03b5\u03c2"
+    evidence: "1894 p. 174 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 9:19
+    text: "\u03b4\u1f72 \u1f45\u03c4\u03b9"
+    corr: "\u03b4\u1f72, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 174 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 9:24
+    text: "\u03b1\u1f50\u03c4\u03ae\u03bd\u00b7 \u1f43\u03c2"
+    corr: "\u03b1\u1f50\u03c4\u03ae\u03bd. \u1f43\u03c2"
+    evidence: "1894 p. 175 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 11:17
+    text: "\u03bf\u1f36\u03ba\u03bf\u03bd, \u03c0\u03af\u03c0\u03c4\u03b5\u03b9"
+    corr: "\u03bf\u1f36\u03ba\u03bf\u03bd \u03c0\u03af\u03c0\u03c4\u03b5\u03b9"
+    evidence: "1894 p. 183 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 11:18
+    text: "\u03bb\u03ad\u03b3\u03b5\u03c4\u03b5 \u1f10\u03bd"
+    corr: "\u03bb\u03ad\u03b3\u03b5\u03c4\u03b5, \u1f10\u03bd"
+    evidence: "1894 p. 183 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 11:51
+    text: "\u03bf\u1f34\u03ba\u03bf\u03c5. \u039d\u03b1\u03af"
+    corr: "\u03bf\u1f34\u03ba\u03bf\u03c5\u00b7 \u039d\u03b1\u03af"
+    evidence: "1894 p. 186 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 12:2
+    text: "\u1f10\u03c3\u03c4\u1f76\u03bd \u1f43"
+    corr: "\u1f10\u03c3\u03c4\u1f76\u03bd, \u1f43"
+    evidence: "1894 p. 187 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 12:2
+    text: "\u03ba\u03c1\u03c5\u03c0\u03c4\u1f78\u03bd \u1f43"
+    corr: "\u03ba\u03c1\u03c5\u03c0\u03c4\u1f78\u03bd, \u1f43"
+    evidence: "1894 p. 187 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 13:34
+    text: "\u03c0\u03c1\u03bf\u03c6\u03ae\u03c4\u03b1\u03c2 \u03ba\u03b1\u1f76"
+    corr: "\u03c0\u03c1\u03bf\u03c6\u03ae\u03c4\u03b1\u03c2, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 194 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 13:35
+    text: "\u1f14\u03c1\u03b7\u03bc\u03bf\u03c2. \u1f08\u03bc\u1f74\u03bd"
+    corr: "\u1f14\u03c1\u03b7\u03bc\u03bf\u03c2\u00b7 \u1f08\u03bc\u1f74\u03bd"
+    evidence: "1894 p. 194 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 18:13
+    text: "\u0398\u03b5\u03cc\u03c2, \u1f31\u03bb\u03ac\u03c3\u03b8\u03b7\u03c4\u03af"
+    corr: "\u0398\u03b5\u03cc\u03c2. \u1f31\u03bb\u03ac\u03c3\u03b8\u03b7\u03c4\u03af"
+    evidence: "1894 p. 207 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 18:28
+    text: "\u03c0\u03ac\u03bd\u03c4\u03b1 \u03ba\u03b1\u1f76"
+    corr: "\u03c0\u03ac\u03bd\u03c4\u03b1, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 207 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 19:26
+    text: "\u1f51\u03bc\u1fd6\u03bd \u1f45\u03c4\u03b9"
+    corr: "\u1f51\u03bc\u1fd6\u03bd, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 210 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 19:40
+    text: "\u1f45\u03c4\u03b9 \u1f10\u1f70\u03bd"
+    corr: "\u1f45\u03c4\u03b9, \u1f10\u1f70\u03bd"
+    evidence: "1894 p. 211 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 20:1
+    text: "\u1f00\u03c1\u03c7\u03b9\u03b5\u03c1\u03b5\u1fd6\u03c2 \u03ba\u03b1\u1f76"
+    corr: "\u1f00\u03c1\u03c7\u03b9\u03b5\u03c1\u03b5\u1fd6\u03c2, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 212 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 20:10
+    text: "\u03b1\u1f50\u03c4\u1ff7. \u039f\u1f31"
+    corr: "\u03b1\u1f50\u03c4\u1ff7\u00b7 \u039f\u1f31"
+    evidence: "1894 p. 212 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 20:37
+    text: "\u03bb\u03ad\u03b3\u03b5\u03b9, \u039a\u03cd\u03c1\u03b9\u03bf\u03bd"
+    corr: "\u03bb\u03ad\u03b3\u03b5\u03b9 \u039a\u03cd\u03c1\u03b9\u03bf\u03bd"
+    evidence: "1894 p. 214 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 21:3
+    text: "\u1f51\u03bc\u1fd6\u03bd \u1f45\u03c4\u03b9"
+    corr: "\u1f51\u03bc\u1fd6\u03bd, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 215 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 21:4
+    text: "\u0398\u03b5\u03bf\u1fe6\u00b7 \u03b1\u1f55\u03c4\u03b7"
+    corr: "\u0398\u03b5\u03bf\u1fe6, \u03b1\u1f55\u03c4\u03b7"
+    evidence: "1894 p. 215 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 21:7
+    text: "\u03c3\u03b7\u03bc\u03b5\u1fd6\u03bf\u03bd \u1f45\u03c4\u03b1\u03bd"
+    corr: "\u03c3\u03b7\u03bc\u03b5\u1fd6\u03bf\u03bd, \u1f45\u03c4\u03b1\u03bd"
+    evidence: "1894 p. 215 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 22:19
+    text: "\u1f14\u03ba\u03bb\u03b1\u03c3\u03b5 \u03ba\u03b1\u1f76"
+    corr: "\u1f14\u03ba\u03bb\u03b1\u03c3\u03b5, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 219 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 22:19
+    text: "\u03bc\u03bf\u03c5 \u03c4\u1f78"
+    corr: "\u03bc\u03bf\u03c5, \u03c4\u1f78"
+    evidence: "1894 p. 219 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 22:47
+    text: "\u1f44\u03c7\u03bb\u03bf\u03c2 \u03ba\u03b1\u1f76"
+    corr: "\u1f44\u03c7\u03bb\u03bf\u03c2, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 221 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 22:64
+    text: "\u03a0\u03c1\u03bf\u03c6\u03ae\u03c4\u03b5\u03c5\u03c3\u03bf\u03bd. \u03a4\u03af\u03c2"
+    corr: "\u03a0\u03c1\u03bf\u03c6\u03ae\u03c4\u03b5\u03c5\u03c3\u03bf\u03bd\u00b7 \u03a4\u03af\u03c2"
+    evidence: "1894 p. 222 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 23:50
+    text: "\u03b4\u03af\u03ba\u03b1\u03b9\u03bf\u03c2 \u2014"
+    corr: "\u03b4\u03af\u03ba\u03b1\u03b9\u03bf\u03c2"
+    evidence: "1894 p. 227 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 23:51
+    text: "\u03bf\u1f57\u03c4\u03bf\u03c2"
+    corr: "(\u03bf\u1f57\u03c4\u03bf\u03c2"
+    evidence: "1894 p. 227 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 23:51
+    text: "\u03b1\u1f50\u03c4\u1ff6\u03bd \u2014 \u1f00\u03c0\u1f78"
+    corr: "\u03b1\u1f50\u03c4\u1ff6\u03bd), \u1f00\u03c0\u1f78"
+    evidence: "1894 p. 227 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 24:38
+    text: "\u1f10\u03c3\u03c4\u03ad, \u03ba\u03b1\u1f76"
+    corr: "\u1f10\u03c3\u03c4\u03ad; \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 230 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 1:14
+    text: "\u1f21\u03bc\u1fd6\u03bd \u2014 \u03ba\u03b1\u1f76"
+    corr: "\u1f21\u03bc\u1fd6\u03bd (\u03ba\u03b1\u1f76"
+    evidence: "1894 p. 232 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 1:14
+    text: "\u03c0\u03b1\u03c4\u03c1\u03cc\u03c2 \u2014 \u03c0\u03bb\u03ae\u03c1\u03b7\u03c2"
+    corr: "\u03c0\u03b1\u03c4\u03c1\u03cc\u03c2), \u03c0\u03bb\u03ae\u03c1\u03b7\u03c2"
+    evidence: "1894 p. 232 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 1:38
+    text: "\u1fec\u03b1\u03b2\u03b2\u03af \u2014 \u1f43"
+    corr: "\u1fec\u03b1\u03b2\u03b2\u03af (\u1f43"
+    evidence: "1894 p. 234 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 1:38
+    text: "\u0394\u03b9\u03b4\u03ac\u03c3\u03ba\u03b1\u03bb\u03b5 \u2014 \u03c0\u03bf\u1fe6"
+    corr: "\u0394\u03b9\u03b4\u03ac\u03c3\u03ba\u03b1\u03bb\u03b5), \u03c0\u03bf\u1fe6"
+    evidence: "1894 p. 234 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 1:41
+    text: "\u039c\u03b5\u03c3\u03c3\u03af\u03b1\u03bd \u2014 \u1f45"
+    corr: "\u039c\u03b5\u03c3\u03c3\u03af\u03b1\u03bd (\u1f45"
+    evidence: "1894 p. 234 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 1:41
+    text: "\u03a7\u03c1\u03b9\u03c3\u03c4\u03cc\u03c2."
+    corr: "\u03a7\u03c1\u03b9\u03c3\u03c4\u03cc\u03c2)."
+    evidence: "1894 p. 235 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 1:42
+    text: "\u039a\u03b7\u03c6\u1fb6\u03c2 \u2014 \u1f43"
+    corr: "\u039a\u03b7\u03c6\u1fb6\u03c2 (\u1f43"
+    evidence: "1894 p. 235 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 2:9
+    text: "\u1f10\u03c3\u03c4\u03af\u03bd \u2014 \u03bf\u1f31"
+    corr: "\u1f10\u03c3\u03c4\u03af\u03bd (\u03bf\u1f31"
+    evidence: "1894 p. 236 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 2:9
+    text: "\u1f55\u03b4\u03c9\u03c1 \u2014 \u03c6\u03c9\u03bd\u03b5\u1fd6"
+    corr: "\u1f55\u03b4\u03c9\u03c1), \u03c6\u03c9\u03bd\u03b5\u1fd6"
+    evidence: "1894 p. 236 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 3:15
+    text: "\u1f00\u03c0\u03cc\u03bb\u03b7\u03c4\u03b1\u03b9, \u1f00\u03bb\u03bb"
+    corr: "\u1f00\u03c0\u03cc\u03bb\u03b7\u03c4\u03b1\u03b9 \u1f00\u03bb\u03bb"
+    evidence: "1894 p. 238 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 3:36
+    text: "\u03c5\u1f31\u1ff7, \u03bf\u1f50\u03ba"
+    corr: "\u03c5\u1f31\u1ff7 \u03bf\u1f50\u03ba"
+    evidence: "1894 p. 240 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 4:1
+    text: "\u1f38\u03c9\u03ac\u03bd\u03bd\u03b7\u03c2 \u2014"
+    corr: "\u1f38\u03c9\u03ac\u03bd\u03bd\u03b7\u03c2"
+    evidence: "1894 p. 240 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 4:2
+    text: "\u03ba\u03b1\u03af\u03c4\u03bf\u03b9\u03b3\u03b5"
+    corr: "(\u03ba\u03b1\u03af\u03c4\u03bf\u03b9\u03b3\u03b5"
+    evidence: "1894 p. 240 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 4:2
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6 \u2014"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6),"
+    evidence: "1894 p. 240 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 4:9
+    text: "\u03a3\u03b1\u03bc\u03b1\u03c1\u03b5\u03af\u03c4\u03b9\u03b4\u03bf\u03c2; \u2014 \u039f\u1f50"
+    corr: "\u03a3\u03b1\u03bc\u03b1\u03c1\u03b5\u03af\u03c4\u03b9\u03b4\u03bf\u03c2; (\u039f\u1f50"
+    evidence: "1894 p. 240 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 4:9
+    text: "\u03a3\u03b1\u03bc\u03b1\u03c1\u03b5\u03af\u03c4\u03b1\u03b9\u03c2."
+    corr: "\u03a3\u03b1\u03bc\u03b1\u03c1\u03b5\u03af\u03c4\u03b1\u03b9\u03c2.)"
+    evidence: "1894 p. 240 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 4:25
+    text: "\u1f14\u03c1\u03c7\u03b5\u03c4\u03b1\u03b9 \u2014 \u1f41"
+    corr: "\u1f14\u03c1\u03c7\u03b5\u03c4\u03b1\u03b9 (\u1f41"
+    evidence: "1894 p. 242 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 4:25
+    text: "\u03a7\u03c1\u03b9\u03c3\u03c4\u03cc\u03c2\u00b7 \u1f45\u03c4\u03b1\u03bd"
+    corr: "\u03a7\u03c1\u03b9\u03c3\u03c4\u03cc\u03c2)\u00b7 \u1f45\u03c4\u03b1\u03bd"
+    evidence: "1894 p. 242 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 6:22
+    text: "\u1f00\u03c0\u1fc6\u03bb\u03b8\u03bf\u03bd \u2014"
+    corr: "\u1f00\u03c0\u1fc6\u03bb\u03b8\u03bf\u03bd,"
+    evidence: "1894 p. 249 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 6:23
+    text: "\u039a\u03c5\u03c1\u03af\u03bf\u03c5 \u2014"
+    corr: "\u039a\u03c5\u03c1\u03af\u03bf\u03c5)\u00b7"
+    evidence: "1894 p. 249 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 7:22
+    text: "\u03c0\u03b1\u03c4\u03ad\u03c1\u03c9\u03bd \u2014 \u03ba\u03b1\u1f76"
+    corr: "\u03c0\u03b1\u03c4\u03ad\u03c1\u03c9\u03bd)\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 254 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 7:50
+    text: "\u03b1\u1f50\u03c4\u03bf\u03cd\u03c2 \u2014 \u1f41"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u03cd\u03c2 (\u1f41"
+    evidence: "1894 p. 256 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 7:50
+    text: "\u03b1\u1f50\u03c4\u1ff6\u03bd \u2014"
+    corr: "\u03b1\u1f50\u03c4\u1ff6\u03bd),"
+    evidence: "1894 p. 256 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 8:28
+    text: "\u03bb\u03b1\u03bb\u1ff6\u00b7"
+    corr: "\u03bb\u03b1\u03bb\u1ff6."
+    evidence: "1894 p. 259 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 8:38
+    text: "\u03bc\u03bf\u03c5, \u03bb\u03b1\u03bb\u1ff6"
+    corr: "\u03bc\u03bf\u03c5; \u03bb\u03b1\u03bb\u1ff6"
+    evidence: "1894 p. 259 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 9:7
+    text: "\u03a3\u03b9\u03bb\u03c9\u03ac\u03bc \u2014 \u1f43"
+    corr: "\u03a3\u03b9\u03bb\u03c9\u03ac\u03bc (\u1f43"
+    evidence: "1894 p. 262 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 10:35
+    text: "\u1f10\u03b3\u03ad\u03bd\u03b5\u03c4\u03bf \u2014 \u03ba\u03b1\u1f76"
+    corr: "\u1f10\u03b3\u03ad\u03bd\u03b5\u03c4\u03bf (\u03ba\u03b1\u1f76"
+    evidence: "1894 p. 267 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 10:35
+    text: "\u03b3\u03c1\u03b1\u03c6\u03ae \u2014"
+    corr: "\u03b3\u03c1\u03b1\u03c6\u03ae),"
+    evidence: "1894 p. 267 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 11:30
+    text: "\u039f\u1f54\u03c0\u03c9"
+    corr: "(\u039f\u1f54\u03c0\u03c9"
+    evidence: "1894 p. 269 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 11:30
+    text: "\u039c\u03ac\u03c1\u03b8\u03b1."
+    corr: "\u039c\u03ac\u03c1\u03b8\u03b1.)"
+    evidence: "1894 p. 269 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 11:40
+    text: "\u03c3\u03bf\u03b9 \u1f45\u03c4\u03b9"
+    corr: "\u03c3\u03bf\u03b9, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 270 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 14:3
+    text: "\u1f10\u03bc\u03b1\u03c5\u03c4\u03cc\u03bd, \u1f35\u03bd\u03b1"
+    corr: "\u1f10\u03bc\u03b1\u03c5\u03c4\u03cc\u03bd\u00b7 \u1f35\u03bd\u03b1"
+    evidence: "1894 p. 278 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 17:24
+    text: "\u1f10\u03b3\u1f7c \u03ba\u1f00\u03ba\u03b5\u1fd6\u03bd\u03bf\u03b9"
+    corr: "\u1f10\u03b3\u1f7c, \u03ba\u1f00\u03ba\u03b5\u1fd6\u03bd\u03bf\u03b9"
+    evidence: "1894 p. 287 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 17:24
+    text: "\u1f10\u03bc\u1f74\u03bd \u1f23\u03bd"
+    corr: "\u1f10\u03bc\u1f74\u03bd, \u1f23\u03bd"
+    evidence: "1894 p. 287 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 18:37
+    text: "\u03bb\u03ad\u03b3\u03b5\u03b9\u03c2, \u1f45\u03c4\u03b9"
+    corr: "\u03bb\u03ad\u03b3\u03b5\u03b9\u03c2 \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 290 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 19:16
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fd6\u03c2 \u1f35\u03bd\u03b1"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fd6\u03c2, \u1f35\u03bd\u03b1"
+    evidence: "1894 p. 291 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 19:31
+    text: "\u03c3\u03b1\u03b2\u03b2\u03ac\u03c4\u1ff3 \u2014 \u1f26\u03bd"
+    corr: "\u03c3\u03b1\u03b2\u03b2\u03ac\u03c4\u1ff3 (\u1f26\u03bd"
+    evidence: "1894 p. 293 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 19:31
+    text: "\u03c3\u03b1\u03b2\u03b2\u03ac\u03c4\u03bf\u03c5 \u2014 \u1f20\u03c1\u03ce\u03c4\u03b7\u03c3\u03b1\u03bd"
+    corr: "\u03c3\u03b1\u03b2\u03b2\u03ac\u03c4\u03bf\u03c5), \u1f20\u03c1\u03ce\u03c4\u03b7\u03c3\u03b1\u03bd"
+    evidence: "1894 p. 293 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 20:16
+    text: "\u1fec\u03b1\u03b2\u03b2\u03bf\u03c5\u03bd\u03af \u2014 \u1f43"
+    corr: "\u1fec\u03b1\u03b2\u03b2\u03bf\u03c5\u03bd\u03af\u00b7 \u1f43"
+    evidence: "1894 p. 295 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 21:7
+    text: "\u03b4\u03b9\u03b5\u03b6\u03ce\u03c3\u03b1\u03c4\u03bf \u2014 \u1f26\u03bd"
+    corr: "\u03b4\u03b9\u03b5\u03b6\u03ce\u03c3\u03b1\u03c4\u03bf (\u1f26\u03bd"
+    evidence: "1894 p. 297 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 21:7
+    text: "\u03b3\u03c5\u03bc\u03bd\u03cc\u03c2 \u2014 \u03ba\u03b1\u1f76"
+    corr: "\u03b3\u03c5\u03bc\u03bd\u03cc\u03c2), \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 297 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 21:8
+    text: "\u1f26\u03bb\u03b8\u03bf\u03bd \u2014 \u03bf\u1f50"
+    corr: "\u1f26\u03bb\u03b8\u03bf\u03bd (\u03bf\u1f50"
+    evidence: "1894 p. 297 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 21:8
+    text: "\u03b4\u03b9\u03b1\u03ba\u03bf\u03c3\u03af\u03c9\u03bd \u2014 \u03c3\u03cd\u03c1\u03bf\u03bd\u03c4\u03b5\u03c2"
+    corr: "\u03b4\u03b9\u03b1\u03ba\u03bf\u03c3\u03af\u03c9\u03bd), \u03c3\u03cd\u03c1\u03bf\u03bd\u03c4\u03b5\u03c2"
+    evidence: "1894 p. 297 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 1:15
+    text: "\u03b5\u1f36\u03c0\u03b5\u03bd \u2014 \u1f26\u03bd"
+    corr: "\u03b5\u1f36\u03c0\u03b5\u03bd (\u1f26\u03bd"
+    evidence: "1894 p. 300 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 1:15
+    text: "\u03b5\u1f34\u03ba\u03bf\u03c3\u03b9\u03bd \u2014"
+    corr: "\u03b5\u1f34\u03ba\u03bf\u03c3\u03b9\u03bd),"
+    evidence: "1894 p. 300 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 1:17
+    text: "\u03c4\u03b1\u03cd\u03c4\u03b7\u03c2 \u2014"
+    corr: "\u03c4\u03b1\u03cd\u03c4\u03b7\u03c2."
+    evidence: "1894 p. 300 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 1:18
+    text: "\u039f\u1f57\u03c4\u03bf\u03c2"
+    corr: "(\u039f\u1f57\u03c4\u03bf\u03c2"
+    evidence: "1894 p. 300 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 1:19
+    text: "\u03b1\u1f35\u03bc\u03b1\u03c4\u03bf\u03c2 \u2014"
+    corr: "\u03b1\u1f35\u03bc\u03b1\u03c4\u03bf\u03c2.)"
+    evidence: "1894 p. 301 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 4:36
+    text: "\u1f00\u03c0\u03bf\u03c3\u03c4\u03cc\u03bb\u03c9\u03bd \u2014 \u1f45"
+    corr: "\u1f00\u03c0\u03bf\u03c3\u03c4\u03cc\u03bb\u03c9\u03bd (\u1f45"
+    evidence: "1894 p. 310 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 4:36
+    text: "\u03c0\u03b1\u03c1\u03b1\u03ba\u03bb\u03ae\u03c3\u03b5\u03c9\u03c2 \u2014 \u039b\u03b5\u03c5\u0390\u03c4\u03b7\u03c2"
+    corr: "\u03c0\u03b1\u03c1\u03b1\u03ba\u03bb\u03ae\u03c3\u03b5\u03c9\u03c2), \u039b\u03b5\u03c5\u0390\u03c4\u03b7\u03c2"
+    evidence: "1894 p. 311 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 5:17
+    text: "\u03b1\u1f50\u03c4\u1ff7 \u2014 \u1f21"
+    corr: "\u03b1\u1f50\u03c4\u1ff7 (\u1f21"
+    evidence: "1894 p. 312 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 10:36
+    text: "\u03a7\u03c1\u03b9\u03c3\u03c4\u03bf\u1fe6 \u2014 \u03bf\u1f57\u03c4\u03cc\u03c2"
+    corr: "\u03a7\u03c1\u03b9\u03c3\u03c4\u03bf\u1fe6 (\u03bf\u1f57\u03c4\u03cc\u03c2"
+    evidence: "1894 p. 331 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 12:3
+    text: "\u03a0\u03ad\u03c4\u03c1\u03bf\u03bd \u2014 \u1f26\u03c3\u03b1\u03bd"
+    corr: "\u03a0\u03ad\u03c4\u03c1\u03bf\u03bd\u00b7 \u1f26\u03c3\u03b1\u03bd"
+    evidence: "1894 p. 334 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 12:3
+    text: "\u1f00\u03b6\u03cd\u03bc\u03c9\u03bd \u2014"
+    corr: "\u1f00\u03b6\u03cd\u03bc\u03c9\u03bd\u00b7"
+    evidence: "1894 p. 335 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 13:8
+    text: "\u03bc\u03ac\u03b3\u03bf\u03c2 \u2014 \u03bf\u1f55\u03c4\u03c9"
+    corr: "\u03bc\u03ac\u03b3\u03bf\u03c2 (\u03bf\u1f55\u03c4\u03c9"
+    evidence: "1894 p. 337 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 13:8
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6 \u2014 \u03b6\u03b7\u03c4\u1ff6\u03bd"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6), \u03b6\u03b7\u03c4\u1ff6\u03bd"
+    evidence: "1894 p. 337 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 13:35
+    text: "\u03b4\u03b9\u03b1\u03c6\u03b8\u03bf\u03c1\u03ac\u03bd\u00b7"
+    corr: "\u03b4\u03b9\u03b1\u03c6\u03b8\u03bf\u03c1\u03ac\u03bd."
+    evidence: "1894 p. 340 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 18:21
+    text: "\u1f18\u03c6\u03ad\u03c3\u03bf\u03c5,"
+    corr: "\u1f18\u03c6\u03ad\u03c3\u03bf\u03c5."
+    evidence: "1894 p. 356 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 26:4
+    text: "\u1f38\u03bf\u03c5\u03b4\u03b1\u1fd6\u03bf\u03b9,"
+    corr: "\u1f38\u03bf\u03c5\u03b4\u03b1\u1fd6\u03bf\u03b9"
+    evidence: "1894 p. 379 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 26:19
+    text: "\u1f40\u03c0\u03c4\u03b1\u03c3\u03af\u1fb3,"
+    corr: "\u1f40\u03c0\u03c4\u03b1\u03c3\u03af\u1fb3\u00b7"
+    evidence: "1894 p. 380 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 28:8
+    text: "\u03ba\u03b1\u03c4\u03b1\u03ba\u03b5\u1fd6\u03c3\u03b8\u03b1\u03b9\u00b7 \u03c0\u03c1\u1f78\u03c2"
+    corr: "\u03ba\u03b1\u03c4\u03b1\u03ba\u03b5\u1fd6\u03c3\u03b8\u03b1\u03b9. \u03c0\u03c1\u1f78\u03c2"
+    evidence: "1894 p. 385 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 28:28
+    text: "\u1f51\u03bc\u1fd6\u03bd \u1f45\u03c4\u03b9"
+    corr: "\u1f51\u03bc\u1fd6\u03bd, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 387 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 1:13
+    text: "\u1f51\u03bc\u1fb6\u03c2 \u2014 \u03ba\u03b1\u1f76"
+    corr: "\u1f51\u03bc\u1fb6\u03c2 (\u03ba\u03b1\u1f76"
+    evidence: "1894 p. 389 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 1:13
+    text: "\u03b4\u03b5\u1fe6\u03c1\u03bf \u2014 \u1f35\u03bd\u03b1"
+    corr: "\u03b4\u03b5\u1fe6\u03c1\u03bf), \u1f35\u03bd\u03b1"
+    evidence: "1894 p. 389 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 2:8
+    text: "\u1f00\u03bb\u03b7\u03b8\u03b5\u03af\u1fb3 \u03c0\u03b5\u03b9\u03b8\u03bf\u03bc\u03ad\u03bd\u03bf\u03b9\u03c2"
+    corr: "\u1f00\u03bb\u03b7\u03b8\u03b5\u03af\u1fb3, \u03c0\u03b5\u03b9\u03b8\u03bf\u03bc\u03ad\u03bd\u03bf\u03b9\u03c2"
+    evidence: "1894 p. 391 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 3:5
+    text: "\u1f40\u03c1\u03b3\u03ae\u03bd; \u2014 \u03ba\u03b1\u03c4\u1f70"
+    corr: "\u1f40\u03c1\u03b3\u03ae\u03bd (\u03ba\u03b1\u03c4\u1f70"
+    evidence: "1894 p. 393 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 3:5
+    text: "\u03bb\u03ad\u03b3\u03c9 \u2014"
+    corr: "\u03bb\u03ad\u03b3\u03c9);"
+    evidence: "1894 p. 393 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 3:8
+    text: "\u03bc\u03ae \u2014 \u03ba\u03b1\u03b8\u1f7c\u03c2"
+    corr: "\u03bc\u03ae (\u03ba\u03b1\u03b8\u1f7c\u03c2"
+    evidence: "1894 p. 393 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 3:8
+    text: "\u03bb\u03ad\u03b3\u03b5\u03b9\u03bd \u2014 \u1f45\u03c4\u03b9"
+    corr: "\u03bb\u03ad\u03b3\u03b5\u03b9\u03bd \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 393 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 3:8
+    text: "\u1f45\u03c4\u03b9 \u03a0\u03bf\u03b9\u03ae\u03c3\u03c9\u03bc\u03b5\u03bd"
+    corr: "\u1f45\u03c4\u03b9), \u03a0\u03bf\u03b9\u03ae\u03c3\u03c9\u03bc\u03b5\u03bd"
+    evidence: "1894 p. 393 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 4:16
+    text: "\u1f21\u03bc\u1ff6\u03bd \u2014"
+    corr: "\u1f21\u03bc\u1ff6\u03bd"
+    evidence: "1894 p. 395 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 4:17
+    text: "\u03ba\u03b1\u03b8\u1f7c\u03c2"
+    corr: "(\u03ba\u03b1\u03b8\u1f7c\u03c2"
+    evidence: "1894 p. 395 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 4:17
+    text: "\u03c3\u03b5 \u2014 \u03ba\u03b1\u03c4\u03ad\u03bd\u03b1\u03bd\u03c4\u03b9"
+    corr: "\u03c3\u03b5) \u03ba\u03b1\u03c4\u03ad\u03bd\u03b1\u03bd\u03c4\u03b9"
+    evidence: "1894 p. 395 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 4:19
+    text: "\u03bd\u03b5\u03bd\u03b5\u03ba\u03c1\u03c9\u03bc\u03ad\u03bd\u03bf\u03bd \u2014 \u1f11\u03ba\u03b1\u03c4\u03bf\u03bd\u03c4\u03b1\u03ad\u03c4\u03b7\u03c2"
+    corr: "\u03bd\u03b5\u03bd\u03b5\u03ba\u03c1\u03c9\u03bc\u03ad\u03bd\u03bf\u03bd (\u1f11\u03ba\u03b1\u03c4\u03bf\u03bd\u03c4\u03b1\u03ad\u03c4\u03b7\u03c2"
+    evidence: "1894 p. 395 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 4:19
+    text: "\u1f51\u03c0\u03ac\u03c1\u03c7\u03c9\u03bd \u2014 \u03ba\u03b1\u1f76"
+    corr: "\u1f51\u03c0\u03ac\u03c1\u03c7\u03c9\u03bd), \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 395 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 7:1
+    text: "\u1f00\u03b4\u03b5\u03bb\u03c6\u03bf\u03af \u2014 \u03b3\u03b9\u03bd\u03ce\u03c3\u03ba\u03bf\u03c5\u03c3\u03b9"
+    corr: "\u1f00\u03b4\u03b5\u03bb\u03c6\u03bf\u03af (\u03b3\u03b9\u03bd\u03ce\u03c3\u03ba\u03bf\u03c5\u03c3\u03b9"
+    evidence: "1894 p. 399 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 7:1
+    text: "\u03bb\u03b1\u03bb\u1ff6 \u2014 \u1f45\u03c4\u03b9"
+    corr: "\u03bb\u03b1\u03bb\u1ff6), \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 399 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 7:13
+    text: "\u03b8\u03ac\u03bd\u03b1\u03c4\u03bf\u03bd \u2014 \u1f35\u03bd\u03b1"
+    corr: "\u03b8\u03ac\u03bd\u03b1\u03c4\u03bf\u03bd,\u2014\u1f35\u03bd\u03b1"
+    evidence: "1894 p. 400 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 9:30
+    text: "\u1f14\u03b8\u03bd\u03b7 \u03c4\u1f70"
+    corr: "\u1f14\u03b8\u03bd\u03b7, \u03c4\u1f70"
+    evidence: "1894 p. 406 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 10:6
+    text: "\u03bf\u1f50\u03c1\u03b1\u03bd\u03cc\u03bd; \u2014 \u03c4\u03bf\u1fe6\u03c4"
+    corr: "\u03bf\u1f50\u03c1\u03b1\u03bd\u03cc\u03bd; (\u03c4\u03bf\u1fe6\u03c4"
+    evidence: "1894 p. 407 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 10:6
+    text: "\u03ba\u03b1\u03c4\u03b1\u03b3\u03b1\u03b3\u03b5\u1fd6\u03bd \u2014"
+    corr: "\u03ba\u03b1\u03c4\u03b1\u03b3\u03b1\u03b3\u03b5\u1fd6\u03bd\u00b7)"
+    evidence: "1894 p. 407 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 10:7
+    text: "\u1f04\u03b2\u03c5\u03c3\u03c3\u03bf\u03bd; \u2014 \u03c4\u03bf\u1fe6\u03c4"
+    corr: "\u1f04\u03b2\u03c5\u03c3\u03c3\u03bf\u03bd; (\u03c4\u03bf\u1fe6\u03c4"
+    evidence: "1894 p. 407 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 10:7
+    text: "\u1f00\u03bd\u03b1\u03b3\u03b1\u03b3\u03b5\u1fd6\u03bd."
+    corr: "\u1f00\u03bd\u03b1\u03b3\u03b1\u03b3\u03b5\u1fd6\u03bd.)"
+    evidence: "1894 p. 407 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 11:9
+    text: "\u03c0\u03b1\u03b3\u03af\u03b4\u03b1 \u03ba\u03b1\u1f76"
+    corr: "\u03c0\u03b1\u03b3\u03af\u03b4\u03b1, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 409 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 15:21
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6, \u1f44\u03c8\u03bf\u03bd\u03c4\u03b1\u03b9"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6 \u1f44\u03c8\u03bf\u03bd\u03c4\u03b1\u03b9"
+    evidence: "1894 p. 416 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 5:10
+    text: "\u03c4\u03bf\u03cd\u03c4\u03bf\u03c5 \u1f22"
+    corr: "\u03c4\u03bf\u03cd\u03c4\u03bf\u03c5, \u1f22"
+    evidence: "1894 p. 427 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 6:14
+    text: "\u1f24\u03b3\u03b5\u03b9\u03c1\u03b5 \u03ba\u03b1\u1f76"
+    corr: "\u1f24\u03b3\u03b5\u03b9\u03c1\u03b5, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 428 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 7:11
+    text: "\u1f10\u1f70\u03bd"
+    corr: "(\u1f10\u1f70\u03bd"
+    evidence: "1894 p. 429 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 7:11
+    text: "\u03ba\u03b1\u03c4\u03b1\u03bb\u03bb\u03b1\u03b3\u03ae\u03c4\u03c9 \u2014 \u03ba\u03b1\u1f76"
+    corr: "\u03ba\u03b1\u03c4\u03b1\u03bb\u03bb\u03b1\u03b3\u03ae\u03c4\u03c9)\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 430 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 7:12
+    text: "\u03bb\u03ad\u03b3\u03c9, \u03bf\u1f50\u03c7"
+    corr: "\u03bb\u03ad\u03b3\u03c9. \u03bf\u1f50\u03c7"
+    evidence: "1894 p. 430 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 7:37
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6, \u03c4\u03bf\u1fe6"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6 \u03c4\u03bf\u1fe6"
+    evidence: "1894 p. 431 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 8:5
+    text: "\u03bf\u1f50\u03c1\u03b1\u03bd\u1ff7 \u03b5\u1f34\u03c4\u03b5"
+    corr: "\u03bf\u1f50\u03c1\u03b1\u03bd\u1ff7, \u03b5\u1f34\u03c4\u03b5"
+    evidence: "1894 p. 432 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 9:26
+    text: "\u03c4\u03c1\u03ad\u03c7\u03c9 \u1f61\u03c2"
+    corr: "\u03c4\u03c1\u03ad\u03c7\u03c9, \u1f61\u03c2"
+    evidence: "1894 p. 435 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 10:28
+    text: "\u1f10\u03c3\u03b8\u03af\u03b5\u03c4\u03b5 \u03b4\u03b9"
+    corr: "\u1f10\u03c3\u03b8\u03af\u03b5\u03c4\u03b5, \u03b4\u03b9"
+    evidence: "1894 p. 437 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 11:23
+    text: "\u039a\u03c5\u03c1\u03af\u03bf\u03c5 \u1f43"
+    corr: "\u039a\u03c5\u03c1\u03af\u03bf\u03c5, \u1f43"
+    evidence: "1894 p. 438 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 11:24
+    text: "\u1f14\u03ba\u03bb\u03b1\u03c3\u03b5 \u03ba\u03b1\u1f76"
+    corr: "\u1f14\u03ba\u03bb\u03b1\u03c3\u03b5, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 438 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 11:24
+    text: "\u03c6\u03ac\u03b3\u03b5\u03c4\u03b5\u00b7 \u03c4\u03bf\u1fe6\u03c4\u03cc"
+    corr: "\u03c6\u03ac\u03b3\u03b5\u03c4\u03b5, \u03c4\u03bf\u1fe6\u03c4\u03cc"
+    evidence: "1894 p. 438 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 11:25
+    text: "\u03c0\u03bf\u03c4\u03ae\u03c1\u03b9\u03bf\u03bd \u03bc\u03b5\u03c4\u1f70"
+    corr: "\u03c0\u03bf\u03c4\u03ae\u03c1\u03b9\u03bf\u03bd, \u03bc\u03b5\u03c4\u1f70"
+    evidence: "1894 p. 439 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 12:3
+    text: "\u1f51\u03bc\u1fd6\u03bd \u1f45\u03c4\u03b9"
+    corr: "\u1f51\u03bc\u1fd6\u03bd, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 439 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 12:9
+    text: "\u1f30\u03b1\u03bc\u03ac\u03c4\u03c9\u03bd \u1f10\u03bd"
+    corr: "\u1f30\u03b1\u03bc\u03ac\u03c4\u03c9\u03bd, \u1f10\u03bd"
+    evidence: "1894 p. 440 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 14:6
+    text: "\u03c0\u03c1\u03bf\u03c6\u03b7\u03c4\u03b5\u03af\u1fb3 \u1f22"
+    corr: "\u03c0\u03c1\u03bf\u03c6\u03b7\u03c4\u03b5\u03af\u1fb3, \u1f22"
+    evidence: "1894 p. 443 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 15:34
+    text: "\u03b4\u03b9\u03ba\u03b1\u03af\u03c9\u03c2 \u03ba\u03b1\u1f76"
+    corr: "\u03b4\u03b9\u03ba\u03b1\u03af\u03c9\u03c2, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 447 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 15:36
+    text: "\u03b6\u1ff3\u03bf\u03c0\u03bf\u03b9\u03b5\u1fd6\u03c4\u03b1\u03b9 \u1f10\u1f70\u03bd"
+    corr: "\u03b6\u1ff3\u03bf\u03c0\u03bf\u03b9\u03b5\u1fd6\u03c4\u03b1\u03b9, \u1f10\u1f70\u03bd"
+    evidence: "1894 p. 447 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 15:47
+    text: "\u1f04\u03bd\u03b8\u03c1\u03c9\u03c0\u03bf\u03c2 \u1f41"
+    corr: "\u1f04\u03bd\u03b8\u03c1\u03c9\u03c0\u03bf\u03c2, \u1f41"
+    evidence: "1894 p. 448 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 16:15
+    text: "\u1f00\u03b4\u03b5\u03bb\u03c6\u03bf\u03af \u2014 \u03bf\u1f34\u03b4\u03b1\u03c4\u03b5"
+    corr: "\u1f00\u03b4\u03b5\u03bb\u03c6\u03bf\u03af (\u03bf\u1f34\u03b4\u03b1\u03c4\u03b5"
+    evidence: "1894 p. 450 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 16:15
+    text: "\u1f11\u03b1\u03c5\u03c4\u03bf\u03cd\u03c2 \u2014"
+    corr: "\u1f11\u03b1\u03c5\u03c4\u03bf\u03cd\u03c2),"
+    evidence: "1894 p. 450 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 1:9
+    text: "\u1f11\u03b1\u03c5\u03c4\u03bf\u1fd6\u03c2 \u1f00\u03bb\u03bb"
+    corr: "\u1f11\u03b1\u03c5\u03c4\u03bf\u1fd6\u03c2, \u1f00\u03bb\u03bb"
+    evidence: "1894 p. 452 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 1:12
+    text: "\u03c3\u03b1\u03c1\u03ba\u03b9\u03ba\u1fc7 \u1f00\u03bb\u03bb"
+    corr: "\u03c3\u03b1\u03c1\u03ba\u03b9\u03ba\u1fc7, \u1f00\u03bb\u03bb"
+    evidence: "1894 p. 452 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 1:17
+    text: "\u039d\u03b1\u03af, \u03bd\u03b1\u1f76"
+    corr: "\u039d\u03b1\u03af \u03bd\u03b1\u1f76"
+    evidence: "1894 p. 452 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 1:17
+    text: "\u039f\u1f54, \u03bf\u1f54"
+    corr: "\u039f\u1f54 \u03bf\u1f54"
+    evidence: "1894 p. 452 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 2:5
+    text: "\u03bc\u03ad\u03c1\u03bf\u03c5\u03c2 \u2014 \u1f35\u03bd\u03b1"
+    corr: "\u03bc\u03ad\u03c1\u03bf\u03c5\u03c2\u00b7 \u1f35\u03bd\u03b1"
+    evidence: "1894 p. 453 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 2:5
+    text: "\u1f10\u03c0\u03b9\u03b2\u03b1\u03c1\u1ff6 \u2014 \u03c0\u03ac\u03bd\u03c4\u03b1\u03c2"
+    corr: "\u1f10\u03c0\u03b9\u03b2\u03b1\u03c1\u1ff6 \u03c0\u03ac\u03bd\u03c4\u03b1\u03c2"
+    evidence: "1894 p. 453 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 4:6
+    text: "\u1f21\u03bc\u1ff6\u03bd \u03c0\u03c1\u1f78\u03c2"
+    corr: "\u1f21\u03bc\u1ff6\u03bd, \u03c0\u03c1\u1f78\u03c2"
+    evidence: "1894 p. 456 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 4:13
+    text: "\u1f10\u03bb\u03ac\u03bb\u03b7\u03c3\u03b1, \u03ba\u03b1\u1f76"
+    corr: "\u1f10\u03bb\u03ac\u03bb\u03b7\u03c3\u03b1. \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 456 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 5:6
+    text: "\u039a\u03c5\u03c1\u03af\u03bf\u03c5 \u2014"
+    corr: "\u039a\u03c5\u03c1\u03af\u03bf\u03c5"
+    evidence: "1894 p. 457 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 5:7
+    text: "\u03b4\u03b9\u1f70 \u03c0\u03af\u03c3\u03c4\u03b5\u03c9\u03c2"
+    corr: "(\u03b4\u03b9\u1f70 \u03c0\u03af\u03c3\u03c4\u03b5\u03c9\u03c2"
+    evidence: "1894 p. 457 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 5:7
+    text: "\u03b5\u1f34\u03b4\u03bf\u03c5\u03c2 \u2014"
+    corr: "\u03b5\u1f34\u03b4\u03bf\u03c5\u03c2),"
+    evidence: "1894 p. 457 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 5:15
+    text: "\u1f00\u03c0\u03ad\u03b8\u03b1\u03bd\u03b5\u03bd \u1f35\u03bd\u03b1"
+    corr: "\u1f00\u03c0\u03ad\u03b8\u03b1\u03bd\u03b5\u03bd, \u1f35\u03bd\u03b1"
+    evidence: "1894 p. 458 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 5:17
+    text: "\u1f30\u03b4\u03bf\u03cd, \u03b3\u03ad\u03b3\u03bf\u03bd\u03b5"
+    corr: "\u1f30\u03b4\u03bf\u03cd \u03b3\u03ad\u03b3\u03bf\u03bd\u03b5"
+    evidence: "1894 p. 458 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 6:1
+    text: "\u1f51\u03bc\u1fb6\u03c2 \u2014"
+    corr: "\u1f51\u03bc\u1fb6\u03c2"
+    evidence: "1894 p. 459 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 6:2
+    text: "\u03bb\u03ad\u03b3\u03b5\u03b9"
+    corr: "(\u03bb\u03ad\u03b3\u03b5\u03b9"
+    evidence: "1894 p. 459 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 6:8
+    text: "\u03c0\u03bb\u03ac\u03bd\u03bf\u03b9 \u03ba\u03b1\u1f76"
+    corr: "\u03c0\u03bb\u03ac\u03bd\u03bf\u03b9, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 459 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 6:13
+    text: "\u1f00\u03bd\u03c4\u03b9\u03bc\u03b9\u03c3\u03b8\u03af\u03b1\u03bd \u2014 \u1f61\u03c2"
+    corr: "\u1f00\u03bd\u03c4\u03b9\u03bc\u03b9\u03c3\u03b8\u03af\u03b1\u03bd (\u1f61\u03c2"
+    evidence: "1894 p. 459 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 6:13
+    text: "\u03bb\u03ad\u03b3\u03c9 \u2014 \u03c0\u03bb\u03b1\u03c4\u03cd\u03bd\u03b8\u03b7\u03c4\u03b5"
+    corr: "\u03bb\u03ad\u03b3\u03c9), \u03c0\u03bb\u03b1\u03c4\u03cd\u03bd\u03b8\u03b7\u03c4\u03b5"
+    evidence: "1894 p. 459 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 6:17
+    text: "\u0394\u03b9\u03cc, \u1f18\u03be\u03ad\u03bb\u03b8\u03b5\u03c4\u03b5"
+    corr: "\u0394\u03b9\u03cc \u1f18\u03be\u03ad\u03bb\u03b8\u03b5\u03c4\u03b5"
+    evidence: "1894 p. 460 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 7:14
+    text: "\u1f21\u03bc\u1ff6\u03bd \u1f21"
+    corr: "\u1f21\u03bc\u1ff6\u03bd, \u1f21"
+    evidence: "1894 p. 461 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 7:14
+    text: "\u03a4\u03af\u03c4\u03bf\u03c5 \u1f00\u03bb\u03ae\u03b8\u03b5\u03b9\u03b1"
+    corr: "\u03a4\u03af\u03c4\u03bf\u03c5, \u1f00\u03bb\u03ae\u03b8\u03b5\u03b9\u03b1"
+    evidence: "1894 p. 461 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 8:19
+    text: "\u03b4\u03cc\u03be\u03b1\u03bd \u03ba\u03b1\u1f76"
+    corr: "\u03b4\u03cc\u03be\u03b1\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 463 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 9:4
+    text: "\u1f21\u03bc\u03b5\u1fd6\u03c2 \u2014 \u1f35\u03bd\u03b1"
+    corr: "\u1f21\u03bc\u03b5\u1fd6\u03c2 (\u1f35\u03bd\u03b1"
+    evidence: "1894 p. 463 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 9:4
+    text: "\u1f51\u03bc\u03b5\u1fd6\u03c2 \u2014 \u1f10\u03bd"
+    corr: "\u1f51\u03bc\u03b5\u1fd6\u03c2) \u1f10\u03bd"
+    evidence: "1894 p. 463 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 9:5
+    text: "\u03b5\u1f50\u03bb\u03bf\u03b3\u03af\u03b1\u03bd \u03ba\u03b1\u1f76"
+    corr: "\u03b5\u1f50\u03bb\u03bf\u03b3\u03af\u03b1\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 463 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 10:4
+    text: "\u03c4\u1f70 \u03b3\u1f70\u03c1"
+    corr: "(\u03c4\u1f70 \u03b3\u1f70\u03c1"
+    evidence: "1894 p. 465 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 10:4
+    text: "\u1f40\u03c7\u03c5\u03c1\u03c9\u03bc\u03ac\u03c4\u03c9\u03bd \u2014"
+    corr: "\u1f40\u03c7\u03c5\u03c1\u03c9\u03bc\u03ac\u03c4\u03c9\u03bd),"
+    evidence: "1894 p. 465 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 10:8
+    text: "\u1f21\u03bc\u1ff6\u03bd \u2014 \u1f27\u03c2"
+    corr: "\u1f21\u03bc\u1ff6\u03bd (\u1f27\u03c2"
+    evidence: "1894 p. 465 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 10:8
+    text: "\u1f51\u03bc\u1ff6\u03bd \u2014 \u03bf\u1f50\u03ba"
+    corr: "\u1f51\u03bc\u1ff6\u03bd), \u03bf\u1f50\u03ba"
+    evidence: "1894 p. 465 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 10:10
+    text: "\u1f4d\u03c4\u03b9, \u0391\u1f31"
+    corr: "\u1f4d\u03c4\u03b9 \u0391\u1f31"
+    evidence: "1894 p. 465 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 10:13
+    text: "\u03bc\u03ad\u03c4\u03c1\u03bf\u03c5, \u1f10\u03c6\u03b9\u03ba\u03ad\u03c3\u03b8\u03b1\u03b9"
+    corr: "\u03bc\u03ad\u03c4\u03c1\u03bf\u03c5 \u1f10\u03c6\u03b9\u03ba\u03ad\u03c3\u03b8\u03b1\u03b9"
+    evidence: "1894 p. 465 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 11:3
+    text: "\u03c0\u03c9\u03c2 \u1f61\u03c2"
+    corr: "\u03c0\u03c9\u03c2, \u1f61\u03c2"
+    evidence: "1894 p. 466 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 11:21
+    text: "\u03c4\u03bf\u03bb\u03bc\u1fb7 \u2014 \u1f10\u03bd"
+    corr: "\u03c4\u03bf\u03bb\u03bc\u1fb7 (\u1f10\u03bd"
+    evidence: "1894 p. 467 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 11:21
+    text: "\u03bb\u03ad\u03b3\u03c9 \u2014 \u03c4\u03bf\u03bb\u03bc\u1ff6"
+    corr: "\u03bb\u03ad\u03b3\u03c9), \u03c4\u03bf\u03bb\u03bc\u1ff6"
+    evidence: "1894 p. 467 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 11:22
+    text: "\u039a\u1f00\u03b3\u03ce. \u03a3\u03c0\u03ad\u03c1\u03bc\u03b1"
+    corr: "\u039a\u1f00\u03b3\u03ce\u00b7 \u03a3\u03c0\u03ad\u03c1\u03bc\u03b1"
+    evidence: "1894 p. 467 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 11:23
+    text: "\u03b5\u1f30\u03c3\u03b9; \u2014 \u03c0\u03b1\u03c1\u03b1\u03c6\u03c1\u03bf\u03bd\u1ff6\u03bd"
+    corr: "\u03b5\u1f30\u03c3\u03b9; (\u03c0\u03b1\u03c1\u03b1\u03c6\u03c1\u03bf\u03bd\u1ff6\u03bd"
+    evidence: "1894 p. 467 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 11:23
+    text: "\u03bb\u03b1\u03bb\u1ff6 \u2014 \u1f59\u03c0\u1f72\u03c1"
+    corr: "\u03bb\u03b1\u03bb\u1ff6) \u1f59\u03c0\u1f72\u03c1"
+    evidence: "1894 p. 467 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 11:33
+    text: "\u03c4\u03b5\u03af\u03c7\u03bf\u03c5\u03c2 \u03ba\u03b1\u1f76"
+    corr: "\u03c4\u03b5\u03af\u03c7\u03bf\u03c5\u03c2, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 12:2
+    text: "\u03b4\u03b5\u03ba\u03b1\u03c4\u03b5\u03c3\u03c3\u03ac\u03c1\u03c9\u03bd \u2014 \u03b5\u1f34\u03c4\u03b5"
+    corr: "\u03b4\u03b5\u03ba\u03b1\u03c4\u03b5\u03c3\u03c3\u03ac\u03c1\u03c9\u03bd (\u03b5\u1f34\u03c4\u03b5"
+    evidence: "1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 12:2
+    text: "\u03c3\u03ce\u03bc\u03b1\u03c4\u03b9 \u03bf\u1f50\u03ba"
+    corr: "\u03c3\u03ce\u03bc\u03b1\u03c4\u03b9, \u03bf\u1f50\u03ba"
+    evidence: "1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 12:2
+    text: "\u03c3\u03ce\u03bc\u03b1\u03c4\u03bf\u03c2 \u03bf\u1f50\u03ba"
+    corr: "\u03c3\u03ce\u03bc\u03b1\u03c4\u03bf\u03c2, \u03bf\u1f50\u03ba"
+    evidence: "1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 12:2
+    text: "\u03bf\u1f36\u03b4\u03b5\u03bd \u2014 \u1f01\u03c1\u03c0\u03b1\u03b3\u03ad\u03bd\u03c4\u03b1"
+    corr: "\u03bf\u1f36\u03b4\u03b5\u03bd), \u1f01\u03c1\u03c0\u03b1\u03b3\u03ad\u03bd\u03c4\u03b1"
+    evidence: "1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 12:3
+    text: "\u1f04\u03bd\u03b8\u03c1\u03c9\u03c0\u03bf\u03bd \u2014 \u03b5\u1f34\u03c4\u03b5"
+    corr: "\u1f04\u03bd\u03b8\u03c1\u03c9\u03c0\u03bf\u03bd (\u03b5\u1f34\u03c4\u03b5"
+    evidence: "1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 12:3
+    text: "\u03bf\u1f36\u03b4\u03b5\u03bd \u2014"
+    corr: "\u03bf\u1f36\u03b4\u03b5\u03bd),"
+    evidence: "1894 p. 468 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 12:7
+    text: "\u03a3\u03b1\u03c4\u1fb6\u03bd, \u1f35\u03bd\u03b1"
+    corr: "\u03a3\u03b1\u03c4\u1fb6\u03bd \u1f35\u03bd\u03b1"
+    evidence: "1894 p. 469 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 12:8
+    text: "\u03c0\u03b1\u03c1\u03b5\u03ba\u03ac\u03bb\u03b5\u03c3\u03b1 \u1f35\u03bd\u03b1"
+    corr: "\u03c0\u03b1\u03c1\u03b5\u03ba\u03ac\u03bb\u03b5\u03c3\u03b1, \u1f35\u03bd\u03b1"
+    evidence: "1894 p. 469 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 1:1
+    text: "\u1f00\u03c0\u03cc\u03c3\u03c4\u03bf\u03bb\u03bf\u03c2 \u03bf\u1f50\u03ba"
+    corr: "\u1f00\u03c0\u03cc\u03c3\u03c4\u03bf\u03bb\u03bf\u03c2 (\u03bf\u1f50\u03ba"
+    evidence: "1894 p. 471 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 1:1
+    text: "\u03bd\u03b5\u03ba\u03c1\u1ff6\u03bd,"
+    corr: "\u03bd\u03b5\u03ba\u03c1\u1ff6\u03bd),"
+    evidence: "1894 p. 471 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 1:15
+    text: "\u0398\u03b5\u1f78\u03c2 \u1f41"
+    corr: "\u0398\u03b5\u1f78\u03c2, \u1f41"
+    evidence: "1894 p. 472 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 1:16
+    text: "\u1f10\u03bc\u03bf\u1f76 \u1f35\u03bd\u03b1"
+    corr: "\u1f10\u03bc\u03bf\u1f76, \u1f35\u03bd\u03b1"
+    evidence: "1894 p. 472 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 1:20
+    text: "\u0398\u03b5\u03bf\u1fe6 \u1f45\u03c4\u03b9"
+    corr: "\u0398\u03b5\u03bf\u1fe6, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 473 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 2:1
+    text: "\u03a4\u03af\u03c4\u03bf\u03bd\u00b7"
+    corr: "\u03a4\u03af\u03c4\u03bf\u03bd."
+    evidence: "1894 p. 473 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 2:6
+    text: "\u03c4\u03b9 \u2014 \u1f41\u03c0\u03bf\u1fd6\u03bf\u03af"
+    corr: "\u03c4\u03b9 (\u1f41\u03c0\u03bf\u1fd6\u03bf\u03af"
+    evidence: "1894 p. 473 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 2:7
+    text: "\u03c0\u03b5\u03c1\u03b9\u03c4\u03bf\u03bc\u1fc6\u03c2 \u2014"
+    corr: "\u03c0\u03b5\u03c1\u03b9\u03c4\u03bf\u03bc\u1fc6\u03c2"
+    evidence: "1894 p. 473 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 2:8
+    text: "\u1f41"
+    corr: "(\u1f41"
+    evidence: "1894 p. 473 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 2:8
+    text: "\u1f14\u03b8\u03bd\u03b7 \u2014"
+    corr: "\u1f14\u03b8\u03bd\u03b7),"
+    evidence: "1894 p. 473 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 2:15
+    text: "\u1f38\u03bf\u03c5\u03b4\u03b1\u1fd6\u03bf\u03b9 \u03ba\u03b1\u1f76"
+    corr: "\u1f38\u03bf\u03c5\u03b4\u03b1\u1fd6\u03bf\u03b9, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 474 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 4:26
+    text: "\u1f21\u03bc\u1ff6\u03bd\u00b7"
+    corr: "\u1f21\u03bc\u1ff6\u03bd."
+    evidence: "1894 p. 478 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 4:27
+    text: "\u03c3\u03c4\u03b5\u1fd6\u03c1\u03b1, \u1f21"
+    corr: "\u03c3\u03c4\u03b5\u1fd6\u03c1\u03b1 \u1f21"
+    evidence: "1894 p. 478 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 5:24
+    text: "\u03a7\u03c1\u03b9\u03c3\u03c4\u03bf\u1fe6, \u03c4\u1f74\u03bd"
+    corr: "\u03a7\u03c1\u03b9\u03c3\u03c4\u03bf\u1fe6 \u03c4\u1f74\u03bd"
+    evidence: "1894 p. 480 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: GAL 6:13
+    text: "\u03c6\u03c5\u03bb\u03ac\u03c3\u03c3\u03bf\u03c5\u03c3\u03b9\u03bd, \u1f00\u03bb\u03bb\u1f70"
+    corr: "\u03c6\u03c5\u03bb\u03ac\u03c3\u03c3\u03bf\u03c5\u03c3\u03b9\u03bd\u00b7 \u1f00\u03bb\u03bb\u1f70"
+    evidence: "1894 p. 481 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: EPH 1:11
+    text: "\u1f10\u03ba\u03bb\u03b7\u03c1\u03ce\u03b8\u03b7\u03bc\u03b5\u03bd \u03c0\u03c1\u03bf\u03bf\u03c1\u03b9\u03c3\u03b8\u03ad\u03bd\u03c4\u03b5\u03c2"
+    corr: "\u1f10\u03ba\u03bb\u03b7\u03c1\u03ce\u03b8\u03b7\u03bc\u03b5\u03bd, \u03c0\u03c1\u03bf\u03bf\u03c1\u03b9\u03c3\u03b8\u03ad\u03bd\u03c4\u03b5\u03c2"
+    evidence: "1894 p. 482 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: EPH 2:5
+    text: "\u03a7\u03c1\u03b9\u03c3\u03c4\u1ff7 \u2014 \u03c7\u03ac\u03c1\u03b9\u03c4\u03af"
+    corr: "\u03a7\u03c1\u03b9\u03c3\u03c4\u1ff7 (\u03c7\u03ac\u03c1\u03b9\u03c4\u03af"
+    evidence: "1894 p. 483 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: EPH 2:11
+    text: "\u03bc\u03bd\u03b7\u03bc\u03bf\u03bd\u03b5\u03cd\u03b5\u03c4\u03b5 \u1f45\u03c4\u03b9"
+    corr: "\u03bc\u03bd\u03b7\u03bc\u03bf\u03bd\u03b5\u03cd\u03b5\u03c4\u03b5, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 484 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: EPH 3:21
+    text: "\u1f38\u03b7\u03c3\u03bf\u1fe6, \u03b5\u1f30\u03c2"
+    corr: "\u1f38\u03b7\u03c3\u03bf\u1fe6 \u03b5\u1f30\u03c2"
+    evidence: "1894 p. 486 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: EPH 4:9
+    text: "\u03a4\u1f78"
+    corr: "(\u03a4\u1f78"
+    evidence: "1894 p. 487 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: EPH 4:10
+    text: "\u03c0\u03ac\u03bd\u03c4\u03b1."
+    corr: "\u03c0\u03ac\u03bd\u03c4\u03b1.)"
+    evidence: "1894 p. 487 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: EPH 4:14
+    text: "\u03c0\u03b1\u03bd\u03bf\u03c5\u03c1\u03b3\u03af\u1fb3 \u03c0\u03c1\u1f78\u03c2"
+    corr: "\u03c0\u03b1\u03bd\u03bf\u03c5\u03c1\u03b3\u03af\u1fb3, \u03c0\u03c1\u1f78\u03c2"
+    evidence: "1894 p. 487 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: EPH 5:8
+    text: "\u03c0\u03b5\u03c1\u03b9\u03c0\u03b1\u03c4\u03b5\u1fd6\u03c4\u03b5 \u2014"
+    corr: "\u03c0\u03b5\u03c1\u03b9\u03c0\u03b1\u03c4\u03b5\u1fd6\u03c4\u03b5"
+    evidence: "1894 p. 489 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: EPH 5:9
+    text: "\u1f41"
+    corr: "(\u1f41"
+    evidence: "1894 p. 489 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: EPH 5:28
+    text: "\u03b3\u03c5\u03bd\u03b1\u1fd6\u03ba\u03b1, \u1f11\u03b1\u03c5\u03c4\u1f78\u03bd"
+    corr: "\u03b3\u03c5\u03bd\u03b1\u1fd6\u03ba\u03b1 \u1f11\u03b1\u03c5\u03c4\u1f78\u03bd"
+    evidence: "1894 p. 490 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: EPH 5:32
+    text: "\u03a7\u03c1\u03b9\u03c3\u03c4\u1f78\u03bd \u03ba\u03b1\u1f76"
+    corr: "\u03a7\u03c1\u03b9\u03c3\u03c4\u1f78\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 490 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: EPH 6:2
+    text: "\u03bc\u03b7\u03c4\u03ad\u03c1\u03b1 \u1f25\u03c4\u03b9\u03c2"
+    corr: "\u03bc\u03b7\u03c4\u03ad\u03c1\u03b1 (\u1f25\u03c4\u03b9\u03c2"
+    evidence: "1894 p. 491 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: EPH 6:5
+    text: "\u03c3\u03ac\u03c1\u03ba\u03b1, \u03bc\u03b5\u03c4\u1f70"
+    corr: "\u03c3\u03ac\u03c1\u03ba\u03b1 \u03bc\u03b5\u03c4\u1f70"
+    evidence: "1894 p. 491 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: PHP 2:27
+    text: "\u03b8\u03b1\u03bd\u03ac\u03c4\u1ff3, \u1f00\u03bb\u03bb"
+    corr: "\u03b8\u03b1\u03bd\u03ac\u03c4\u1ff3\u00b7 \u1f00\u03bb\u03bb"
+    evidence: "1894 p. 497 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: PHP 3:10
+    text: "\u03b1\u1f50\u03c4\u1f78\u03bd \u03ba\u03b1\u1f76"
+    corr: "\u03b1\u1f50\u03c4\u1f78\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 498 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: PHP 4:7
+    text: "\u0398\u03b5\u03bf\u1fe6 \u1f21"
+    corr: "\u0398\u03b5\u03bf\u1fe6, \u1f21"
+    evidence: "1894 p. 499 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: COL 1:6
+    text: "\u1f51\u03bc\u1fd6\u03bd \u1f00\u03c6"
+    corr: "\u1f51\u03bc\u1fd6\u03bd, \u1f00\u03c6"
+    evidence: "1894 p. 501 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: COL 1:11
+    text: "\u03b4\u03c5\u03bd\u03b1\u03bc\u03bf\u03cd\u03bc\u03b5\u03bd\u03bf\u03b9 \u03ba\u03b1\u03c4\u1f70"
+    corr: "\u03b4\u03c5\u03bd\u03b1\u03bc\u03bf\u03cd\u03bc\u03b5\u03bd\u03bf\u03b9, \u03ba\u03b1\u03c4\u1f70"
+    evidence: "1894 p. 502 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: COL 2:20
+    text: "\u03c4\u03af \u1f61\u03c2"
+    corr: "\u03c4\u03af, \u1f61\u03c2"
+    evidence: "1894 p. 505 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: COL 2:21
+    text: "\u03b8\u03af\u03b3\u1fc3\u03c2 \u2014"
+    corr: "\u03b8\u03af\u03b3\u1fc3\u03c2"
+    evidence: "1894 p. 505 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: COL 2:22
+    text: "\u1f05"
+    corr: "(\u1f05"
+    evidence: "1894 p. 505 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: COL 2:22
+    text: "\u1f00\u03c0\u03bf\u03c7\u03c1\u03ae\u03c3\u03b5\u03b9 \u2014 \u03ba\u03b1\u03c4\u1f70"
+    corr: "\u1f00\u03c0\u03bf\u03c7\u03c1\u03ae\u03c3\u03b5\u03b9), \u03ba\u03b1\u03c4\u1f70"
+    evidence: "1894 p. 505 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: COL 4:10
+    text: "\u0392\u03b1\u03c1\u03bd\u03ac\u03b2\u1fb3, \u03c0\u03b5\u03c1\u1f76"
+    corr: "\u0392\u03b1\u03c1\u03bd\u03ac\u03b2\u1fb3 (\u03c0\u03b5\u03c1\u1f76"
+    evidence: "1894 p. 508 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: COL 4:10
+    text: "\u1f10\u03bd\u03c4\u03bf\u03bb\u03ac\u03c2 \u2014 \u1f10\u1f70\u03bd"
+    corr: "\u1f10\u03bd\u03c4\u03bf\u03bb\u03ac\u03c2\u00b7 \u1f10\u1f70\u03bd"
+    evidence: "1894 p. 508 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: COL 4:10
+    text: "\u03b1\u1f50\u03c4\u03cc\u03bd\u00b7"
+    corr: "\u03b1\u1f50\u03c4\u03cc\u03bd),"
+    evidence: "1894 p. 508 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1TH 2:6
+    text: "\u1f00\u03c0\u03cc\u03c3\u03c4\u03bf\u03bb\u03bf\u03b9,"
+    corr: "\u1f00\u03c0\u03cc\u03c3\u03c4\u03bf\u03bb\u03bf\u03b9."
+    evidence: "1894 p. 510 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1TH 2:7
+    text: "\u1f51\u03bc\u1ff6\u03bd \u1f61\u03c2"
+    corr: "\u1f51\u03bc\u1ff6\u03bd, \u1f61\u03c2"
+    evidence: "1894 p. 510 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1TH 4:16
+    text: "\u0398\u03b5\u03bf\u1fe6, \u03ba\u03b1\u03c4\u03b1\u03b2\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9"
+    corr: "\u0398\u03b5\u03bf\u1fe6 \u03ba\u03b1\u03c4\u03b1\u03b2\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9"
+    evidence: "1894 p. 514 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2TH 1:10
+    text: "\u03c0\u03b9\u03c3\u03c4\u03b5\u03cd\u03bf\u03c5\u03c3\u03b9\u03bd \u1f45\u03c4\u03b9"
+    corr: "\u03c0\u03b9\u03c3\u03c4\u03b5\u03cd\u03bf\u03c5\u03c3\u03b9\u03bd (\u1f45\u03c4\u03b9"
+    evidence: "1894 p. 517 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2TH 1:10
+    text: "\u1f51\u03bc\u1fb6\u03c2 \u1f10\u03bd"
+    corr: "\u1f51\u03bc\u1fb6\u03c2) \u1f10\u03bd"
+    evidence: "1894 p. 517 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2TH 2:5
+    text: "\u1f51\u03bc\u1fb6\u03c2, \u03c4\u03b1\u1fe6\u03c4\u03b1"
+    corr: "\u1f51\u03bc\u1fb6\u03c2 \u03c4\u03b1\u1fe6\u03c4\u03b1"
+    evidence: "1894 p. 518 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2TH 2:7
+    text: "\u03b3\u03ad\u03bd\u03b7\u03c4\u03b1\u03b9,"
+    corr: "\u03b3\u03ad\u03bd\u03b7\u03c4\u03b1\u03b9."
+    evidence: "1894 p. 518 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2TH 2:16
+    text: "\u1f21\u03bc\u1fb6\u03c2, \u03ba\u03b1\u1f76"
+    corr: "\u1f21\u03bc\u1fb6\u03c2 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 518 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2TH 2:17
+    text: "\u03ba\u03b1\u03c1\u03b4\u03af\u03b1\u03c2, \u03ba\u03b1\u1f76"
+    corr: "\u03ba\u03b1\u03c1\u03b4\u03af\u03b1\u03c2 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 518 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2TH 3:4
+    text: "\u1f51\u03bc\u1fd6\u03bd, \u03ba\u03b1\u1f76"
+    corr: "\u1f51\u03bc\u1fd6\u03bd \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 519 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2TH 3:12
+    text: "\u03c0\u03b1\u03c1\u03b1\u03b3\u03b3\u03ad\u03bb\u03bb\u03bf\u03bc\u03b5\u03bd \u03ba\u03b1\u1f76"
+    corr: "\u03c0\u03b1\u03c1\u03b1\u03b3\u03b3\u03ad\u03bb\u03bb\u03bf\u03bc\u03b5\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 519 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1TI 2:7
+    text: "\u1f00\u03c0\u03cc\u03c3\u03c4\u03bf\u03bb\u03bf\u03c2\u00b7 \u1f00\u03bb\u03ae\u03b8\u03b5\u03b9\u03b1\u03bd"
+    corr: "\u1f00\u03c0\u03cc\u03c3\u03c4\u03bf\u03bb\u03bf\u03c2 (\u1f00\u03bb\u03ae\u03b8\u03b5\u03b9\u03b1\u03bd"
+    evidence: "1894 p. 522 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1TI 2:10
+    text: "\u1f00\u03bb\u03bb\u1fbf \u1f43"
+    corr: "\u1f00\u03bb\u03bb\u1fbf (\u1f43"
+    evidence: "1894 p. 522 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1TI 3:5
+    text: "\u0395\u1f30"
+    corr: "(\u0395\u1f30"
+    evidence: "1894 p. 523 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2TI 1:17
+    text: "\u03b5\u1f57\u03c1\u03b5 \u2014"
+    corr: "\u03b5\u1f57\u03c1\u03b5"
+    evidence: "1894 p. 530 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2TI 1:18
+    text: "\u1f21\u03bc\u03ad\u03c1\u1fb3 \u2014 \u03ba\u03b1\u1f76"
+    corr: "\u1f21\u03bc\u03ad\u03c1\u1fb3)\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 530 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2TI 4:1
+    text: "\u03bd\u03b5\u03ba\u03c1\u03bf\u03cd\u03c2, \u03ba\u03b1\u03c4\u1f70"
+    corr: "\u03bd\u03b5\u03ba\u03c1\u03bf\u03cd\u03c2 \u03ba\u03b1\u03c4\u1f70"
+    evidence: "1894 p. 533 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 2:8
+    text: "\u03c0\u03ac\u03bd\u03c4\u03b1, \u03bf\u1f50\u03b4\u1f72\u03bd"
+    corr: "\u03c0\u03ac\u03bd\u03c4\u03b1 \u03bf\u1f50\u03b4\u1f72\u03bd"
+    evidence: "1894 p. 542 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 3:12
+    text: "\u1f00\u03c0\u03b9\u03c3\u03c4\u03af\u03b1\u03c2 \u1f10\u03bd"
+    corr: "\u1f00\u03c0\u03b9\u03c3\u03c4\u03af\u03b1\u03c2, \u1f10\u03bd"
+    evidence: "1894 p. 544 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 7:2
+    text: "\u1f08\u03b2\u03c1\u03b1\u03ac\u03bc \u2014 \u03c0\u03c1\u1ff6\u03c4\u03bf\u03bd"
+    corr: "\u1f08\u03b2\u03c1\u03b1\u03ac\u03bc (\u03c0\u03c1\u1ff6\u03c4\u03bf\u03bd"
+    evidence: "1894 p. 548 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 7:11
+    text: "\u1f26\u03bd \u2014 \u1f41"
+    corr: "\u1f26\u03bd (\u1f41"
+    evidence: "1894 p. 549 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 7:11
+    text: "\u03bd\u03b5\u03bd\u03bf\u03bc\u03bf\u03b8\u03ad\u03c4\u03b7\u03c4\u03bf \u2014 \u03c4\u03af\u03c2"
+    corr: "\u03bd\u03b5\u03bd\u03bf\u03bc\u03bf\u03b8\u03ad\u03c4\u03b7\u03c4\u03bf), \u03c4\u03af\u03c2"
+    evidence: "1894 p. 549 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 7:20
+    text: "\u1f41\u03c1\u03ba\u03c9\u03bc\u03bf\u03c3\u03af\u03b1\u03c2 \u2014 \u03bf\u1f31"
+    corr: "\u1f41\u03c1\u03ba\u03c9\u03bc\u03bf\u03c3\u03af\u03b1\u03c2 (\u03bf\u1f31"
+    evidence: "1894 p. 549 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 10:7
+    text: "\u1f25\u03ba\u03c9 \u2014 \u1f10\u03bd"
+    corr: "\u1f25\u03ba\u03c9 (\u1f10\u03bd"
+    evidence: "1894 p. 554 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 10:7
+    text: "\u1f10\u03bc\u03bf\u1fe6 \u2014 \u03c4\u03bf\u1fe6"
+    corr: "\u1f10\u03bc\u03bf\u1fe6) \u03c4\u03bf\u1fe6"
+    evidence: "1894 p. 554 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 10:8
+    text: "\u03b5\u1f50\u03b4\u03cc\u03ba\u03b7\u03c3\u03b1\u03c2 \u2014 \u03b1\u1f35\u03c4\u03b9\u03bd\u03b5\u03c2"
+    corr: "\u03b5\u1f50\u03b4\u03cc\u03ba\u03b7\u03c3\u03b1\u03c2 (\u03b1\u1f35\u03c4\u03b9\u03bd\u03b5\u03c2"
+    evidence: "1894 p. 554 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 10:8
+    text: "\u03c0\u03c1\u03bf\u03c3\u03c6\u03ad\u03c1\u03bf\u03bd\u03c4\u03b1\u03b9 \u2014"
+    corr: "\u03c0\u03c1\u03bf\u03c3\u03c6\u03ad\u03c1\u03bf\u03bd\u03c4\u03b1\u03b9),"
+    evidence: "1894 p. 554 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 11:18
+    text: "\u1f10\u03bb\u03b1\u03bb\u03ae\u03b8\u03b7, \u1f45\u03c4\u03b9"
+    corr: "\u1f10\u03bb\u03b1\u03bb\u03ae\u03b8\u03b7 \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 558 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 11:38
+    text: "\u1f67\u03bd"
+    corr: "(\u1f67\u03bd"
+    evidence: "1894 p. 559 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 11:38
+    text: "\u03ba\u03cc\u03c3\u03bc\u03bf\u03c2 \u2014 \u1f10\u03bd"
+    corr: "\u03ba\u03cc\u03c3\u03bc\u03bf\u03c2), \u1f10\u03bd"
+    evidence: "1894 p. 559 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JAS 1:8
+    text: "\u03b4\u03af\u03c8\u03c5\u03c7\u03bf\u03c2, \u1f00\u03ba\u03b1\u03c4\u03ac\u03c3\u03c4\u03b1\u03c4\u03bf\u03c2"
+    corr: "\u03b4\u03af\u03c8\u03c5\u03c7\u03bf\u03c2 \u1f00\u03ba\u03b1\u03c4\u03ac\u03c3\u03c4\u03b1\u03c4\u03bf\u03c2"
+    evidence: "1894 p. 564 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1PE 1:24
+    text: "\u0394\u03b9\u03cc\u03c4\u03b9, \u03a0\u1fb6\u03c3\u03b1"
+    corr: "\u0394\u03b9\u03cc\u03c4\u03b9 \u03a0\u1fb6\u03c3\u03b1"
+    evidence: "1894 p. 574 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1PE 5:8
+    text: "\u03b3\u03c1\u03b7\u03b3\u03bf\u03c1\u03ae\u03c3\u03b1\u03c4\u03b5\u00b7 \u1f45\u03c4\u03b9"
+    corr: "\u03b3\u03c1\u03b7\u03b3\u03bf\u03c1\u03ae\u03c3\u03b1\u03c4\u03b5, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 580 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2PE 2:8
+    text: "\u03b2\u03bb\u03ad\u03bc\u03bc\u03b1\u03c4\u03b9"
+    corr: "(\u03b2\u03bb\u03ad\u03bc\u03bc\u03b1\u03c4\u03b9"
+    evidence: "1894 p. 583 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1JN 1:1
+    text: "\u03b6\u03c9\u1fc6\u03c2."
+    corr: "\u03b6\u03c9\u1fc6\u03c2"
+    evidence: "1894 p. 587 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1JN 1:2
+    text: "\u039a\u03b1\u1f76"
+    corr: "(\u039a\u03b1\u1f76"
+    evidence: "1894 p. 587 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1JN 2:21
+    text: "\u1f51\u03bc\u1fd6\u03bd \u1f45\u03c4\u03b9"
+    corr: "\u1f51\u03bc\u1fd6\u03bd, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 589 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1JN 3:13
+    text: "\u03ba\u03cc\u03c3\u03bc\u03bf\u03c2\u00b7"
+    corr: "\u03ba\u03cc\u03c3\u03bc\u03bf\u03c2."
+    evidence: "1894 p. 591 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2JN 1:12
+    text: "\u03b3\u03c1\u03ac\u03c6\u03b5\u03b9\u03bd, \u03bf\u1f50\u03ba"
+    corr: "\u03b3\u03c1\u03ac\u03c6\u03b5\u03b9\u03bd \u03bf\u1f50\u03ba"
+    evidence: "1894 p. 597 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 2:9
+    text: "\u03c0\u03c4\u03c9\u03c7\u03b5\u03af\u03b1\u03bd, \u03c0\u03bb\u03bf\u03cd\u03c3\u03b9\u03bf\u03c2"
+    corr: "\u03c0\u03c4\u03c9\u03c7\u03b5\u03af\u03b1\u03bd (\u03c0\u03bb\u03bf\u03cd\u03c3\u03b9\u03bf\u03c2"
+    evidence: "1894 p. 604 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 2:19
+    text: "\u03b4\u03b9\u03b1\u03ba\u03bf\u03bd\u03af\u03b1\u03bd \u03ba\u03b1\u1f76"
+    corr: "\u03b4\u03b9\u03b1\u03ba\u03bf\u03bd\u03af\u03b1\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 605 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 3:8
+    text: "\u03b1\u1f50\u03c4\u03ae\u03bd, \u1f45\u03c4\u03b9"
+    corr: "\u03b1\u1f50\u03c4\u03ae\u03bd), \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 607 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 4:8
+    text: "\u1f05\u03b3\u03b9\u03bf\u03c2, \u039a\u03cd\u03c1\u03b9\u03bf\u03c2"
+    corr: "\u1f05\u03b3\u03b9\u03bf\u03c2 \u039a\u03cd\u03c1\u03b9\u03bf\u03c2"
+    evidence: "1894 p. 609 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 8:3
+    text: "\u1f26\u03bb\u03b8\u03b5, \u03ba\u03b1\u1f76"
+    corr: "\u1f26\u03bb\u03b8\u03b5 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 615 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 11:10
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fd6\u03c2 \u03ba\u03b1\u1f76"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fd6\u03c2, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 621 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 11:15
+    text: "\u03ba\u03cc\u03c3\u03bc\u03bf\u03c5 \u03c4\u03bf\u1fe6"
+    corr: "\u03ba\u03cc\u03c3\u03bc\u03bf\u03c5, \u03c4\u03bf\u1fe6"
+    evidence: "1894 p. 622 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 11:15
+    text: "\u1f21\u03bc\u1ff6\u03bd \u03ba\u03b1\u1f76"
+    corr: "\u1f21\u03bc\u1ff6\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 622 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 12:12
+    text: "\u03c3\u03ba\u03b7\u03bd\u03bf\u1fe6\u03bd\u03c4\u03b5\u03c2. \u039f\u1f50\u03b1\u1f76"
+    corr: "\u03c3\u03ba\u03b7\u03bd\u03bf\u1fe6\u03bd\u03c4\u03b5\u03c2\u00b7 \u039f\u1f50\u03b1\u1f76"
+    evidence: "1894 p. 624 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 13:1
+    text: "\u03b8\u03b1\u03bb\u03ac\u03c3\u03c3\u03b7\u03c2\u00b7 \u03ba\u03b1\u1f76"
+    corr: "\u03b8\u03b1\u03bb\u03ac\u03c3\u03c3\u03b7\u03c2. \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 624 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 15:6
+    text: "\u03c7\u03c1\u03c5\u03c3\u1fb6\u03c2\u00b7"
+    corr: "\u03c7\u03c1\u03c5\u03c3\u1fb6\u03c2."
+    evidence: "1894 p. 630 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 16:14
+    text: "\u03c0\u03b1\u03bd\u03c4\u03bf\u03ba\u03c1\u03ac\u03c4\u03bf\u03c1\u03bf\u03c2 \u2014"
+    corr: "\u03c0\u03b1\u03bd\u03c4\u03bf\u03ba\u03c1\u03ac\u03c4\u03bf\u03c1\u03bf\u03c2."
+    evidence: "1894 p. 632 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 16:15
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6 \u2014"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6.)"
+    evidence: "1894 p. 632 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 18:4
+    text: "\u03bf\u1f50\u03c1\u03b1\u03bd\u03bf\u1fe6, \u03bb\u03ad\u03b3\u03bf\u03c5\u03c3\u03b1\u03bd"
+    corr: "\u03bf\u1f50\u03c1\u03b1\u03bd\u03bf\u1fe6 \u03bb\u03ad\u03b3\u03bf\u03c5\u03c3\u03b1\u03bd"
+    evidence: "1894 p. 635 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 18:13
+    text: "\u03c3\u03c9\u03bc\u03ac\u03c4\u03c9\u03bd, \u03ba\u03b1\u1f76"
+    corr: "\u03c3\u03c9\u03bc\u03ac\u03c4\u03c9\u03bd\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 636 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 21:25
+    text: "\u1f21\u03bc\u03ad\u03c1\u03b1\u03c2 \u2014 \u03bd\u1f7a\u03be"
+    corr: "\u1f21\u03bc\u03ad\u03c1\u03b1\u03c2 (\u03bd\u1f7a\u03be"
+    evidence: "1894 p. 644 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 7:22
+    text: "\u03c0\u03b5\u03c1\u03b9\u03c4\u03bf\u03bc\u03ae\u03bd \u2014 \u03bf\u1f50\u03c7"
+    corr: "\u03c0\u03b5\u03c1\u03b9\u03c4\u03bf\u03bc\u03ae\u03bd (\u03bf\u1f50\u03c7"
+    evidence: "1894 p. 254 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: JHN 9:7
+    text: "\u1f08\u03c0\u03b5\u03c3\u03c4\u03b1\u03bb\u03bc\u03ad\u03bd\u03bf\u03c2. \u1f08\u03c0\u1fc6\u03bb\u03b8\u03b5\u03bd"
+    corr: "\u1f08\u03c0\u03b5\u03c3\u03c4\u03b1\u03bb\u03bc\u03ad\u03bd\u03bf\u03c2). \u1f08\u03c0\u1fc6\u03bb\u03b8\u03b5\u03bd"
+    evidence: "1894 p. 262 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: ACT 5:17
+    text: "\u03a3\u03b1\u03b4\u03b4\u03bf\u03c5\u03ba\u03b1\u03af\u03c9\u03bd \u2014 \u1f10\u03c0\u03bb\u03ae\u03c3\u03b8\u03b7\u03c3\u03b1\u03bd"
+    corr: "\u03a3\u03b1\u03b4\u03b4\u03bf\u03c5\u03ba\u03b1\u03af\u03c9\u03bd), \u1f10\u03c0\u03bb\u03ae\u03c3\u03b8\u03b7\u03c3\u03b1\u03bd"
+    evidence: "1894 p. 312 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: ACT 10:36
+    text: "\u039a\u03cd\u03c1\u03b9\u03bf\u03c2 \u2014"
+    corr: "\u039a\u03cd\u03c1\u03b9\u03bf\u03c2)\u2014"
+    evidence: "1894 p. 331 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: ACT 17:20
+    text: "\u03b5\u1f36\u03bd\u03b1\u03b9 \u2014"
+    corr: "\u03b5\u1f36\u03bd\u03b1\u03b9."
+    evidence: "1894 p. 352 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: ACT 17:21
+    text: "\u1f08\u03b8\u03b7\u03bd\u03b1\u1fd6\u03bf\u03b9 \u03b4\u1f72"
+    corr: "(\u1f08\u03b8\u03b7\u03bd\u03b1\u1fd6\u03bf\u03b9 \u03b4\u1f72"
+    evidence: "1894 p. 352 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: ACT 17:21
+    text: "\u03ba\u03b1\u03b9\u03bd\u03cc\u03c4\u03b5\u03c1\u03bf\u03bd."
+    corr: "\u03ba\u03b1\u03b9\u03bd\u03cc\u03c4\u03b5\u03c1\u03bf\u03bd.)"
+    evidence: "1894 p. 352 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: ROM 5:12
+    text: "\u1f25\u03bc\u03b1\u03c1\u03c4\u03bf\u03bd \u2014"
+    corr: "\u1f25\u03bc\u03b1\u03c1\u03c4\u03bf\u03bd\u00b7\u2014"
+    evidence: "1894 p. 397 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: ROM 9:10
+    text: "\u1f21\u03bc\u1ff6\u03bd \u2014"
+    corr: "\u1f21\u03bc\u1ff6\u03bd\u2014"
+    evidence: "1894 p. 405 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: 2CO 6:2
+    text: "\u03c3\u03c9\u03c4\u03b7\u03c1\u03af\u03b1\u03c2 \u2014"
+    corr: "\u03c3\u03c9\u03c4\u03b7\u03c1\u03af\u03b1\u03c2)\u00b7"
+    evidence: "1894 p. 459 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: 2CO 10:3
+    text: "\u03c3\u03c4\u03c1\u03b1\u03c4\u03b5\u03c5\u03cc\u03bc\u03b5\u03b8\u03b1 \u2014"
+    corr: "\u03c3\u03c4\u03c1\u03b1\u03c4\u03b5\u03c5\u03cc\u03bc\u03b5\u03b8\u03b1"
+    evidence: "1894 p. 465 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: GAL 2:6
+    text: "\u03bb\u03b1\u03bc\u03b2\u03ac\u03bd\u03b5\u03b9 \u2014 \u1f10\u03bc\u03bf\u1f76"
+    corr: "\u03bb\u03b1\u03bc\u03b2\u03ac\u03bd\u03b5\u03b9)\u2014\u1f10\u03bc\u03bf\u1f76"
+    evidence: "1894 p. 473 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: EPH 2:5
+    text: "\u03c3\u03b5\u03c3\u1ff3\u03c3\u03bc\u03ad\u03bd\u03bf\u03b9 \u2014"
+    corr: "\u03c3\u03b5\u03c3\u1ff3\u03c3\u03bc\u03ad\u03bd\u03bf\u03b9),"
+    evidence: "1894 p. 483 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: EPH 5:9
+    text: "\u1f00\u03bb\u03b7\u03b8\u03b5\u03af\u1fb3 \u2014"
+    corr: "\u1f00\u03bb\u03b7\u03b8\u03b5\u03af\u1fb3),"
+    evidence: "1894 p. 489 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: EPH 6:2
+    text: "\u1f10\u03c0\u03b1\u03b3\u03b3\u03b5\u03bb\u03af\u1fb3,"
+    corr: "\u1f10\u03c0\u03b1\u03b3\u03b3\u03b5\u03bb\u03af\u1fb3),"
+    evidence: "1894 p. 491 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: 1TI 2:7
+    text: "\u03c8\u03b5\u03cd\u03b4\u03bf\u03bc\u03b1\u03b9\u00b7 \u03b4\u03b9\u03b4\u03ac\u03c3\u03ba\u03b1\u03bb\u03bf\u03c2"
+    corr: "\u03c8\u03b5\u03cd\u03b4\u03bf\u03bc\u03b1\u03b9), \u03b4\u03b9\u03b4\u03ac\u03c3\u03ba\u03b1\u03bb\u03bf\u03c2"
+    evidence: "1894 p. 522 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: 1TI 2:10
+    text: "\u03b8\u03b5\u03bf\u03c3\u03ad\u03b2\u03b5\u03b9\u03b1\u03bd, \u03b4\u03b9"
+    corr: "\u03b8\u03b5\u03bf\u03c3\u03ad\u03b2\u03b5\u03b9\u03b1\u03bd) \u03b4\u03b9"
+    evidence: "1894 p. 522 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: HEB 7:3
+    text: "\u0398\u03b5\u03bf\u1fe6 \u2014 \u03bc\u03ad\u03bd\u03b5\u03b9"
+    corr: "\u0398\u03b5\u03bf\u1fe6), \u03bc\u03ad\u03bd\u03b5\u03b9"
+    evidence: "1894 p. 548 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: HEB 7:21
+    text: "\u039c\u03b5\u03bb\u03c7\u03b9\u03c3\u03b5\u03b4\u03ad\u03ba \u2014"
+    corr: "\u039c\u03b5\u03bb\u03c7\u03b9\u03c3\u03b5\u03b4\u03ad\u03ba)\u00b7"
+    evidence: "1894 p. 549 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: HEB 11:37
+    text: "\u03ba\u03b1\u03ba\u03bf\u03c5\u03c7\u03bf\u03cd\u03bc\u03b5\u03bd\u03bf\u03b9 \u2014"
+    corr: "\u03ba\u03b1\u03ba\u03bf\u03c5\u03c7\u03bf\u03cd\u03bc\u03b5\u03bd\u03bf\u03b9"
+    evidence: "1894 p. 559 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: 2PE 2:8
+    text: "\u1f10\u03b2\u03b1\u03c3\u03ac\u03bd\u03b9\u03b6\u03b5\u03bd\u00b7"
+    corr: "\u1f10\u03b2\u03b1\u03c3\u03ac\u03bd\u03b9\u03b6\u03b5\u03bd)\u00b7"
+    evidence: "1894 p. 583 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: REV 21:25
+    text: "\u1f10\u03ba\u03b5\u1fd6 \u2014"
+    corr: "\u1f10\u03ba\u03b5\u1fd6)\u00b7"
+    evidence: "1894 p. 644 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: LUK 1:69
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6 \u2014"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6"
+    evidence: "1894 p. 144 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: REV 16:15
+    text: "\u1f38\u03b4\u03bf\u03cd, \u1f14\u03c1\u03c7\u03bf\u03bc\u03b1\u03b9"
+    corr: "(\u1f38\u03b4\u03bf\u03cd, \u1f14\u03c1\u03c7\u03bf\u03bc\u03b1\u03b9"
+    evidence: "1894 p. 632 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: 2TI 1:18
+    text: "\u03b4\u1ff4\u03b7 \u03b1\u1f50\u03c4\u1ff7"
+    corr: "(\u03b4\u1ff4\u03b7 \u03b1\u1f50\u03c4\u1ff7"
+    evidence: "1894 p. 530 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: REV 3:8
+    text: "\u1f14\u03c1\u03b3\u03b1\u00b7 \u1f30\u03b4\u03bf\u03cd"
+    corr: "\u1f14\u03c1\u03b3\u03b1 (\u1f30\u03b4\u03bf\u03cd"
+    evidence: "1894 p. 607 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: JHN 6:23
+    text: "\u1f04\u03bb\u03bb\u03b1 \u03b4\u1f72 \u1f26\u03bb\u03b8\u03b5"
+    corr: "(\u1f04\u03bb\u03bb\u03b1 \u03b4\u1f72 \u1f26\u03bb\u03b8\u03b5"
+    evidence: "1894 p. 249 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: JHN 1:42
+    text: "\u03a0\u03ad\u03c4\u03c1\u03bf\u03c2."
+    corr: "\u03a0\u03ad\u03c4\u03c1\u03bf\u03c2)."
+    evidence: "1894 p. 246 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: 1TI 3:5
+    text: "\u1f10\u03c0\u03b9\u03bc\u03b5\u03bb\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9;"
+    corr: "\u1f10\u03c0\u03b9\u03bc\u03b5\u03bb\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9;)\u00b7"
+    evidence: "1894 p. 523 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: 1JN 1:2
+    text: "\u1f21\u03bc\u1fd6\u03bd."
+    corr: "\u1f21\u03bc\u1fd6\u03bd)\u00b7"
+    evidence: "1894 p. 587 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: REV 2:9
+    text: "\u03b5\u1f36\u00b7 \u03ba\u03b1\u1f76"
+    corr: "\u03b5\u1f36), \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 606 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29)"
+  - verse: MAT 1:17
+    text: "\u0392\u03b1\u03b2\u03c5\u03bb\u1ff6\u03bd\u03bf\u03c2, \u03b3\u03b5\u03bd\u03b5\u03b1\u1f76"
+    corr: "\u0392\u03b1\u03b2\u03c5\u03bb\u1ff6\u03bd\u03bf\u03c2 \u03b3\u03b5\u03bd\u03b5\u03b1\u1f76"
+    evidence: "1894 p. 2 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 2:3
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6\u00b7"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6."
+    evidence: "1894 p. 3 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 5:28
+    text: "\u1f51\u03bc\u1fd6\u03bd \u1f45\u03c4\u03b9"
+    corr: "\u1f51\u03bc\u1fd6\u03bd, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 11 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 6:11
+    text: "\u03c3\u03ae\u03bc\u03b5\u03c1\u03bf\u03bd."
+    corr: "\u03c3\u03ae\u03bc\u03b5\u03c1\u03bf\u03bd\u00b7"
+    evidence: "1894 p. 13 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 11:26
+    text: "\u039d\u03b1\u03af, \u1f41"
+    corr: "\u039d\u03b1\u03af \u1f41"
+    evidence: "1894 p. 28 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 12:44
+    text: "\u1f10\u03be\u1fc6\u03bb\u03b8\u03bf\u03bd. \u039a\u03b1\u1f76"
+    corr: "\u1f10\u03be\u1fc6\u03bb\u03b8\u03bf\u03bd\u00b7 \u039a\u03b1\u1f76"
+    evidence: "1894 p. 32 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 12:44
+    text: "\u03c3\u03b5\u03c3\u03b1\u03c1\u03c9\u03bc\u03ad\u03bd\u03bf\u03bd \u03ba\u03b1\u1f76"
+    corr: "\u03c3\u03b5\u03c3\u03b1\u03c1\u03c9\u03bc\u03ad\u03bd\u03bf\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 32 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 13:4
+    text: "\u1f41\u03b4\u03cc\u03bd, \u03ba\u03b1\u1f76"
+    corr: "\u1f41\u03b4\u03cc\u03bd\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 33 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 15:8
+    text: "\u03c4\u03b9\u03bc\u1fb7, \u1f21"
+    corr: "\u03c4\u03b9\u03bc\u1fb7\u00b7 \u1f21"
+    evidence: "1894 p. 40 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 21:31
+    text: "\u1f51\u03bc\u1fd6\u03bd \u1f45\u03c4\u03b9"
+    corr: "\u1f51\u03bc\u1fd6\u03bd, \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 58 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 23:39
+    text: "\u1f04\u03c1\u03c4\u03b9 \u1f15\u03c9\u03c2"
+    corr: "\u1f04\u03c1\u03c4\u03b9, \u1f15\u03c9\u03c2"
+    evidence: "1894 p. 65 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 24:4
+    text: "\u0392\u03bb\u03ad\u03c0\u03b5\u03c4\u03b5 \u03bc\u03ae"
+    corr: "\u0392\u03bb\u03ad\u03c0\u03b5\u03c4\u03b5, \u03bc\u03ae"
+    evidence: "1894 p. 65 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 24:6
+    text: "\u03b3\u03b5\u03bd\u03ad\u03c3\u03b8\u03b1\u03b9, \u1f00\u03bb\u03bb"
+    corr: "\u03b3\u03b5\u03bd\u03ad\u03c3\u03b8\u03b1\u03b9\u00b7 \u1f00\u03bb\u03bb"
+    evidence: "1894 p. 66 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 24:9
+    text: "\u1f51\u03bc\u1fb6\u03c2. \u039a\u03b1\u1f76"
+    corr: "\u1f51\u03bc\u1fb6\u03c2\u00b7 \u039a\u03b1\u1f76"
+    evidence: "1894 p. 66 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MAT 26:40
+    text: "\u03bc\u03b1\u03b8\u03b7\u03c4\u1f70\u03c2 \u03ba\u03b1\u1f76"
+    corr: "\u03bc\u03b1\u03b8\u03b7\u03c4\u1f70\u03c2, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 75 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 1:16
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6 \u03b2\u03ac\u03bb\u03bb\u03bf\u03bd\u03c4\u03b1\u03c2"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6, \u03b2\u03ac\u03bb\u03bb\u03bf\u03bd\u03c4\u03b1\u03c2"
+    evidence: "1894 p. 85 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 9:2
+    text: "\u03bc\u03cc\u03bd\u03bf\u03c5\u03c2. \u039a\u03b1\u1f76"
+    corr: "\u03bc\u03cc\u03bd\u03bf\u03c5\u03c2\u00b7 \u039a\u03b1\u1f76"
+    evidence: "1894 p. 111 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 9:2
+    text: "\u03b1\u1f50\u03c4\u1ff6\u03bd,"
+    corr: "\u03b1\u1f50\u03c4\u1ff6\u03bd\u00b7"
+    evidence: "1894 p. 111 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 10:7
+    text: "\u03bc\u03b7\u03c4\u03ad\u03c1\u03b1, \u03ba\u03b1\u1f76"
+    corr: "\u03bc\u03b7\u03c4\u03ad\u03c1\u03b1\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 115 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 10:14
+    text: "\u03bc\u03b5\u00b7 \u03ba\u03b1\u1f76"
+    corr: "\u03bc\u03b5, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 116 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 11:10
+    text: "\u0394\u03b1\u03b2\u03af\u03b4. \u1f69\u03c3\u03b1\u03bd\u03bd\u1f70"
+    corr: "\u0394\u03b1\u03b2\u03af\u03b4\u00b7 \u1f69\u03c3\u03b1\u03bd\u03bd\u1f70"
+    evidence: "1894 p. 120 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 12:19
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6."
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6\u00b7"
+    evidence: "1894 p. 124 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 13:12
+    text: "\u03b1\u1f50\u03c4\u03bf\u03cd\u03c2."
+    corr: "\u03b1\u1f50\u03c4\u03bf\u03cd\u03c2\u00b7"
+    evidence: "1894 p. 127 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 14:11
+    text: "\u03b4\u03bf\u1fe6\u03bd\u03b1\u03b9, \u03ba\u03b1\u1f76"
+    corr: "\u03b4\u03bf\u1fe6\u03bd\u03b1\u03b9\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 130 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 14:65
+    text: "\u03a0\u03c1\u03bf\u03c6\u03ae\u03c4\u03b5\u03c5\u03c3\u03bf\u03bd. \u039a\u03b1\u1f76"
+    corr: "\u03a0\u03c1\u03bf\u03c6\u03ae\u03c4\u03b5\u03c5\u03c3\u03bf\u03bd\u00b7 \u039a\u03b1\u1f76"
+    evidence: "1894 p. 134 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 15:20
+    text: "\u1f34\u03b4\u03b9\u03b1, \u03ba\u03b1\u1f76"
+    corr: "\u1f34\u03b4\u03b9\u03b1. \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 136 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: MRK 15:22
+    text: "\u03bc\u03b5\u03b8\u03b5\u03c1\u03bc\u03b7\u03bd\u03b5\u03c5\u03cc\u03bc\u03b5\u03bd\u03bf\u03bd \u039a\u03c1\u03b1\u03bd\u03af\u03bf\u03c5"
+    corr: "\u03bc\u03b5\u03b8\u03b5\u03c1\u03bc\u03b7\u03bd\u03b5\u03c5\u03cc\u03bc\u03b5\u03bd\u03bf\u03bd, \u039a\u03c1\u03b1\u03bd\u03af\u03bf\u03c5"
+    evidence: "1894 p. 136 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 6:44
+    text: "\u03b3\u03b9\u03bd\u03ce\u03c3\u03ba\u03b5\u03c4\u03b1\u03b9. \u039f\u1f50"
+    corr: "\u03b3\u03b9\u03bd\u03ce\u03c3\u03ba\u03b5\u03c4\u03b1\u03b9, \u039f\u1f50"
+    evidence: "1894 p. 163 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 8:5
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6. \u039a\u03b1\u1f76"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6\u00b7 \u039a\u03b1\u1f76"
+    evidence: "1894 p. 168 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 8:30
+    text: "\u039b\u03b5\u03b3\u03b5\u03ce\u03bd, \u1f45\u03c4\u03b9"
+    corr: "\u039b\u03b5\u03b3\u03b5\u03ce\u03bd\u00b7 \u1f45\u03c4\u03b9"
+    evidence: "1894 p. 170 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 10:16
+    text: "\u1f00\u03b8\u03b5\u03c4\u03b5\u1fd6\u00b7 \u1f41"
+    corr: "\u1f00\u03b8\u03b5\u03c4\u03b5\u1fd6. \u1f41"
+    evidence: "1894 p. 179 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 12:46
+    text: "\u03b3\u03b9\u03bd\u03ce\u03c3\u03ba\u03b5\u03b9, \u03ba\u03b1\u1f76"
+    corr: "\u03b3\u03b9\u03bd\u03ce\u03c3\u03ba\u03b5\u03b9\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 190 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 20:29
+    text: "\u03b3\u03c5\u03bd\u03b1\u1fd6\u03ba\u03b1, \u1f00\u03c0\u03ad\u03b8\u03b1\u03bd\u03b5\u03bd"
+    corr: "\u03b3\u03c5\u03bd\u03b1\u1fd6\u03ba\u03b1 \u1f00\u03c0\u03ad\u03b8\u03b1\u03bd\u03b5\u03bd"
+    evidence: "1894 p. 214 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 21:8
+    text: "\u1f24\u03b3\u03b3\u03b9\u03ba\u03b5, \u03bc\u1f74"
+    corr: "\u1f24\u03b3\u03b3\u03b9\u03ba\u03b5. \u03bc\u1f74"
+    evidence: "1894 p. 216 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 22:13
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fd6\u03c2, \u03ba\u03b1\u1f76"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fd6\u03c2\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 219 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: LUK 22:54
+    text: "\u1f00\u03c1\u03c7\u03b9\u03b5\u03c1\u03ad\u03c9\u03c2\u00b7 \u1f41"
+    corr: "\u1f00\u03c1\u03c7\u03b9\u03b5\u03c1\u03ad\u03c9\u03c2. \u1f41"
+    evidence: "1894 p. 222 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 3:29
+    text: "\u03bd\u03cd\u03bc\u03c6\u03b7\u03bd, \u03bd\u03c5\u03bc\u03c6\u03af\u03bf\u03c2"
+    corr: "\u03bd\u03cd\u03bc\u03c6\u03b7\u03bd \u03bd\u03c5\u03bc\u03c6\u03af\u03bf\u03c2"
+    evidence: "1894 p. 239 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 7:30
+    text: "\u03c0\u03b9\u03ac\u03c3\u03b1\u03b9. \u039a\u03b1\u1f76"
+    corr: "\u03c0\u03b9\u03ac\u03c3\u03b1\u03b9\u00b7 \u039a\u03b1\u1f76"
+    evidence: "1894 p. 255 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 8:3
+    text: "\u03ba\u03b1\u03c4\u03b5\u03b9\u03bb\u03b7\u03bc\u03bc\u03ad\u03bd\u03b7\u03bd\u00b7 \u03ba\u03b1\u1f76"
+    corr: "\u03ba\u03b1\u03c4\u03b5\u03b9\u03bb\u03b7\u03bc\u03bc\u03ad\u03bd\u03b7\u03bd, \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 257 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 10:18
+    text: "\u03b1\u1f50\u03c4\u03ae\u03bd. \u03a4\u03b1\u03cd\u03c4\u03b7\u03bd"
+    corr: "\u03b1\u1f50\u03c4\u03ae\u03bd\u00b7 \u03a4\u03b1\u03cd\u03c4\u03b7\u03bd"
+    evidence: "1894 p. 266 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 11:32
+    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6 \u03bb\u03ad\u03b3\u03bf\u03c5\u03c3\u03b1"
+    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6, \u03bb\u03ad\u03b3\u03bf\u03c5\u03c3\u03b1"
+    evidence: "1894 p. 270 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 14:17
+    text: "\u03b1\u1f50\u03c4\u03cc. \u1f59\u03bc\u03b5\u1fd6\u03c2"
+    corr: "\u03b1\u1f50\u03c4\u03cc\u00b7 \u1f59\u03bc\u03b5\u1fd6\u03c2"
+    evidence: "1894 p. 279 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: JHN 19:23
+    text: "\u03c7\u03b9\u03c4\u1ff6\u03bd\u03b1. \u1f2e\u03bd"
+    corr: "\u03c7\u03b9\u03c4\u1ff6\u03bd\u03b1\u00b7 \u1f2e\u03bd"
+    evidence: "1894 p. 292 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 5:8
+    text: "\u1f00\u03c0\u03ad\u03b4\u03bf\u03c3\u03b8\u03b5; \u1f29"
+    corr: "\u1f00\u03c0\u03ad\u03b4\u03bf\u03c3\u03b8\u03b5. \u1f29"
+    evidence: "1894 p. 311 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 13:4
+    text: "\u03a3\u03b5\u03bb\u03b5\u03cd\u03ba\u03b5\u03b9\u03b1\u03bd\u00b7 \u1f10\u03ba\u03b5\u1fd6\u03b8\u03ad\u03bd"
+    corr: "\u03a3\u03b5\u03bb\u03b5\u03cd\u03ba\u03b5\u03b9\u03b1\u03bd, \u1f10\u03ba\u03b5\u1fd6\u03b8\u03ad\u03bd"
+    evidence: "1894 p. 337 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ACT 28:26
+    text: "\u1f34\u03b4\u03b7\u03c4\u03b5."
+    corr: "\u1f34\u03b4\u03b7\u03c4\u03b5\u00b7"
+    evidence: "1894 p. 387 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: ROM 9:32
+    text: "\u03bd\u03cc\u03bc\u03bf\u03c5\u00b7 \u03c0\u03c1\u03bf\u03c3\u03ad\u03ba\u03bf\u03c8\u03b1\u03bd"
+    corr: "\u03bd\u03cc\u03bc\u03bf\u03c5. \u03c0\u03c1\u03bf\u03c3\u03ad\u03ba\u03bf\u03c8\u03b1\u03bd"
+    evidence: "1894 p. 406 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 9:12
+    text: "\u03c4\u03b1\u03cd\u03c4\u1fc3, \u1f00\u03bb\u03bb\u1f70"
+    corr: "\u03c4\u03b1\u03cd\u03c4\u1fc3\u00b7 \u1f00\u03bb\u03bb\u1f70"
+    evidence: "1894 p. 434 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 12:3
+    text: "\u03b5\u1f30\u03c0\u03b5\u1fd6\u03bd, \u039a\u03cd\u03c1\u03b9\u03bf\u03bd"
+    corr: "\u03b5\u1f30\u03c0\u03b5\u1fd6\u03bd \u039a\u03cd\u03c1\u03b9\u03bf\u03bd"
+    evidence: "1894 p. 439 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 12:14
+    text: "\u03bc\u03ad\u03bb\u03bf\u03c2 \u1f00\u03bb\u03bb\u1f70"
+    corr: "\u03bc\u03ad\u03bb\u03bf\u03c2, \u1f00\u03bb\u03bb\u1f70"
+    evidence: "1894 p. 440 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1CO 15:48
+    text: "\u03c7\u03bf\u03ca\u03ba\u03bf\u03af, \u03ba\u03b1\u1f76"
+    corr: "\u03c7\u03bf\u03ca\u03ba\u03bf\u03af\u00b7 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 448 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 1:10
+    text: "\u1fe5\u03cd\u03c3\u03b5\u03c4\u03b1\u03b9,"
+    corr: "\u1fe5\u03cd\u03c3\u03b5\u03c4\u03b1\u03b9\u00b7"
+    evidence: "1894 p. 452 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 3:7
+    text: "\u03ba\u03b1\u03c4\u03b1\u03c1\u03b3\u03bf\u03c5\u03bc\u03ad\u03bd\u03b7\u03bd,"
+    corr: "\u03ba\u03b1\u03c4\u03b1\u03c1\u03b3\u03bf\u03c5\u03bc\u03ad\u03bd\u03b7\u03bd\u00b7"
+    evidence: "1894 p. 455 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 4:16
+    text: "\u1f10\u03ba\u03ba\u03b1\u03ba\u03bf\u1fe6\u03bc\u03b5\u03bd, \u1f00\u03bb\u03bb"
+    corr: "\u1f10\u03ba\u03ba\u03b1\u03ba\u03bf\u1fe6\u03bc\u03b5\u03bd\u00b7 \u1f00\u03bb\u03bb"
+    evidence: "1894 p. 457 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 11:22
+    text: "\u039a\u1f00\u03b3\u03ce. \u1f38\u03c3\u03c1\u03b1\u03b7\u03bb\u1fd6\u03c4\u03b1\u03af"
+    corr: "\u039a\u1f00\u03b3\u03ce\u00b7 \u1f38\u03c3\u03c1\u03b1\u03b7\u03bb\u1fd6\u03c4\u03b1\u03af"
+    evidence: "1894 p. 467 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 11:22
+    text: "\u039a\u1f00\u03b3\u03ce."
+    corr: "\u039a\u1f00\u03b3\u03ce\u00b7"
+    evidence: "1894 p. 467 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 11:23
+    text: "\u1f10\u03b3\u03ce. \u1f18\u03bd"
+    corr: "\u1f10\u03b3\u03ce\u00b7 \u1f18\u03bd"
+    evidence: "1894 p. 467 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 2CO 11:23
+    text: "\u03c0\u03bf\u03bb\u03bb\u03ac\u03ba\u03b9\u03c2,"
+    corr: "\u03c0\u03bf\u03bb\u03bb\u03ac\u03ba\u03b9\u03c2."
+    evidence: "1894 p. 467 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1TH 5:7
+    text: "\u03bc\u03b5\u03b8\u03c5\u03c3\u03ba\u03cc\u03bc\u03b5\u03bd\u03bf\u03b9, \u03bd\u03c5\u03ba\u03c4\u1f78\u03c2"
+    corr: "\u03bc\u03b5\u03b8\u03c5\u03c3\u03ba\u03cc\u03bc\u03b5\u03bd\u03bf\u03b9 \u03bd\u03c5\u03ba\u03c4\u1f78\u03c2"
+    evidence: "1894 p. 515 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: 1TI 5:18
+    text: "\u03c6\u03b9\u03bc\u03ce\u03c3\u03b5\u03b9\u03c2\u00b7 \u03ba\u03b1\u03af"
+    corr: "\u03c6\u03b9\u03bc\u03ce\u03c3\u03b5\u03b9\u03c2. \u03ba\u03b1\u03af"
+    evidence: "1894 p. 526 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: TIT 1:14
+    text: "\u03bc\u03cd\u03b8\u03bf\u03b9\u03c2, \u03ba\u03b1\u1f76"
+    corr: "\u03bc\u03cd\u03b8\u03bf\u03b9\u03c2 \u03ba\u03b1\u1f76"
+    evidence: "1894 p. 536 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: HEB 8:2
+    text: "\u1f04\u03bd\u03b8\u03c1\u03c9\u03c0\u03bf\u03c2\u00b7"
+    corr: "\u1f04\u03bd\u03b8\u03c1\u03c9\u03c0\u03bf\u03c2."
+    evidence: "1894 p. 550 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 3:7
+    text: "\u1f00\u03bd\u03bf\u03af\u03b3\u03b5\u03b9."
+    corr: "\u1f00\u03bd\u03bf\u03af\u03b3\u03b5\u03b9\u00b7"
+    evidence: "1894 p. 607 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+  - verse: REV 21:17
+    text: "\u1f00\u03b3\u03b3\u03ad\u03bb\u03bf\u03c5."
+    corr: "\u1f00\u03b3\u03b3\u03ad\u03bb\u03bf\u03c5\u00b7"
+    evidence: "1894 p. 643 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
