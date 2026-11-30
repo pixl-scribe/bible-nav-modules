@@ -1,6 +1,6 @@
 Words 140628, tagged 140628 (100.00%).
 
-Scrivener readings put in from grctr's notes and corrections (693):
+Scrivener readings put in from grctr's notes and corrections (692):
 MAT 2:11: εὗρον -> εἶδον
 MAT 2:23: Ναζαρέτ -> Ναζαρέθ
 MAT 4:13: Ναζαρέτ -> Ναζαρέθ
@@ -421,7 +421,6 @@ ROM 9:32: νόμου· προσέκοψαν -> νόμου. προσέκοψαν 
 1CO 7:11: ἐὰν -> (ἐὰν (1894 p. 429 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 1CO 7:11: καταλλαγήτω — καὶ -> καταλλαγήτω)· καὶ (1894 p. 430 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 1CO 7:12: λέγω, οὐχ -> λέγω. οὐχ (1894 p. 430 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
-1CO 7:37: αὐτοῦ, τοῦ -> αὐτοῦ τοῦ (1894 p. 431 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 1CO 8:5: οὐρανῷ εἴτε -> οὐρανῷ, εἴτε (1894 p. 432 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 1CO 9:26: τρέχω ὡς -> τρέχω, ὡς (1894 p. 435 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 1CO 10:28: ἐσθίετε δι -> ἐσθίετε, δι (1894 p. 437 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))

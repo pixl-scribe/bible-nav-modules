@@ -1340,10 +1340,6 @@ corrections:
     text: "\u03bb\u03ad\u03b3\u03c9, \u03bf\u1f50\u03c7"
     corr: "\u03bb\u03ad\u03b3\u03c9. \u03bf\u1f50\u03c7"
     evidence: "1894 p. 430 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
-  - verse: 1CO 7:37
-    text: "\u03b1\u1f50\u03c4\u03bf\u1fe6, \u03c4\u03bf\u1fe6"
-    corr: "\u03b1\u1f50\u03c4\u03bf\u1fe6 \u03c4\u03bf\u1fe6"
-    evidence: "1894 p. 431 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation)"
   - verse: 1CO 8:5
     text: "\u03bf\u1f50\u03c1\u03b1\u03bd\u1ff7 \u03b5\u1f34\u03c4\u03b5"
     corr: "\u03bf\u1f50\u03c1\u03b1\u03bd\u1ff7, \u03b5\u1f34\u03c4\u03b5"
