@@ -3,16 +3,20 @@ abbreviation: TR
 description: |
   The Greek New Testament according to the text followed in the Authorised
   Version (F. H. A. Scrivener, Cambridge, 1894), with Maurice A. Robinson's
-  Strong's numbers and grammar tags on every word.
+  Strong's numbers and grammar tags, and a dictionary form from STEPBible's
+  TAGNT, on every word.
 moduleType: bible
 year: 1894
 fetchId: grc_scrivener
 language: Greek, Ancient
 languageCode: grc
-license: "Public domain. Text: eBible.org grctr (Robert Adam Boyd, 2022), https://ebible.org/details.php?id=grctr, with Scrivener's readings from its notes and corrections checked in the 1894 printing. Strong's numbers and grammar tags: Maurice A. Robinson's parsed Textus Receptus, https://github.com/byztxt/greektext-textus-receptus (public domain). See PROVENANCE.md."
+license: "Public domain. Text: eBible.org grctr (Robert Adam Boyd, 2022), https://ebible.org/details.php?id=grctr, with Scrivener's readings from its notes and corrections checked in the 1894 printing. Strong's numbers and grammar tags: Maurice A. Robinson's parsed Textus Receptus, https://github.com/byztxt/greektext-textus-receptus (public domain). Dictionary forms (lemmas): Data created by www.STEPBible.org based on work at Tyndale House Cambridge, from TAGNT, https://STEPBible.github.io/STEPBible-Data (CC BY 4.0), matched to this text's words; some given by hand in lemmas.yaml. See PROVENANCE.md."
 version: 1.0.0
 # The exact edition, and where its source came from, for the signed manifest.
 edition: "Scrivener's 1894 Textus Receptus, from eBible.org grctr (2026-10-30 release) with its Scrivener readings and corrections checked in the 1894 printing, tagged from Robinson's parsed TR"
 source: "USFM from eBible.org grctr_usfm.zip of 2026-10-30 (SHA-256 b4cc28071c64994b481038ff0f5702d3b8ce77883300ad3700f8438d417de00f), converted to USX with usfmtc 0.4.10; Robinson's UTR files at byztxt/greektext-textus-receptus commit 33af6e9361f8; built by tools/build-scrivener.py; see assets/grc_scrivener/PROVENANCE.md"
 testamentsIncluded:
   - NT
+# Every word carries its dictionary form (lemma) and grammar tag; generate
+# fails if one doesn't.
+requireWordData: true

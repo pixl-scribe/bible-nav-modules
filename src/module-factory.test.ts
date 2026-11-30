@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 import ModuleFactory from './module-factory';
-import { Book, Verse } from './model/book';
+import { Book, Verse, VerseChild } from './model/book';
 
 /** A book whose chapters have these numbers of verses. */
 function book(code: string, counts: number[]): Book {
@@ -49,6 +49,60 @@ describe('verse counts', () => {
       () =>
         ModuleFactory.checkVerseCounts(book('3JN', [14]), kjv, { '3JN 1': 14 }),
       /no difference/
+    );
+  });
+});
+
+describe('word data (requireWordData)', () => {
+  const tagged = (children: VerseChild[]): Book => ({
+    name: 'Test',
+    code: 'TST',
+    header: 'Test',
+    toc1: 'Test',
+    toc2: 'Test',
+    toc3: 'Tst',
+    mt1: 'Test',
+    chapters: [
+      {
+        nbr: 1,
+        sid: 'TST 1',
+        paragraphs: [
+          {
+            style: 'p',
+            verses: [{ nbr: 1, sid: 'TST 1:1', children, raw: '' }],
+          },
+        ],
+      },
+    ],
+  });
+  const word = (extra: object) => ({
+    style: 'w' as const,
+    strong: 'G3056',
+    txt: 'logos',
+    ...extra,
+  });
+
+  test('every word with a lemma and a tag passes', () => {
+    ModuleFactory.checkWordData(
+      tagged([word({ lemma: 'logos', morph: 'N-NSM' }), ', '])
+    );
+  });
+
+  test('a word without a lemma, or letters outside a word, fail', () => {
+    assert.throws(
+      () => ModuleFactory.checkWordData(tagged([word({ morph: 'N-NSM' })])),
+      /"logos" has no lemma/
+    );
+    assert.throws(
+      () => ModuleFactory.checkWordData(tagged([word({ lemma: 'logos' })])),
+      /has no grammar tag/
+    );
+    assert.throws(
+      () =>
+        ModuleFactory.checkWordData(
+          tagged([word({ lemma: 'logos', morph: 'N-NSM' }), ' kai'])
+        ),
+      /untagged "kai"/
     );
   });
 });

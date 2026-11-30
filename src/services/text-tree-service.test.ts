@@ -66,11 +66,26 @@ describe('encoding', () => {
     );
   });
 
+  test('a word with a lemma: lemma, morph, strong in name order', () => {
+    const items = itemsFromStored([
+      { style: 'w', strong: 'G3056', lemma: 'logos', morph: 'N-NSM', txt: 'x' },
+    ]);
+    assert.deepEqual(
+      encodeItems(items),
+      hex(`00000001
+        65 00000001 ${ascii('w')}
+          00000003 00000005 ${ascii('lemma')} 00000005 ${ascii('logos')}
+                   00000005 ${ascii('morph')} 00000005 ${ascii('N-NSM')}
+                   00000006 ${ascii('strong')} 00000005 ${ascii('G3056')}
+          00000001 74 00000001 ${ascii('x')}`)
+    );
+  });
+
   test('a word with an unknown key fails rather than being hashed without it', () => {
     assert.throws(
       () =>
         itemsFromStored([
-          { style: 'w', strong: 'G1', lemma: 'x', txt: 'x' } as never,
+          { style: 'w', strong: 'G1', gloss: 'x', txt: 'x' } as never,
         ]),
       /unexpected word content/
     );
@@ -184,6 +199,7 @@ const USX = (parts: {
   closing?: string;
   strong?: boolean;
   morph?: string;
+  lemma?: string;
   note?: boolean;
   red?: boolean;
   bookTitle?: string;
@@ -191,8 +207,8 @@ const USX = (parts: {
   const word =
     parts.strong === false
       ? 'LORD'
-      : parts.morph
-        ? `<char style="w" strong="H3068" x-morph="${parts.morph}">LORD</char>`
+      : parts.morph || parts.lemma
+        ? `<char style="w"${parts.lemma ? ` lemma="${parts.lemma}"` : ''} strong="H3068"${parts.morph ? ` x-morph="${parts.morph}"` : ''}>LORD</char>`
         : '<char style="w" strong="H3068">LORD</char>';
   const note =
     parts.note === false
@@ -329,6 +345,17 @@ describe('moduleRoots', () => {
     );
   });
 
+  test('a lemma changes the content root only, and makes format 3', () => {
+    const base = roots({});
+    const withLemma = roots({ lemma: 'YHWH' });
+    assert.equal(withLemma.textRoot, base.textRoot);
+    assert.notEqual(withLemma.contentRoot, base.contentRoot);
+    assert.equal(
+      formatVersionOfFile(path.join(dir, `test-${count - 1}.db`)),
+      3
+    );
+  });
+
   test('the independent Python checker gives the same roots', (t) => {
     try {
       execFileSync('python3', ['--version']);
@@ -340,6 +367,7 @@ describe('moduleRoots', () => {
       {},
       { strong: false, red: false, closing: 'Fin.' },
       { morph: 'V-PAI-2P|V-PAM-2P' },
+      { morph: 'N-NSM', lemma: 'YHWH elohim' },
     ]) {
       const expected = roots(parts);
       const dbFile = path.join(dir, `test-${count - 1}.db`);

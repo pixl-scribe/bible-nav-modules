@@ -1,15 +1,17 @@
 /**
  * A word with a Strong's number, or several separated by spaces (a word the
- * source counts as two, such as ouketi), and optionally its grammar tag
+ * source counts as two, such as ouketi), optionally its dictionary form
+ * (USX `lemma`; several separated by spaces, as for the numbers), and its grammar tag
  * (USX `x-morph`; Robinson's codes for the Greek). In `morph`, `|`
  * separates possible parsings of one word and `+` the parts of a word the
- * source counts as two. `morph` and several numbers need format 3.
+ * source counts as two. `lemma`, `morph` and several numbers need format 3.
  * See https://ubsicap.github.io/usx/charstyles.html#w
  */
 export interface GlossaryWord {
   style: 'w';
   txt: string;
   strong: string;
+  lemma?: string;
   morph?: string;
 }
 

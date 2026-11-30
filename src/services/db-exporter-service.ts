@@ -14,11 +14,12 @@ import fs from 'fs';
 export const MODULE_FORMAT_VERSION = 2;
 
 /**
- * 3: a word (`w`) may also carry `morph`, its grammar tag, and its `strong`
+ * 3: a word (`w`) may also carry `lemma`, its dictionary form, and `morph`,
+ * its grammar tag, and its `strong`
  * may hold several numbers separated by spaces. Written only by modules that
  * use either, so the others stay format 2 and rebuild byte for byte, and an
  * older reader refuses a format-3 module as too new rather than computing a
- * different content root by skipping `morph`.
+ * different content root by skipping `lemma` or `morph`.
  */
 export const WORD_DATA_FORMAT_VERSION = 3;
 
@@ -30,12 +31,16 @@ export const BIBLE_FORMAT_VERSIONS = [
 
 type JsonChild = string | { style: string; [key: string]: unknown };
 
-/** True if stored content has a word with `morph` or several numbers. */
+/** True if stored content has a word with `lemma`, `morph` or several numbers. */
 export function usesWordData(children: JsonChild[]): boolean {
   return children.some((child) => {
     if (typeof child === 'string') return false;
     if (child.style === 'w') {
-      return 'morph' in child || String(child.strong).includes(' ');
+      return (
+        'lemma' in child ||
+        'morph' in child ||
+        String(child.strong).includes(' ')
+      );
     }
     return usesWordData((child.children as JsonChild[]) ?? []);
   });

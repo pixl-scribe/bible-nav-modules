@@ -27,6 +27,7 @@ type StoredChild =
       style: string;
       txt?: string;
       strong?: string;
+      lemma?: string;
       morph?: string;
       children?: StoredChild[];
     };
@@ -48,7 +49,7 @@ function storedMarkup(children: StoredChild[]): string {
       if (typeof child === 'string') return child;
       const name =
         child.style === 'w'
-          ? `w:${child.strong}${child.morph === undefined ? '' : `:${child.morph}`}`
+          ? `w:${child.strong}${child.lemma === undefined ? '' : `:L=${child.lemma}`}${child.morph === undefined ? '' : `:${child.morph}`}`
           : (child.style as string);
       const inner =
         child.style === 'w'

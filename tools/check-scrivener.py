@@ -17,10 +17,14 @@ its own reader. It confirms:
    where corrections.yaml divides a word, the parts may repeat the tag of
    the one Robinson word they spell).
 3. Layout: the KJV's New Testament verses, each once, in order.
-4. Locked inputs: robinson/ matches its SHA256SUMS.
+4. Lemmas: every word has one (or one per part), and each is a dictionary
+   form STEPBible's TAGNT gives this word somewhere (same spelling, or
+   Robinson's Strong's number), unless lemmas.yaml gives it for that word.
+5. Locked inputs: robinson/ and tagnt/ match their SHA256SUMS.
 
     tools/venv/bin/python -I tools/check-scrivener.py
 """
+import collections
 import hashlib
 import os
 import re
@@ -28,12 +32,14 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import unicodedata
 import zipfile
 from pathlib import Path
 
 import yaml
 
 BASE = Path('assets/grc_scrivener')
+lemmas = {}
 FINGERPRINT = '54D714D76956DA6673DC1EEA5F62009D93505F26'
 ROB = {'MAT': 'MT', 'MRK': 'MR', 'LUK': 'LU', 'JHN': 'JOH', 'ACT': 'AC', 'ROM': 'RO',
        'GAL': 'GA', '1JN': '1JO', '2JN': '2JO', '3JN': '3JO', 'JUD': 'JUDE', 'REV': 'RE'}
@@ -133,6 +139,7 @@ def grctr_verses(usfx):
 
 def ours():
     verses, subs, tags, order = {}, {}, {}, []
+    global lemmas
     for code in NT:
         xml = (BASE / f'{code.lower()}.usx').read_text('utf-8')
         for m in re.finditer(r'<verse style="v" number="\d+" sid="([^"]+)" />(.*?)<verse eid="\1" />'
@@ -142,6 +149,7 @@ def ours():
                 order.append(sid)
                 verses[sid] = re.sub(r'<[^>]+>', '', m.group(2)).replace('&amp;', '&')
                 tags[sid] = re.findall(r'strong="([^"]+)" x-morph="([^"]+)"', m.group(2))
+                lemmas[sid] = re.findall(r'<char style="w"(?: lemma="([^"]*)")? strong="([^"]+)"[^>]*>([^<]+)<', m.group(2))
                 last = sid
             else:
                 subs[last] = re.sub(r'<[^>]+>', '', m.group(3))
@@ -181,6 +189,45 @@ def robinson(code):
                     nums.append(g)
             pairs[ch].append((nums, w['t']))
     return pairs
+
+
+def plainish(word):
+    w = unicodedata.normalize('NFD', word.lower())
+    w = ''.join(c for c in w if not unicodedata.combining(c)).replace('\u03c2', '\u03c3')
+    return re.sub('[\u03bd]$', '', w)
+
+
+def tagnt_lemmas():
+    """{lemma: (set of plain spellings, set of numbers)} from TAGNT, read
+    independently of the builder: the Greek column, the TR's spelling in the
+    spelling-variant column, the dStrongs and the dictionary-form column."""
+    folder = BASE / 'tagnt'
+    sums = {}
+    for line in (folder / 'SHA256SUMS').read_text().split('\n'):
+        if line:
+            h, name = line.split('  ', 1)
+            sums[name] = h
+    seen = collections.defaultdict(lambda: (set(), set()))
+    for name, h in sums.items():
+        data = (folder / name).read_bytes()
+        if hashlib.sha256(data).hexdigest() != h:
+            problem(f'tagnt/{name} does not match SHA256SUMS')
+            continue
+        for line in data.decode('utf-8-sig').split('\n'):
+            cols = line.rstrip('\r').split('\t')
+            if len(cols) < 8 or not re.match(r'[1-3]?[A-Z][a-z]+\.\d+\.\d+#', cols[0]):
+                continue
+            forms = {plainish(''.join(re.findall(r'[^\W\d_]+', cols[1].split('(')[0])))}
+            for seg in cols[7].split(';'):
+                if ':' in seg:
+                    forms.add(plainish(''.join(re.findall(r'[^\W\d_]+', seg.split(':', 1)[1]))))
+            nums = {'G%04d' % int(n) for n in re.findall(r'G(\d+)', cols[3])}
+            for part in cols[4].split(' + '):
+                for lemma in re.sub(r'\(\d+\)', '', part.split('=')[0].split(',')[0]).split():
+                    lemma = unicodedata.normalize('NFC', lemma)
+                    seen[lemma][0].update(forms)
+                    seen[lemma][1].update(nums)
+    return seen
 
 
 def main():
@@ -285,6 +332,33 @@ def main():
                     break
                 last = (sid, strong, morph) if span == 1 else None
     print(f'Tags: {tagged} tagged words checked against Robinson.')
+    fixed = {}
+    path = BASE / 'lemmas.yaml'
+    for e in (yaml.safe_load(path.read_text('utf-8')) or {}).get('lemmas', []) if path.exists() else []:
+        fixed[(e['verse'], int(e['word']))] = (e['text'], e['lemma'])
+    seen = tagnt_lemmas()
+    checked = from_list = 0
+    for sid in order:
+        for n, (lemma, strong, word) in enumerate(lemmas.get(sid, [])):
+            if not lemma:
+                problem(f'{sid}: "{word}" has no lemma')
+                continue
+            if (sid, n) in fixed:
+                text, given = fixed.pop((sid, n))
+                if (text, given) != (word, lemma):
+                    problem(f'{sid} word {n}: lemmas.yaml gives {text} {given}, the text has {word} {lemma}')
+                from_list += 1
+                continue
+            nums, form = set(strong.split()), plainish(word)
+            for part in lemma.split():
+                forms, numbers = seen.get(part, (set(), set()))
+                if not (numbers & nums or form in forms
+                        or any(f and (f in form or form in f) for f in forms)):
+                    problem(f'{sid}: lemma {part} of "{word}" ({strong}) is not one TAGNT gives this word')
+            checked += 1
+    for (sid, n), (text, _) in fixed.items():
+        problem(f'lemmas.yaml: {sid} word {n} ({text}) is not in the text')
+    print(f'Lemmas: {checked} checked against TAGNT, {from_list} from lemmas.yaml.')
     if problems:
         sys.exit(f'check-scrivener: {len(problems)} problems')
     print('check-scrivener: all good.')

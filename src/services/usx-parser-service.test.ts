@@ -250,8 +250,36 @@ describe('words with grammar tags (format 3)', () => {
     ]);
   });
 
+  test('a word keeps its lemma, stored before its tag', () => {
+    const book = parser.parseBookXml(
+      usx(
+        verse(
+          '<char style="w" lemma="ou eti" strong="G3756 G2089" x-morph="PRT-N+ADV">ouketi</char>'
+        )
+      )
+    );
+    const [word] = findVerse(book, 'TST 1:1').children;
+    assert.deepEqual(word, {
+      style: 'w',
+      strong: 'G3756 G2089',
+      lemma: 'ou eti',
+      morph: 'PRT-N+ADV',
+      txt: 'ouketi',
+    });
+    assert.deepEqual(Object.keys(word as object), [
+      'style',
+      'strong',
+      'lemma',
+      'morph',
+      'txt',
+    ]);
+  });
+
   test('a malformed tag or number fails', () => {
     for (const attrs of [
+      'strong="G1" lemma=""',
+      'strong="G1" lemma="a  b"',
+      'strong="G1" lemma="a1"',
       'strong="G1" x-morph="N-NSM N-ASM"',
       'strong="G1" x-morph=""',
       'strong="G1  G2"',

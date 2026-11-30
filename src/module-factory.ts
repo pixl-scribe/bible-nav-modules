@@ -10,7 +10,7 @@ import { VerseCountService } from './services/verse-count-service';
 import ModuleConfigService from './services/module-config-service';
 import { verifyModule } from './services/module-verifier-service';
 import { TestamentVerseCounts } from './model/bible-verse-counts';
-import { Book, Paragraph } from './model/book';
+import { Book, Paragraph, VerseChild } from './model/book';
 import { moduleRoots } from './services/text-tree-service';
 import {
   buildManifest,
@@ -311,11 +311,49 @@ export default class ModuleFactory {
           chapters,
           config.verseCountDifferences
         );
+        if (config.requireWordData) ModuleFactory.checkWordData(book);
         ModuleFactory.exportBook(dbExporter, testament, book, position);
       }
     }
 
     dbExporter.close();
+  }
+
+  /**
+   * Fails unless every word of the book's text carries a lemma and a grammar
+   * tag (config requireWordData): letters outside a tagged word, or a word
+   * without either, stop the module being generated.
+   */
+  public static checkWordData(book: Book): void {
+    const problems: string[] = [];
+    const walk = (where: string, items: VerseChild[]): void => {
+      for (const item of items) {
+        if (typeof item === 'string') {
+          if (/\p{L}/u.test(item))
+            problems.push(`${where}: untagged "${item.trim()}"`);
+        } else if (item.style === 'w') {
+          if (item.lemma === undefined || item.morph === undefined) {
+            problems.push(
+              `${where}: "${item.txt}" has no ${item.lemma === undefined ? 'lemma' : 'grammar tag'}`
+            );
+          }
+        } else if (item.style !== 'f') {
+          walk(where, item.children as VerseChild[]);
+        }
+      }
+    };
+    for (const chapter of book.chapters) {
+      for (const paragraph of chapter.paragraphs) {
+        if (paragraph.heading)
+          walk(`${chapter.sid} heading`, paragraph.heading.children);
+        for (const verse of paragraph.verses) walk(verse.sid, verse.children);
+      }
+    }
+    if (problems.length > 0) {
+      throw new Error(
+        `${book.code}: ${problems.length} words lack a lemma or grammar tag (requireWordData):\n  ${problems.slice(0, 20).join('\n  ')}`
+      );
+    }
   }
 
   /**

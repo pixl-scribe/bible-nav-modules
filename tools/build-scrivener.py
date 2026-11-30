@@ -36,7 +36,18 @@ What this does, verse by verse:
    listed in order (ouketi: G3756 G2089, PRT-N+ADV); where the 1894
    prints as two or three words one word of his (me pws), each part
    carries his whole word's numbers and tag (G3381, CONJ).
-4. Lays the text out in the KJV's paragraphs (whole verses only), as
+4. Gives every word its dictionary form (lemma) from STEPBible's TAGNT
+   (tagnt/, CC BY 4.0; see tagnt/SOURCE.md), matched verse by verse: by
+   spelling in TAGNT's TR words (accents and breathings kept apart, so
+   aute/haute and ho/ho with an accent don't meet, unless TAGNT's number is
+   Robinson's), then words joined or divided differently, then TAGNT's TR
+   spelling or other editions in the verse, then the spelling or number
+   elsewhere (a lemma found by spelling alone must be one TAGNT gives
+   Robinson's number). A word TAGNT counts as two gets both lemmas, space
+   separated. lemmas.yaml gives the rest, words only the TR has, and
+   overrides TAGNT where its lemma is wrong; generate refuses a word
+   without a lemma (config requireWordData).
+5. Lays the text out in the KJV's paragraphs (whole verses only), as
    Webster's was: grctr's own layout is Boyd's (verses split across poetic
    lines), not Scrivener's. grctr's 14 subscriptions to the epistles
    ("Pros Rhomaious egraphe apo Korinthou ...") are left out: Scrivener's
@@ -444,6 +455,227 @@ def tag_chapter(verses, robinson, report):
             v.items[n] = ('t', it[1])
 
 
+# --------------------------------------------------------------- lemmas --
+
+TAGNT_FILES = ('TAGNT Mat-Jhn.txt', 'TAGNT Act-Rev.txt')
+TAGNT_BOOKS = {'Mat': 'MAT', 'Mrk': 'MRK', 'Luk': 'LUK', 'Jhn': 'JHN', 'Act': 'ACT', 'Rom': 'ROM',
+               '1Co': '1CO', '2Co': '2CO', 'Gal': 'GAL', 'Eph': 'EPH', 'Php': 'PHP', 'Col': 'COL',
+               '1Th': '1TH', '2Th': '2TH', '1Ti': '1TI', '2Ti': '2TI', 'Tit': 'TIT', 'Phm': 'PHM',
+               'Heb': 'HEB', 'Jas': 'JAS', '1Pe': '1PE', '2Pe': '2PE', '1Jn': '1JN', '2Jn': '2JN',
+               '3Jn': '3JN', 'Jud': 'JUD', 'Rev': 'REV'}
+
+def plain(word):
+    """A word with no accents or breathings, for matching spellings."""
+    w = ''.join(c for c in unicodedata.normalize('NFD', word.lower())
+                if not unicodedata.combining(c)).replace('ς', 'σ')
+    if w in ('ουτωσ', 'ουτω'):
+        return 'ουτω'
+    return re.sub(r'(?<=[ει])ν$', '', w)
+
+
+def breathed(word):
+    """A word keeping its breathing, letters and which accent it carries
+    (grave written as acute), so that look-alikes such as aute and haute,
+    ou and hou, ho and ho with an accent, stay apart."""
+    w = unicodedata.normalize('NFD', word.lower()).replace(chr(0x300), chr(0x301))
+    w = ''.join(c for c in w if c not in (chr(0x345), chr(0x308)))
+    w = re.sub(r'(?<=[ει])ν$', '', w.replace('ς', 'σ'))
+    return 'ουτω' if w in ('ουτωσ', 'ουτω') else w
+
+
+def editions(text):
+    """'NA28+TR»1+Byz' -> {'NA28', 'TR', 'Byz'} (» « mark a moved word)."""
+    return {re.sub(r'[»«].*', '', e).strip() for e in text.split('+')}
+
+
+def letters(text):
+    return ''.join(WORD.findall(text))
+
+
+def read_tagnt():
+    """{sid: [row]} from STEPBible's TAGNT. Each row: form (plain), full
+    (accented), nums, lemma (list: a word TAGNT counts as two has two),
+    tr (in Scrivener's 1894), src ('main', 'spelling' = the TR's spelling of
+    the word, 'meaning' = a different word in the TR, lemma to be found)."""
+    folder = HERE / 'tagnt'
+    sums = dict(reversed(line.split('  ', 1)) for line in
+                (folder / 'SHA256SUMS').read_text().splitlines() if line)
+    rows = collections.defaultdict(list)
+    for name in TAGNT_FILES:
+        data = (folder / name).read_bytes()
+        if sums.get(name) != sha256(data):
+            fail(f'tagnt/{name} does not match SHA256SUMS (see tagnt/SOURCE.md)')
+        for line in data.decode('utf-8-sig').splitlines():
+            r = line.split('\t')
+            m = re.match(r'([1-3]?[A-Z][a-z]+)\.(\d+)\.(\d+)#\d+=', r[0])
+            if not m:
+                continue
+            if len(r) < 8:
+                fail(f'TAGNT row {r[0]} has too few columns')
+            sid = f'{TAGNT_BOOKS[m.group(1)]} {m.group(2)}:{m.group(3)}'
+            greek = letters(re.sub(r'\(.*', '', r[1]))
+            nums = [f'G{int(n):04d}' for n in re.findall(r'G(\d+)', r[3])]
+            # 'ἰός (2)' is a homograph number; 'μαρὰνα θά' is two words
+            lemma = [w for p in r[4].split(' + ')
+                     for w in re.sub(r'\(\d+\)', '', p.split('=')[0].split(',')[0]).split()]
+            lemma = [unicodedata.normalize('NFC', w) for w in lemma]
+            if not nums or not all(lemma) or len(re.findall(r'G\d+', r[3])) != len(r[3].split('+')):
+                fail(f'TAGNT row {r[0]}: cannot read {r[3]!r} / {r[4]!r}')
+            row = {'full': greek, 'form': plain(greek), 'nums': nums, 'lemma': lemma,
+                   'tr': 'TR' in editions(r[5]), 'src': 'main', 'ref': r[0].split('=')[0]}
+            for seg in r[7].split(';'):
+                mm = re.match(r'\s*\+?([\w+»«]+):\s*(.+?)\s*$', seg)
+                if mm and 'TR' in editions(mm.group(1)):
+                    spelt = letters(mm.group(2))
+                    row = dict(row, src='spelling', alt=row['form'], full=spelt, form=plain(spelt))
+            rows[sid].append(row)
+            for seg in r[6].split(';'):
+                mm = re.match(r'\s*(.+?)\s*\(t=[^)]*\).*?-\s*((?:G\d+\w*=\S+\s*\+?\s*)+)\s*in:\s*(\S+)', seg)
+                if mm and 'TR' in editions(mm.group(3)):
+                    other = letters(mm.group(1))
+                    rows[sid].append({'full': other, 'form': plain(other), 'lemma': None, 'tr': True,
+                                      'nums': [f'G{int(n):04d}' for n in re.findall(r'G(\d+)', mm.group(2))],
+                                      'src': 'meaning', 'ref': r[0].split('=')[0]})
+    # Lemmas for one number, and for one spelling, across the whole text.
+    counts, by_form = collections.defaultdict(collections.Counter), collections.defaultdict(set)
+    for rs in rows.values():
+        for x in rs:
+            if x['src'] == 'main':
+                by_form[x['form']].add(' '.join(x['lemma']))
+                if len(x['nums']) == 1:
+                    counts[x['nums'][0]][x['lemma'][0]] += 1
+    # each number's usual lemma: the one TAGNT gives it at least 80% of the time
+    by_num = {n: {l for l, k in c.items()} for n, c in counts.items()}
+    usual = {n: c.most_common(1)[0][0] for n, c in counts.items()
+             if c.most_common(1)[0][1] >= 0.8 * sum(c.values())}
+    for rs in rows.values():
+        for x in rs:
+            if x['src'] != 'main':
+                found = [usual.get(n) for n in x['nums']]
+                if None not in found:
+                    x['lemma'] = found
+                elif x['src'] == 'meaning':
+                    x['lemma'] = None
+    return rows, by_num, usual, by_form
+
+
+def load_lemmas():
+    """lemmas.yaml: {verse: {word number: (word, lemma)}} for words TAGNT
+    can't give a lemma for (words only the TR has)."""
+    out = collections.defaultdict(dict)
+    path = HERE / 'lemmas.yaml'
+    for e in (yaml.safe_load(path.read_text('utf-8')) or {}).get('lemmas', []) if path.exists() else []:
+        out[e['verse']][int(e['word'])] = (e['text'], e['lemma'].split())
+    return out
+
+
+def lemmatize_verse(v, tagnt, by_num, usual, by_form, fixed, report):
+    """Gives each word of the verse its dictionary form from TAGNT."""
+    at = [n for n, it in enumerate(v.items) if it[0] == 'w']
+    ws = [(v.items[n][1], v.items[n][2].split()) for n in at]
+    rs = [x for x in tagnt.get(v.sid, []) if x['lemma']]
+    tr = [x for x in rs if x['tr']]
+    a, b = [plain(w) for w, _ in ws], [x['form'] for x in tr]
+    got, used = {}, set()
+    def agrees(row, w, nums):
+        # TAGNT's own word: look-alikes kept apart (the breathing and letters
+        # agree, or the Strong's number is Robinson's). The TR's spelling or
+        # word given in a variant column: only where TAGNT's number is
+        # Robinson's, so the lemma fits the word's grammar tag.
+        if row['nums'] == nums:
+            return True
+        return row['src'] == 'main' and breathed(row['full']) == breathed(w)
+
+    # 1. Same spelling, in order.
+    for blk in difflib.SequenceMatcher(a=a, b=b, autojunk=False).get_matching_blocks():
+        for k in range(blk.size):
+            row, (w, nums) = tr[blk.b + k], ws[blk.a + k]
+            if agrees(row, w, nums):
+                got[blk.a + k] = (row['lemma'], 'spelling')
+                used.add(blk.b + k)
+    # 2. One word here for two or three of TAGNT's, or the reverse (TAGNT
+    #    keeps eph' ho as one row with both lemmas: each word takes its own).
+    for i in range(len(ws)):
+        if i in got:
+            continue
+        for n in (2, 3):
+            j = next((j for j in range(len(tr) - n + 1) if not used & set(range(j, j + n))
+                      and ''.join(b[j:j + n]) == a[i]), None)
+            if j is not None:
+                got[i] = ([l for t in range(n) for l in tr[j + t]['lemma']], 'joined here')
+                used |= set(range(j, j + n))
+                break
+        if i in got:
+            continue
+        for n in (2, 3):
+            if i + n > len(ws) or any(i + t in got for t in range(n)):
+                continue
+            j = next((j for j in range(len(tr)) if j not in used and ''.join(a[i:i + n]) == b[j]), None)
+            if j is None:
+                continue
+            row = tr[j]
+            lem = row['lemma']
+            firsts = [ws[i + t][1][0] for t in range(n)]
+            if len(lem) == n == len(row['nums']) and sorted(firsts) == sorted(row['nums']):
+                # each word takes the part with its own number (TAGNT may
+                # list the parts in number order: ep' auton = G0846 + G1909)
+                parts = [[lem[row['nums'].index(f)]] for f in firsts]
+            elif all(ws[i + t][1] == ws[i][1] for t in range(n)) and (
+                    row['src'] == 'main' or row['nums'] == ws[i][1]):
+                # one word of Robinson's divided by the print (me pws)
+                parts = [[l] for l in lem] if len(lem) == n else [lem] * n
+            else:
+                break
+            for t in range(n):
+                got[i + t] = (parts[t], 'divided here')
+            used.add(j)
+            break
+    # 3. What is left, first by spelling, then by number. A lemma found by
+    #    spelling alone must be one TAGNT gives Robinson's number somewhere
+    #    (gennesei: birth, or will beget?).
+    def fits(lemma, nums):
+        return not by_num.get(nums[0]) or lemma[0] in by_num[nums[0]]
+
+    for i, (w, nums) in enumerate(ws):
+        if i in got:
+            continue
+        spelt = [x for x in rs if (x['form'] == a[i] or x.get('alt') == a[i])]
+        same = [x for x in spelt if x['nums'] == nums] or [
+            x for x in spelt if x['src'] == 'main' and breathed(x['full']) == breathed(w)
+            and fits(x['lemma'], nums)]
+        if same:
+            got[i] = (same[0]['lemma'], 'other edition in verse')
+            continue
+        if len(by_form.get(a[i], ())) == 1 and fits(next(iter(by_form[a[i]])).split(), nums):
+            got[i] = (next(iter(by_form[a[i]])).split(), 'spelling elsewhere')
+            continue
+        j = next((j for j, x in enumerate(tr) if j not in used and x['nums'] == nums), None)
+        if j is not None:
+            got[i] = (tr[j]['lemma'], 'number in verse')
+            used.add(j)
+            continue
+        same = [x for x in rs if x['nums'] == nums]
+        if same:
+            got[i] = (same[0]['lemma'], 'number in verse')
+            continue
+        if len(nums) == 1 and nums[0] in usual:
+            got[i] = ([usual[nums[0]]], 'number elsewhere')
+    for i, n in enumerate(at):
+        it = v.items[n]
+        if i in fixed.get(v.sid, {}):
+            text, lem = fixed[v.sid].pop(i)
+            if text != it[1]:
+                fail(f'lemmas.yaml: {v.sid} word {i} is {it[1]!r}, not {text!r}')
+            got[i] = (lem, 'lemmas.yaml')
+        if i not in got:
+            report['nolemma'].append(f'{v.sid} {i} {it[1]} {it[2]}')
+            continue
+        lem, how = got[i]
+        report['lemma'][how] += 1
+        report.setdefault('detail', []).append((v.sid, i, it[1], it[2], ' '.join(lem), how))
+        v.items[n] = it + (' '.join(lem),)
+
+
 # --------------------------------------------------------------- output --
 
 def esc(text):
@@ -453,7 +685,9 @@ def esc(text):
 def inline(items):
     out = []
     for it in items:
-        if it[0] == 'w' and len(it) == 4:
+        if it[0] == 'w' and len(it) == 5:
+            out.append(f'<char style="w" lemma="{esc(it[4])}" strong="{it[2]}" x-morph="{it[3]}">{esc(it[1])}</char>')
+        elif it[0] == 'w' and len(it) == 4:
             out.append(f'<char style="w" strong="{it[2]}" x-morph="{it[3]}">{esc(it[1])}</char>')
         else:
             out.append(esc(it[1]))
@@ -522,7 +756,10 @@ def main():
     capitals = load_capitals()
     capitalized = 0
     log, used = [], 0
-    report = {'joined': [], 'split': [], 'untagged': [], 'strong': collections.Counter()}
+    report = {'joined': [], 'split': [], 'untagged': [], 'strong': collections.Counter(),
+              'lemma': collections.Counter(), 'nolemma': []}
+    tagnt, by_num, usual, by_form = read_tagnt()
+    fixed = load_lemmas()
     words = tagged = 0
     sums = []
     for code, rname in BOOKS:
@@ -540,6 +777,8 @@ def main():
         for ch, vs in chapters.items():
             tag_chapter(vs, robinson[ch], report)
         for v in verses:
+            lemmatize_verse(v, tagnt, by_num, usual, by_form, fixed, report)
+        for v in verses:
             for it in v.items:
                 if it[0] == 'w' or (it[0] == 't' and WORD.fullmatch(it[1])):
                     words += 1
@@ -551,6 +790,9 @@ def main():
         fail('capitals.tsv names verses that are not there')
     if used != len(corrections):
         fail(f'{len(corrections) - used} corrections name verses not found')
+    left = [f'{sid} {n}' for sid, d in fixed.items() for n in d]
+    if left:
+        fail(f'lemmas.yaml names words that are not there: {left}')
     sums.sort(key=lambda line: line[66:])
     (HERE / 'SHA256SUMS').write_text('\n'.join(sums) + '\n')
     out = [f'Words {words}, tagged {tagged} ({100 * tagged / words:.2f}%).',
@@ -562,11 +804,19 @@ def main():
     out += report['split']
     out.append(f'\nLeft untagged ({len(report["untagged"])}):')
     out += report['untagged']
+    out.append(f'\nDictionary forms from STEPBible TAGNT, by how each word was matched: '
+               + ', '.join(f'{k} {n}' for k, n in report['lemma'].most_common()))
+    out.append(f'\nNo dictionary form ({len(report["nolemma"])}; give them in lemmas.yaml):')
+    out += report['nolemma']
     out.append('\nStrong\'s numbers where grctr and Robinson differ (grctr -> Robinson, count):')
     out += [f'{a} -> {b}  {n}' for (a, b), n in report['strong'].most_common()]
+    if 'detail' in report:
+        import json, os
+        if os.environ.get('LEMMA_DETAIL'):
+            Path(os.environ['LEMMA_DETAIL']).write_text(json.dumps(report['detail'], ensure_ascii=False))
     (HERE / 'report.txt').write_text('\n'.join(out) + '\n', encoding='utf-8')
     out.insert(1, f'Case changed in {capitalized} words (capitals.tsv).')
-    print(out[0], f'{capitalized} capitals changed;', f'{len(log)} readings, {len(report["untagged"])} untagged runs; see {HERE}/report.txt')
+    print(out[0], f'{capitalized} capitals changed;', f'{len(log)} readings, {len(report["untagged"])} untagged runs, {len(report["nolemma"])} words without a lemma; see {HERE}/report.txt')
 
 
 if __name__ == '__main__':

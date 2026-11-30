@@ -35,6 +35,15 @@ export default class ModuleConfigService {
         `${source}: moduleType ${String(config.moduleType)} can't be generated yet (bible or lexicon).`
       );
     }
+    if (
+      config.requireWordData !== undefined &&
+      (typeof config.requireWordData !== 'boolean' ||
+        config.moduleType !== 'bible')
+    ) {
+      throw new Error(
+        `${source}: requireWordData is true or false, and only for a Bible.`
+      );
+    }
     const abbreviation = config.abbreviation;
     if (
       typeof abbreviation !== 'string' ||

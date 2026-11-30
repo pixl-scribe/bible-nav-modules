@@ -30,6 +30,7 @@ type StoredChild =
   | {
       style: string;
       strong?: string;
+      lemma?: string;
       morph?: string;
       txt?: string;
       children?: StoredChild[];
@@ -50,17 +51,21 @@ export function itemsFromStored(children: StoredChild[]): Item[] {
     if (typeof child === 'string') return child;
     const keys = Object.keys(child).sort().join(',');
     if (child.style === 'w') {
-      if (keys !== 'strong,style,txt' && keys !== 'morph,strong,style,txt') {
+      if (
+        ![
+          'strong,style,txt',
+          'morph,strong,style,txt',
+          'lemma,strong,style,txt',
+          'lemma,morph,strong,style,txt',
+        ].includes(keys)
+      ) {
         throw new Error(`unexpected word content: ${JSON.stringify(child)}`);
       }
       // Attributes in name order (spec, "Inline content").
-      const attributes: [string, string][] =
-        child.morph === undefined
-          ? [['strong', child.strong ?? '']]
-          : [
-              ['morph', child.morph],
-              ['strong', child.strong ?? ''],
-            ];
+      const attributes: [string, string][] = [];
+      if (child.lemma !== undefined) attributes.push(['lemma', child.lemma]);
+      if (child.morph !== undefined) attributes.push(['morph', child.morph]);
+      attributes.push(['strong', child.strong ?? '']);
       return {
         style: 'w',
         attributes,

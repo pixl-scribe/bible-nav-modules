@@ -52,7 +52,7 @@ const ALLOWED_ATTRIBUTES: Record<string, Set<string>> = {
   chapter: new Set(['style', 'number', 'sid', 'eid']),
   verse: new Set(['style', 'number', 'sid', 'eid']),
   para: new Set(['style']),
-  char: new Set(['style', 'strong', 'x-morph']),
+  char: new Set(['style', 'strong', 'lemma', 'x-morph']),
   note: new Set(['style', 'caller']),
 };
 
@@ -387,12 +387,30 @@ export default class UsxParserService {
       if (!/^[GH]\d+[a-z]?( [GH]\d+[a-z]?)*$/.test(strong)) {
         this.fail(`unexpected Strong's number "${strong}"`);
       }
-      const morph = attr(node, 'x-morph');
-      if (morph === undefined) return { style: 'w', strong, txt };
-      if (!/^[^\s|+]+(\|[^\s|+]+)*(\+[^\s|+]+(\|[^\s|+]+)*)*$/.test(morph)) {
-        this.fail(`unexpected morph "${morph}"`);
+      const lemma = attr(node, 'lemma');
+      if (lemma !== undefined) {
+        // One or more dictionary forms, separated by single spaces.
+        if (
+          !/^[^\s\d]+( [^\s\d]+)*$/u.test(lemma) ||
+          lemma !== lemma.normalize('NFC')
+        ) {
+          this.fail(`unexpected lemma "${lemma}"`);
+        }
       }
-      return { style: 'w', strong, morph, txt };
+      const morph = attr(node, 'x-morph');
+      if (morph !== undefined) {
+        if (!/^[^\s|+]+(\|[^\s|+]+)*(\+[^\s|+]+(\|[^\s|+]+)*)*$/.test(morph)) {
+          this.fail(`unexpected morph "${morph}"`);
+        }
+      }
+      // Stored keys in a fixed order: style, strong, lemma, morph, txt.
+      return {
+        style: 'w',
+        strong,
+        ...(lemma === undefined ? {} : { lemma }),
+        ...(morph === undefined ? {} : { morph }),
+        txt,
+      };
     }
     if (STYLED_TEXT.has(style)) {
       return {

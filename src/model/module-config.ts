@@ -31,4 +31,11 @@ export interface ModuleConfig {
    * differs still fails, and so does a listed difference that isn't one.
    */
   verseCountDifferences?: Record<string, number>;
+  /**
+   * Original-language Bibles (the TR, the WLC): every word must carry its
+   * dictionary form (lemma) and grammar tag, and no word may stand outside a
+   * tagged word, or generate fails. Searches by form, by lemma and by grammar
+   * then work for every word, with no choice greyed out.
+   */
+  requireWordData?: boolean;
 }
