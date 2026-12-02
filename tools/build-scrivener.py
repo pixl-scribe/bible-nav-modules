@@ -561,15 +561,19 @@ def read_tagnt():
 
 def load_lemmas():
     """lemmas.yaml: {verse: {word number: (word, lemma)}} for words TAGNT
-    can't give a lemma for (words only the TR has)."""
+    can't give a lemma for (words only the TR has), and under 'numbers' a
+    lemma for every word with one Strong's number (Robinson's), where
+    TAGNT's lemma is another word or the critical text's spelling."""
     out = collections.defaultdict(dict)
     path = HERE / 'lemmas.yaml'
-    for e in (yaml.safe_load(path.read_text('utf-8')) or {}).get('lemmas', []) if path.exists() else []:
+    data = (yaml.safe_load(path.read_text('utf-8')) or {}) if path.exists() else {}
+    for e in data.get('lemmas', []):
         out[e['verse']][int(e['word'])] = (e['text'], e['lemma'].split())
-    return out
+    by_number = {e['strong']: (e['lemma'], set(e.get('keep', []))) for e in data.get('numbers', [])}
+    return out, by_number
 
 
-def lemmatize_verse(v, tagnt, by_num, usual, by_form, fixed, report):
+def lemmatize_verse(v, tagnt, by_num, usual, by_form, fixed, numbered, report):
     """Gives each word of the verse its dictionary form from TAGNT."""
     at = [n for n, it in enumerate(v.items) if it[0] == 'w']
     ws = [(v.items[n][1], v.items[n][2].split()) for n in at]
@@ -662,6 +666,8 @@ def lemmatize_verse(v, tagnt, by_num, usual, by_form, fixed, report):
             got[i] = ([usual[nums[0]]], 'number elsewhere')
     for i, n in enumerate(at):
         it = v.items[n]
+        if it[2] in numbered and not (i in got and ' '.join(got[i][0]) in numbered[it[2]][1]):
+            got[i] = (numbered[it[2]][0].split(), 'lemmas.yaml number')
         if i in fixed.get(v.sid, {}):
             text, lem = fixed[v.sid].pop(i)
             if text != it[1]:
@@ -759,7 +765,8 @@ def main():
     report = {'joined': [], 'split': [], 'untagged': [], 'strong': collections.Counter(),
               'lemma': collections.Counter(), 'nolemma': []}
     tagnt, by_num, usual, by_form = read_tagnt()
-    fixed = load_lemmas()
+    fixed, numbered = load_lemmas()
+    used_numbers = set()
     words = tagged = 0
     sums = []
     for code, rname in BOOKS:
@@ -777,7 +784,8 @@ def main():
         for ch, vs in chapters.items():
             tag_chapter(vs, robinson[ch], report)
         for v in verses:
-            lemmatize_verse(v, tagnt, by_num, usual, by_form, fixed, report)
+            lemmatize_verse(v, tagnt, by_num, usual, by_form, fixed, numbered, report)
+            used_numbers |= {it[2] for it in v.items if it[0] == 'w'} & set(numbered)
         for v in verses:
             for it in v.items:
                 if it[0] == 'w' or (it[0] == 't' and WORD.fullmatch(it[1])):
@@ -790,6 +798,8 @@ def main():
         fail('capitals.tsv names verses that are not there')
     if used != len(corrections):
         fail(f'{len(corrections) - used} corrections name verses not found')
+    if set(numbered) - used_numbers:
+        fail(f'lemmas.yaml numbers not in the text: {sorted(set(numbered) - used_numbers)}')
     left = [f'{sid} {n}' for sid, d in fixed.items() for n in d]
     if left:
         fail(f'lemmas.yaml names words that are not there: {left}')

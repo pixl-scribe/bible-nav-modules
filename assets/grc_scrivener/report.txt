@@ -762,7 +762,7 @@ HEB 9:17: μή ποτε = mhpote
 
 Left untagged (0):
 
-Dictionary forms from STEPBible TAGNT, by how each word was matched: spelling 137416, other edition in verse 1703, spelling elsewhere 749, number elsewhere 331, number in verse 179, divided here 102, lemmas.yaml 91, joined here 57
+Dictionary forms from STEPBible TAGNT, by how each word was matched: spelling 134420, lemmas.yaml number 3265, other edition in verse 1681, spelling elsewhere 737, number elsewhere 174, number in verse 127, lemmas.yaml 92, divided here 90, joined here 42
 
 No dictionary form (0; give them in lemmas.yaml):
 

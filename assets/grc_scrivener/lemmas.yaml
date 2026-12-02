@@ -7,6 +7,85 @@
 # grammar tag for the word (evidence says which).
 # DRAFT: forms marked "draft" were suggested from the headword of Strong's
 # Greek under Robinson's number, for the maintainer to confirm or change.
+# Under "numbers": one lemma for every word with that one Strong's number
+# (Robinson's), where TAGNT gives some of them another word's lemma.
+numbers:
+  - strong: G2448
+    lemma: "\u1f38\u03bf\u03c5\u03b4\u03ac"
+    evidence: "Judah (the tribe and land), as Strong's; TAGNT gives Ioudas (Judas, a man) at Heb 7:14, 8:8, Rev 5:5, 7:5"
+  - strong: G3018
+    lemma: "\u039b\u03b5\u03c5\u0390\u03c2"
+    evidence: "Levi the tax collector (Mk 2:14, Lk 5:27, 5:29), as Strong's; TAGNT gives Leui, the patriarch (G3017)"
+  - strong: G2419
+    lemma: "\u1f39\u03b5\u03c1\u03bf\u03c5\u03c3\u03b1\u03bb\u03ae\u03bc"
+    evidence: "the TR prints Ierousalem; TAGNT gives Ierosoluma (the other spelling of the city) at Lk 24:49"
+  - strong: G1138
+    lemma: "\u0394\u03b1\u03b2\u03af\u03b4"
+    evidence: "the TR's spelling of David, as Strong's; TAGNT's lemma Dauid is the critical text's (maintainer 2026-11-30: TR spellings for names)"
+  - strong: G3475
+    lemma: "\u039c\u03c9\u03c3\u1fc6\u03c2"
+    evidence: "the TR's spelling of Moses; TAGNT's lemma Mouses is the critical text's (maintainer 2026-11-30: TR spellings for names)"
+  - strong: G3004
+    lemma: "\u03bb\u03ad\u03b3\u03c9"
+    evidence: "follow Robinson's number: every eip- form under lego, as Accordance; TAGNT files them under epo, so eipon had both (maintainer 2026-11-30)"
+  - strong: G2046
+    lemma: "\u1f10\u03c1\u03ad\u03c9"
+    evidence: "follow Robinson's number: ero, rhethen under ereo, as Strong's (maintainer 2026-11-30)"
+  - strong: G3708
+    lemma: "\u1f41\u03c1\u03ac\u03c9"
+    keep: ["\u1f30\u03b4\u03bf\u03cd", "\u1f34\u03b4\u03b5"]
+    evidence: "follow Robinson's number: eidon, idon and the other forms under horao, as Accordance; the particles idou and ide keep their own lemmas (maintainer 2026-11-30)"
+  - strong: G3765
+    lemma: "\u03bf\u1f50\u03ba\u03ad\u03c4\u03b9"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G3379
+    lemma: "\u03bc\u03ae\u03c0\u03bf\u03c4\u03b5"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G3385
+    lemma: "\u03bc\u03ae\u03c4\u03b9"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G3381
+    lemma: "\u03bc\u03ae\u03c0\u03c9\u03c2"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G2544
+    lemma: "\u03ba\u03b1\u03af\u03c4\u03bf\u03b9\u03b3\u03b5"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G0638
+    lemma: "\u1f00\u03c0\u03bf\u03c0\u03bd\u03af\u03b3\u03c9"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G1306
+    lemma: "\u03b4\u03b9\u03b1\u03c5\u03b3\u03ac\u03b6\u03c9"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G5249
+    lemma: "\u1f51\u03c0\u03b5\u03c1\u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u1ff6\u03c2"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G4315
+    lemma: "\u03c0\u03c1\u03bf\u03c3\u03ac\u03b2\u03b2\u03b1\u03c4\u03bf\u03bd"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G1489
+    lemma: "\u03b5\u1f34\u03b3\u03b5"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G2543
+    lemma: "\u03ba\u03b1\u03af\u03c4\u03bf\u03b9"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G1222
+    lemma: "\u03b4\u03ae\u03c0\u03bf\u03c5"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G3380
+    lemma: "\u03bc\u03ae\u03c0\u03c9"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G1512
+    lemma: "\u03b5\u1f34\u03c0\u03b5\u03c1"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G1513
+    lemma: "\u03b5\u1f34\u03c0\u03c9\u03c2"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G1490
+    lemma: "\u03bc\u03ae\u03b3\u03b5"
+    evidence: "one Strong's number, one word in the TR: one lemma, the dictionary headword; TAGNT splits it into parts (maintainer 2026-12-01: stay aligned with the TR's words); where the 1894 divides it, both parts carry it, as they carry its number and tag"
+  - strong: G3756 G2089
+    lemma: "\u03bf\u1f50\u03ba\u03ad\u03c4\u03b9"
+    evidence: "the 8 places Robinson tags oukheti with two numbers keep the one lemma oukheti, so the word never splits (maintainer 2026-12-01)"
 lemmas:
   - verse: MAT 1:10
     word: 9
@@ -96,8 +175,8 @@ lemmas:
   - verse: LUK 3:29
     word: 1
     text: "\u1f38\u03c9\u03c3\u03ae"
-    lemma: "\u1f38\u03c9\u03c3\u1fc6\u03c2"
-    evidence: "draft: Strong's Greek headword for G2500"
+    lemma: "\u1f38\u03c9\u03c3\u03ae"
+    evidence: "Jose son of Eliezer, a different man from Joses (Strong's G2499 Iose); the maintainer's choice 2026-11-30"
   - verse: LUK 5:2
     word: 14
     text: "\u1f00\u03c0\u03ad\u03c0\u03bb\u03c5\u03bd\u03b1\u03bd"
@@ -156,8 +235,8 @@ lemmas:
   - verse: JHN 1:28
     word: 2
     text: "\u0392\u03b7\u03b8\u03b1\u03b2\u03b1\u03c1\u1fb6"
-    lemma: "\u0392\u03b7\u03b8\u03b1\u03b2\u03b1\u03c1\u03ac"
-    evidence: "draft: Strong's Greek headword for G0962"
+    lemma: "\u0392\u03b7\u03b8\u03b1\u03b2\u03b1\u03c1\u1fb6"
+    evidence: "the 1894 prints Bethabara without iota subscript, so undeclined with its own circumflex (Stephanus 1550 has the declined dative with subscript, from Bethabara with acute); as Accordance (maintainer 2026-11-30)"
   - verse: ACT 3:19
     word: 14
     text: "\u1f00\u03bd\u03b1\u03c8\u03cd\u03be\u03b5\u03c9\u03c2"
@@ -251,8 +330,8 @@ lemmas:
   - verse: 1TH 2:8
     word: 1
     text: "\u1f31\u03bc\u03b5\u03b9\u03c1\u03cc\u03bc\u03b5\u03bd\u03bf\u03b9"
-    lemma: "\u1f31\u03bc\u03b5\u03af\u03c1\u03bf\u03bc\u03b1\u03b9"
-    evidence: "draft: Strong's Greek headword for G2442"
+    lemma: "\u1f31\u03bc\u03b5\u03af\u03c1\u03c9"
+    evidence: "cited in the active, as Liddell and Scott (which has its entry under himeiro) and Accordance; Strong's gives the middle himeiromai (maintainer 2026-11-30)"
   - verse: 1TI 1:4
     word: 11
     text: "\u03bf\u1f30\u03ba\u03bf\u03b4\u03bf\u03bc\u03af\u03b1\u03bd"
@@ -306,8 +385,8 @@ lemmas:
   - verse: REV 7:4
     word: 6
     text: "\u03c1\u03bc\u03b4"
-    lemma: "\u1f11\u03ba\u03b1\u03c4\u03cc\u03bd \u03c4\u03b5\u03c3\u03c3\u03b1\u03c1\u03ac\u03ba\u03bf\u03bd\u03c4\u03b1 \u03c4\u03ad\u03c3\u03c3\u03b1\u03c1\u03b5\u03c2"
-    evidence: "draft: Strong's Greek headword for G1540 G5062 G5064"
+    lemma: "\u03c1\u03bc\u03b4"
+    evidence: "the numeral 144 as printed, as Accordance: a search for 100, 40 or 4 should not find it (maintainer 2026-12-01); Robinson's three numbers kept"
   - verse: REV 13:18
     word: 21
     text: "\u03c7\u03be\u03db"
@@ -346,8 +425,8 @@ lemmas:
   - verse: MRK 6:56
     word: 30
     text: "\u1f25\u03c0\u03c4\u03bf\u03bd\u03c4\u03bf"
-    lemma: "\u1f05\u03c0\u03c4\u03bf\u03bc\u03b1\u03b9"
-    evidence: "draft: Strong's Greek headword for G0680"
+    lemma: "\u1f05\u03c0\u03c4\u03c9"
+    evidence: "hapto, as the other 35 G0680 words (from TAGNT), Liddell and Scott and Accordance; touch is its middle sense (maintainer 2026-12-01)"
   - verse: LUK 9:18
     word: 7
     text: "\u03ba\u03b1\u03c4\u03b1\u03bc\u03cc\u03bd\u03b1\u03c2"
@@ -356,13 +435,13 @@ lemmas:
   - verse: LUK 24:47
     word: 14
     text: "\u1f00\u03c1\u03be\u03ac\u03bc\u03b5\u03bd\u03bf\u03bd"
-    lemma: "\u1f04\u03c1\u03c7\u03bf\u03bc\u03b1\u03b9"
-    evidence: "draft: Strong's Greek headword for G0756"
+    lemma: "\u1f04\u03c1\u03c7\u03c9"
+    evidence: "archo, as the other 82 G0756 words (from TAGNT) and Liddell and Scott; begin is its middle sense (maintainer 2026-12-01)"
   - verse: ACT 10:37
     word: 9
     text: "\u1f00\u03c1\u03be\u03ac\u03bc\u03b5\u03bd\u03bf\u03bd"
-    lemma: "\u1f04\u03c1\u03c7\u03bf\u03bc\u03b1\u03b9"
-    evidence: "draft: Strong's Greek headword for G0756"
+    lemma: "\u1f04\u03c1\u03c7\u03c9"
+    evidence: "archo, as the other 82 G0756 words (from TAGNT) and Liddell and Scott; begin is its middle sense (maintainer 2026-12-01)"
   - verse: ACT 16:11
     word: 12
     text: "\u039d\u03b5\u03ac\u03c0\u03bf\u03bb\u03b9\u03bd"
@@ -463,3 +542,8 @@ lemmas:
     text: "\u03c3\u03bf\u03af"
     lemma: "\u03c3\u03cc\u03c2"
     evidence: "TAGNT reads soi as the pronoun su; Robinson tags it the possessive sos (they are thine), kept so the lemma fits the tag (proposed by Claude 2026-11-30, for the maintainer to confirm)"
+  - verse: MAT 16:17
+    word: 9
+    text: "\u0392\u1f70\u03c1"
+    lemma: "\u0392\u03ac\u03c1"
+    evidence: "Aramaic bar, son: the 1894 divides Bar Iona, so Bar is its own word, as Accordance (maintainer 2026-11-30); Robinson's G0920 is the whole name Bariona"

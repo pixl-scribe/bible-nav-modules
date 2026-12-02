@@ -334,8 +334,10 @@ def main():
     print(f'Tags: {tagged} tagged words checked against Robinson.')
     fixed = {}
     path = BASE / 'lemmas.yaml'
-    for e in (yaml.safe_load(path.read_text('utf-8')) or {}).get('lemmas', []) if path.exists() else []:
+    data = (yaml.safe_load(path.read_text('utf-8')) or {}) if path.exists() else {}
+    for e in data.get('lemmas', []):
         fixed[(e['verse'], int(e['word']))] = (e['text'], e['lemma'])
+    numbered = {e['strong']: (e['lemma'], set(e.get('keep', []))) for e in data.get('numbers', [])}
     seen = tagnt_lemmas()
     checked = from_list = 0
     for sid in order:
@@ -347,6 +349,11 @@ def main():
                 text, given = fixed.pop((sid, n))
                 if (text, given) != (word, lemma):
                     problem(f'{sid} word {n}: lemmas.yaml gives {text} {given}, the text has {word} {lemma}')
+                from_list += 1
+                continue
+            if strong in numbered and lemma not in numbered[strong][1]:
+                if lemma != numbered[strong][0]:
+                    problem(f'{sid}: "{word}" ({strong}) has lemma {lemma}, lemmas.yaml gives {numbered[strong][0]}')
                 from_list += 1
                 continue
             nums, form = set(strong.split()), plainish(word)
