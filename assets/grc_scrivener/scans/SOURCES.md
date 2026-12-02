@@ -54,3 +54,13 @@ and Πέτρος, and quotations, which Scrivener capitalizes). The remaining
 rows that make a sentence's first word small were sampled: 80 at random,
 all right. Word numbers count words after corrections.yaml, including its
 joined and divided words.
+
+To repeat the evidence: `tools/check-capitals-ocr.py` reads this OCR
+afresh, lines it up with the built text, confirms every row of
+capitals.tsv fits the text, and lists each word whose first letter the
+OCR prints in the other case, with its page. Run on 2026-12-01: 97.4% of
+words lined up, 107,124 compared (kappa, omicron, phi, chi and psi left
+out), 55 disagreements, 38 of them hyphenated or short words; the other 17
+were read in the scan and the print agrees with the text in all of them
+(OCR misreadings: Ἔλεον, Ἔκτεινον, Ἔρχου read as small; μογιλάλον,
+τελεσφοροῦσι, ταῦτα read as capital ...).

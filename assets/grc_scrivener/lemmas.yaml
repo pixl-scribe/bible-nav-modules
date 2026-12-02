@@ -5,8 +5,9 @@
 # fails if the word is not the one given. Greek is written as \u escapes.
 # Also places where TAGNT's lemma is wrong, or disagrees with Robinson's
 # grammar tag for the word (evidence says which).
-# DRAFT: forms marked "draft" were suggested from the headword of Strong's
-# Greek under Robinson's number, for the maintainer to confirm or change.
+# Every entry was reviewed by the maintainer (2026-11-30 to 2026-12-01).
+# "Strong's Greek headword" entries were first suggested from the headword
+# of Strong's Greek under Robinson's number, then confirmed or changed.
 # Under "numbers": one lemma for every word with that one Strong's number
 # (Robinson's), where TAGNT gives some of them another word's lemma.
 numbers:
@@ -91,62 +92,62 @@ lemmas:
     word: 9
     text: "\u1f08\u03bc\u03ce\u03bd"
     lemma: "\u1f08\u03bc\u03ce\u03bd"
-    evidence: "draft: Strong's Greek headword for G0300"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G0300"
   - verse: MAT 1:10
     word: 10
     text: "\u1f08\u03bc\u1f7c\u03bd"
     lemma: "\u1f08\u03bc\u03ce\u03bd"
-    evidence: "draft: Strong's Greek headword for G0300"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G0300"
   - verse: MAT 1:18
     word: 5
     text: "\u03b3\u03ad\u03bd\u03bd\u03b7\u03c3\u03b9\u03c2"
     lemma: "\u03b3\u03ad\u03bd\u03bd\u03b7\u03c3\u03b9\u03c2"
-    evidence: "draft: Strong's Greek headword for G1083"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1083"
   - verse: MAT 8:34
     word: 7
     text: "\u03c3\u03c5\u03bd\u03ac\u03bd\u03c4\u03b7\u03c3\u03b9\u03bd"
     lemma: "\u03c3\u03c5\u03bd\u03ac\u03bd\u03c4\u03b7\u03c3\u03b9\u03c2"
-    evidence: "draft: Strong's Greek headword for G4877"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G4877"
   - verse: MAT 11:23
     word: 10
     text: "\u03ba\u03b1\u03c4\u03b1\u03b2\u03b9\u03b2\u03b1\u03c3\u03b8\u03ae\u03c3\u1fc3"
     lemma: "\u03ba\u03b1\u03c4\u03b1\u03b2\u03b9\u03b2\u03ac\u03b6\u03c9"
-    evidence: "draft: Strong's Greek headword for G2601"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G2601"
   - verse: MAT 13:55
     word: 19
     text: "\u1f38\u03c9\u03c3\u1fc6\u03c2"
     lemma: "\u1f38\u03c9\u03c3\u1fc6\u03c2"
-    evidence: "draft: Strong's Greek headword for G2500"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G2500"
   - verse: MAT 22:30
     word: 7
     text: "\u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03b6\u03bf\u03bd\u03c4\u03b1\u03b9"
     lemma: "\u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03b6\u03c9"
-    evidence: "draft: Strong's Greek headword for G1547"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1547"
   - verse: MAT 24:38
     word: 15
     text: "\u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03b6\u03bf\u03bd\u03c4\u03b5\u03c2"
     lemma: "\u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03b6\u03c9"
-    evidence: "draft: Strong's Greek headword for G1547"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1547"
   - verse: MAT 24:41
     word: 4
     text: "\u03bc\u03cd\u03bb\u03c9\u03bd\u03b9"
     lemma: "\u03bc\u03cd\u03bb\u03c9\u03bd"
-    evidence: "draft: Strong's Greek headword for G3459"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3459"
   - verse: MAT 27:56
     word: 12
     text: "\u1f38\u03c9\u03c3\u1fc6"
     lemma: "\u1f38\u03c9\u03c3\u1fc6\u03c2"
-    evidence: "draft: Strong's Greek headword for G2500"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G2500"
   - verse: MRK 1:45
     word: 28
     text: "\u03c0\u03b1\u03bd\u03c4\u03b1\u03c7\u03cc\u03b8\u03b5\u03bd"
     lemma: "\u03c0\u03b1\u03bd\u03c4\u03b1\u03c7\u03cc\u03b8\u03b5\u03bd"
-    evidence: "draft: Strong's Greek headword for G3836"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3836"
   - verse: MRK 2:4
     word: 3
     text: "\u03c0\u03c1\u03bf\u03c3\u03b5\u03b3\u03b3\u03af\u03c3\u03b1\u03b9"
     lemma: "\u03c0\u03c1\u03bf\u03c3\u03b5\u03b3\u03b3\u03af\u03b6\u03c9"
-    evidence: "draft: Strong's Greek headword for G4331"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G4331"
   - verse: MRK 7:24
     word: 6
     text: "\u03bc\u03b5\u03b8\u03cc\u03c1\u03b9\u03b1"
@@ -156,22 +157,22 @@ lemmas:
     word: 4
     text: "\u03c0\u03b1\u03bc\u03c0\u03cc\u03bb\u03bb\u03bf\u03c5"
     lemma: "\u03c0\u03ac\u03bc\u03c0\u03bf\u03bb\u03c5\u03c2"
-    evidence: "draft: Strong's Greek headword for G3827"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3827"
   - verse: MRK 12:4
     word: 12
     text: "\u1f20\u03c4\u03b9\u03bc\u03c9\u03bc\u03ad\u03bd\u03bf\u03bd"
     lemma: "\u1f00\u03c4\u03b9\u03bc\u03cc\u03c9"
-    evidence: "draft: Strong's Greek headword for G0821"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G0821"
   - verse: MRK 15:6
     word: 7
     text: "\u1f45\u03bd\u03c0\u03b5\u03c1"
     lemma: "\u1f45\u03c3\u03c0\u03b5\u03c1"
-    evidence: "draft: Strong's Greek headword for G3746"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3746"
   - verse: LUK 2:17
     word: 2
     text: "\u03b4\u03b9\u03b5\u03b3\u03bd\u03ce\u03c1\u03b9\u03c3\u03b1\u03bd"
     lemma: "\u03b4\u03b9\u03b1\u03b3\u03bd\u03c9\u03c1\u03af\u03b6\u03c9"
-    evidence: "draft: Strong's Greek headword for G1232"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1232"
   - verse: LUK 3:29
     word: 1
     text: "\u1f38\u03c9\u03c3\u03ae"
@@ -181,12 +182,12 @@ lemmas:
     word: 14
     text: "\u1f00\u03c0\u03ad\u03c0\u03bb\u03c5\u03bd\u03b1\u03bd"
     lemma: "\u1f00\u03c0\u03bf\u03c0\u03bb\u03cd\u03bd\u03c9"
-    evidence: "draft: Strong's Greek headword for G0637"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G0637"
   - verse: LUK 6:3
     word: 13
     text: "\u1f41\u03c0\u03cc\u03c4\u03b5"
     lemma: "\u1f41\u03c0\u03cc\u03c4\u03b5"
-    evidence: "draft: Strong's Greek headword for G3698"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3698"
   - verse: LUK 8:29
     word: 16
     text: "\u1f10\u03b4\u03b5\u03c3\u03bc\u03b5\u1fd6\u03c4\u03bf"
@@ -196,42 +197,42 @@ lemmas:
     word: 10
     text: "\u03ba\u03b1\u03c4\u03b1\u03b2\u03b9\u03b2\u03b1\u03c3\u03b8\u03ae\u03c3\u1fc3"
     lemma: "\u03ba\u03b1\u03c4\u03b1\u03b2\u03b9\u03b2\u03ac\u03b6\u03c9"
-    evidence: "draft: Strong's Greek headword for G2601"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G2601"
   - verse: LUK 10:41
     word: 10
     text: "\u03c4\u03c5\u03c1\u03b2\u03ac\u03b6\u1fc3"
     lemma: "\u03c4\u03c5\u03c1\u03b2\u03ac\u03b6\u03c9"
-    evidence: "draft: Strong's Greek headword for G5182"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G5182"
   - verse: LUK 11:32
     word: 1
     text: "\u039d\u03b9\u03bd\u03b5\u03c5\u1fd2"
     lemma: "\u039d\u03b9\u03bd\u03b5\u03c5\u0390"
-    evidence: "draft: Strong's Greek headword for G3535"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3535"
   - verse: LUK 17:27
     word: 3
     text: "\u1f10\u03be\u03b5\u03b3\u03b1\u03bc\u03af\u03b6\u03bf\u03bd\u03c4\u03bf"
     lemma: "\u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03b6\u03c9"
-    evidence: "draft: Strong's Greek headword for G1547"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1547"
   - verse: LUK 20:34
     word: 13
     text: "\u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03c3\u03ba\u03bf\u03bd\u03c4\u03b1\u03b9"
     lemma: "\u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03c3\u03ba\u03c9"
-    evidence: "draft: Strong's Greek headword for G1548"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1548"
   - verse: LUK 20:35
     word: 16
     text: "\u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03c3\u03ba\u03bf\u03bd\u03c4\u03b1\u03b9"
     lemma: "\u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03c3\u03ba\u03c9"
-    evidence: "draft: Strong's Greek headword for G1548"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1548"
   - verse: LUK 21:34
     word: 4
     text: "\u03b2\u03b1\u03c1\u03c5\u03bd\u03b8\u1ff6\u03c3\u03b9\u03bd"
     lemma: "\u03b2\u03b1\u03c1\u03cd\u03bd\u03c9"
-    evidence: "draft: Strong's Greek headword for G0925"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G0925"
   - verse: LUK 24:22
     word: 9
     text: "\u1f44\u03c1\u03b8\u03c1\u03b9\u03b1\u03b9"
     lemma: "\u1f44\u03c1\u03b8\u03c1\u03b9\u03bf\u03c2"
-    evidence: "draft: Strong's Greek headword for G3721"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3721"
   - verse: JHN 1:28
     word: 2
     text: "\u0392\u03b7\u03b8\u03b1\u03b2\u03b1\u03c1\u1fb6"
@@ -241,92 +242,92 @@ lemmas:
     word: 14
     text: "\u1f00\u03bd\u03b1\u03c8\u03cd\u03be\u03b5\u03c9\u03c2"
     lemma: "\u1f00\u03bd\u03ac\u03c8\u03c5\u03be\u03b9\u03c2"
-    evidence: "draft: Strong's Greek headword for G0403"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G0403"
   - verse: ACT 4:36
     word: 0
     text: "\u1f38\u03c9\u03c3\u1fc6\u03c2"
     lemma: "\u1f38\u03c9\u03c3\u1fc6\u03c2"
-    evidence: "draft: Strong's Greek headword for G2500"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G2500"
   - verse: ACT 7:26
     word: 8
     text: "\u03c3\u03c5\u03bd\u03ae\u03bb\u03b1\u03c3\u03b5\u03bd"
     lemma: "\u03c3\u03c5\u03bd\u03b5\u03bb\u03b1\u03cd\u03bd\u03c9"
-    evidence: "draft: Strong's Greek headword for G4900"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G4900"
   - verse: ACT 17:26
     word: 16
     text: "\u03c0\u03c1\u03bf\u03c4\u03b5\u03c4\u03b1\u03b3\u03bc\u03ad\u03bd\u03bf\u03c5\u03c2"
     lemma: "\u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03c3\u03c9"
-    evidence: "draft: Strong's Greek headword for G4384"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G4384"
   - verse: ACT 19:7
     word: 6
     text: "\u03b4\u03b5\u03ba\u03b1\u03b4\u03cd\u03bf"
     lemma: "\u03b4\u03b5\u03ba\u03b1\u03b4\u03cd\u03bf"
-    evidence: "draft: Strong's Greek headword for G1177"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1177"
   - verse: ACT 24:2
     word: 14
     text: "\u03ba\u03b1\u03c4\u03bf\u03c1\u03b8\u03c9\u03bc\u03ac\u03c4\u03c9\u03bd"
     lemma: "\u03ba\u03b1\u03c4\u03cc\u03c1\u03b8\u03c9\u03bc\u03b1"
-    evidence: "draft: Strong's Greek headword for G2735"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G2735"
   - verse: ACT 24:11
     word: 10
     text: "\u03b4\u03b5\u03ba\u03b1\u03b4\u03cd\u03bf"
     lemma: "\u03b4\u03b5\u03ba\u03b1\u03b4\u03cd\u03bf"
-    evidence: "draft: Strong's Greek headword for G1177"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1177"
   - verse: ACT 24:12
     word: 11
     text: "\u1f10\u03c0\u03b9\u03c3\u03cd\u03c3\u03c4\u03b1\u03c3\u03b9\u03bd"
     lemma: "\u1f10\u03c0\u03b9\u03c3\u03cd\u03c3\u03c4\u03b1\u03c3\u03b9\u03c2"
-    evidence: "draft: Strong's Greek headword for G1999"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1999"
   - verse: ACT 25:24
     word: 28
     text: "\u1f10\u03c0\u03b9\u03b2\u03bf\u1ff6\u03bd\u03c4\u03b5\u03c2"
     lemma: "\u1f10\u03c0\u03b9\u03b2\u03bf\u03ac\u03c9"
-    evidence: "draft: Strong's Greek headword for G1916"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1916"
   - verse: ACT 27:10
     word: 13
     text: "\u03c6\u03cc\u03c1\u03c4\u03bf\u03c5"
     lemma: "\u03c6\u03cc\u03c1\u03c4\u03bf\u03c2"
-    evidence: "draft: Strong's Greek headword for G5414"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G5414"
   - verse: ROM 3:30
     word: 0
     text: "\u1f10\u03c0\u03b5\u03af\u03c0\u03b5\u03c1"
     lemma: "\u1f10\u03c0\u03b5\u03af\u03c0\u03b5\u03c1"
-    evidence: "draft: Strong's Greek headword for G1897"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1897"
   - verse: ROM 9:27
     word: 19
     text: "\u03ba\u03b1\u03c4\u03ac\u03bb\u03b5\u03b9\u03bc\u03bc\u03b1"
     lemma: "\u03ba\u03b1\u03c4\u03ac\u03bb\u03b5\u03b9\u03bc\u03bc\u03b1"
-    evidence: "draft: Strong's Greek headword for G2640"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G2640"
   - verse: 1CO 7:38
     word: 3
     text: "\u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03b6\u03c9\u03bd"
     lemma: "\u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03b6\u03c9"
-    evidence: "draft: Strong's Greek headword for G1547"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1547"
   - verse: 1CO 7:38
     word: 9
     text: "\u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03b6\u03c9\u03bd"
     lemma: "\u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03b6\u03c9"
-    evidence: "draft: Strong's Greek headword for G1547"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1547"
   - verse: 2CO 11:28
     word: 4
     text: "\u1f10\u03c0\u03b9\u03c3\u03cd\u03c3\u03c4\u03b1\u03c3\u03af\u03c2"
     lemma: "\u1f10\u03c0\u03b9\u03c3\u03cd\u03c3\u03c4\u03b1\u03c3\u03b9\u03c2"
-    evidence: "draft: Strong's Greek headword for G1999"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1999"
   - verse: GAL 5:7
     word: 4
     text: "\u1f00\u03bd\u03ad\u03ba\u03bf\u03c8\u03b5"
     lemma: "\u1f00\u03bd\u03b1\u03ba\u03cc\u03c0\u03c4\u03c9"
-    evidence: "draft: Strong's Greek headword for G0348"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G0348"
   - verse: PHP 1:16
     word: 8
     text: "\u1f01\u03b3\u03bd\u1ff6\u03c2"
     lemma: "\u1f01\u03b3\u03bd\u1ff6\u03c2"
-    evidence: "draft: Strong's Greek headword for G0055"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G0055"
   - verse: PHP 1:25
     word: 7
     text: "\u03c3\u03c5\u03bc\u03c0\u03b1\u03c1\u03b1\u03bc\u03b5\u03bd\u1ff6"
     lemma: "\u03c3\u03c5\u03bc\u03c0\u03b1\u03c1\u03b1\u03bc\u03ad\u03bd\u03c9"
-    evidence: "draft: Strong's Greek headword for G4839"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G4839"
   - verse: 1TH 2:8
     word: 1
     text: "\u1f31\u03bc\u03b5\u03b9\u03c1\u03cc\u03bc\u03b5\u03bd\u03bf\u03b9"
@@ -336,52 +337,52 @@ lemmas:
     word: 11
     text: "\u03bf\u1f30\u03ba\u03bf\u03b4\u03bf\u03bc\u03af\u03b1\u03bd"
     lemma: "\u03bf\u1f30\u03ba\u03bf\u03b4\u03bf\u03bc\u03af\u03b1"
-    evidence: "draft: Strong's Greek headword for G3620"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3620"
   - verse: 1TI 6:20
     word: 3
     text: "\u03c0\u03b1\u03c1\u03b1\u03ba\u03b1\u03c4\u03b1\u03b8\u03ae\u03ba\u03b7\u03bd"
     lemma: "\u03c0\u03b1\u03c1\u03b1\u03ba\u03b1\u03c4\u03b1\u03b8\u03ae\u03ba\u03b7"
-    evidence: "draft: Strong's Greek headword for G3872"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3872"
   - verse: 2TI 1:14
     word: 2
     text: "\u03c0\u03b1\u03c1\u03b1\u03ba\u03b1\u03c4\u03b1\u03b8\u03ae\u03ba\u03b7\u03bd"
     lemma: "\u03c0\u03b1\u03c1\u03b1\u03ba\u03b1\u03c4\u03b1\u03b8\u03ae\u03ba\u03b7"
-    evidence: "draft: Strong's Greek headword for G3872"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3872"
   - verse: TIT 2:5
     word: 2
     text: "\u03bf\u1f30\u03ba\u03bf\u03c5\u03c1\u03bf\u03cd\u03c2"
     lemma: "\u03bf\u1f30\u03ba\u03bf\u03c5\u03c1\u03cc\u03c2"
-    evidence: "draft: Strong's Greek headword for G3626"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3626"
   - verse: HEB 12:23
     word: 0
     text: "\u03c0\u03b1\u03bd\u03b7\u03b3\u03cd\u03c1\u03b5\u03b9"
     lemma: "\u03c0\u03b1\u03bd\u03ae\u03b3\u03c5\u03c1\u03b9\u03c2"
-    evidence: "draft: Strong's Greek headword for G3831"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3831"
   - verse: JAS 3:8
     word: 7
     text: "\u1f00\u03ba\u03b1\u03c4\u03ac\u03c3\u03c7\u03b5\u03c4\u03bf\u03bd"
     lemma: "\u1f00\u03ba\u03b1\u03c4\u03ac\u03c3\u03c7\u03b5\u03c4\u03bf\u03c2"
-    evidence: "draft: Strong's Greek headword for G0183"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G0183"
   - verse: 1PE 3:8
     word: 8
     text: "\u03c6\u03b9\u03bb\u03cc\u03c6\u03c1\u03bf\u03bd\u03b5\u03c2"
     lemma: "\u03c6\u03b9\u03bb\u03cc\u03c6\u03c1\u03c9\u03bd"
-    evidence: "draft: Strong's Greek headword for G5391"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G5391"
   - verse: JUD 1:15
     word: 5
     text: "\u1f10\u03be\u03b5\u03bb\u03ad\u03b3\u03be\u03b1\u03b9"
     lemma: "\u1f10\u03be\u03b5\u03bb\u03ad\u03b3\u03c7\u03c9"
-    evidence: "draft: Strong's Greek headword for G1827"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1827"
   - verse: REV 2:1
     word: 3
     text: "\u1f18\u03c6\u03b5\u03c3\u03af\u03bd\u03b7\u03c2"
     lemma: "\u1f18\u03c6\u03b5\u03c3\u1fd6\u03bd\u03bf\u03c2"
-    evidence: "draft: Strong's Greek headword for G2179"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G2179"
   - verse: REV 2:8
     word: 5
     text: "\u03a3\u03bc\u03c5\u03c1\u03bd\u03b1\u03af\u03c9\u03bd"
     lemma: "\u03a3\u03bc\u03c5\u03c1\u03bd\u03b1\u1fd6\u03bf\u03c2"
-    evidence: "draft: Strong's Greek headword for G4668"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G4668"
   - verse: REV 7:4
     word: 6
     text: "\u03c1\u03bc\u03b4"
@@ -391,37 +392,37 @@ lemmas:
     word: 21
     text: "\u03c7\u03be\u03db"
     lemma: "\u03c7\u03be\u03db"
-    evidence: "draft: Strong's Greek headword for G5516"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G5516"
   - verse: REV 17:4
     word: 26
     text: "\u1f00\u03ba\u03b1\u03b8\u03ac\u03c1\u03c4\u03b7\u03c4\u03bf\u03c2"
     lemma: "\u1f00\u03ba\u03b1\u03b8\u03ac\u03c1\u03c4\u03b7\u03c2"
-    evidence: "draft: Strong's Greek headword for G0168"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G0168"
   - verse: REV 21:8
     word: 11
     text: "\u03c6\u03b1\u03c1\u03bc\u03b1\u03ba\u03b5\u1fe6\u03c3\u03b9"
     lemma: "\u03c6\u03b1\u03c1\u03bc\u03b1\u03ba\u03b5\u03cd\u03c2"
-    evidence: "draft: Strong's Greek headword for G5332"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G5332"
   - verse: REV 21:21
     word: 24
     text: "\u03b4\u03b9\u03b1\u03c6\u03b1\u03bd\u03ae\u03c2"
     lemma: "\u03b4\u03b9\u03b1\u03c6\u03b1\u03bd\u03ae\u03c2"
-    evidence: "draft: Strong's Greek headword for G1307"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1307"
   - verse: MAT 11:29
     word: 11
     text: "\u03c0\u03c1\u1fb7\u03cc\u03c2"
     lemma: "\u03c0\u03c1\u03b1\u03b0\u03c2"
-    evidence: "draft: Strong's Greek headword for G4239"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G4239"
   - verse: MAT 20:4
     word: 0
     text: "\u03ba\u1f00\u03ba\u03b5\u03af\u03bd\u03bf\u03b9\u03c2"
     lemma: "\u03ba\u1f00\u03ba\u03b5\u1fd6\u03bd\u03bf\u03c2"
-    evidence: "draft: Strong's Greek headword for G2548"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G2548"
   - verse: MRK 4:10
     word: 3
     text: "\u03ba\u03b1\u03c4\u03b1\u03bc\u03cc\u03bd\u03b1\u03c2"
     lemma: "\u03ba\u03b1\u03c4\u03b1\u03bc\u03cc\u03bd\u03b1\u03c2"
-    evidence: "draft: Strong's Greek headword for G2651"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G2651"
   - verse: MRK 6:56
     word: 30
     text: "\u1f25\u03c0\u03c4\u03bf\u03bd\u03c4\u03bf"
@@ -431,7 +432,7 @@ lemmas:
     word: 7
     text: "\u03ba\u03b1\u03c4\u03b1\u03bc\u03cc\u03bd\u03b1\u03c2"
     lemma: "\u03ba\u03b1\u03c4\u03b1\u03bc\u03cc\u03bd\u03b1\u03c2"
-    evidence: "draft: Strong's Greek headword for G2651"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G2651"
   - verse: LUK 24:47
     word: 14
     text: "\u1f00\u03c1\u03be\u03ac\u03bc\u03b5\u03bd\u03bf\u03bd"
@@ -446,52 +447,52 @@ lemmas:
     word: 12
     text: "\u039d\u03b5\u03ac\u03c0\u03bf\u03bb\u03b9\u03bd"
     lemma: "\u039d\u03b5\u03ac\u03c0\u03bf\u03bb\u03b9\u03c2"
-    evidence: "draft: Strong's Greek headword for G3496"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3496"
   - verse: ACT 18:12
     word: 2
     text: "\u1f00\u03bd\u03b8\u03c5\u03c0\u03b1\u03c4\u03b5\u03cd\u03bf\u03bd\u03c4\u03bf\u03c2"
     lemma: "\u1f00\u03bd\u03b8\u03c5\u03c0\u03b1\u03c4\u03b5\u03cd\u03c9"
-    evidence: "draft: Strong's Greek headword for G0445"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G0445"
   - verse: ACT 27:29
     word: 2
     text: "\u03bc\u03ae\u03c0\u03c9\u03c2"
     lemma: "\u03bc\u03ae\u03c0\u03c9\u03c2"
-    evidence: "draft: Strong's Greek headword for G3381"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3381"
   - verse: ROM 14:22
     word: 4
     text: "\u03c3\u03b1\u03c5\u03c4\u1f78\u03bd"
     lemma: "\u03c3\u03b5\u03b1\u03c5\u03c4\u03bf\u1fe6"
-    evidence: "draft: Strong's Greek headword for G4572"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G4572"
   - verse: 2CO 12:7
     word: 14
     text: "\u03a3\u03b1\u03c4\u1fb6\u03bd"
     lemma: "\u03a3\u03b1\u03c4\u1fb6\u03bd"
-    evidence: "draft: Strong's Greek headword for G4566"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G4566"
   - verse: HEB 6:14
     word: 1
     text: "\u1f2e"
     lemma: "\u1f26"
-    evidence: "draft: Strong's Greek headword for G2229"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G2229"
   - verse: JAS 3:5
     word: 8
     text: "\u03bc\u03b5\u03b3\u03b1\u03bb\u03b1\u03c5\u03c7\u03b5\u1fd6"
     lemma: "\u03bc\u03b5\u03b3\u03b1\u03bb\u03b1\u03c5\u03c7\u03ad\u03c9"
-    evidence: "draft: Strong's Greek headword for G3166"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G3166"
   - verse: 1PE 3:4
     word: 10
     text: "\u03c0\u03c1\u1fb3\u03ad\u03bf\u03c2"
     lemma: "\u03c0\u03c1\u03b1\u03b0\u03c2"
-    evidence: "draft: Strong's Greek headword for G4239"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G4239"
   - verse: REV 4:3
     word: 9
     text: "\u03c3\u03b1\u03c1\u03b4\u03af\u03bd\u1ff3"
     lemma: "\u03c3\u03ac\u03c1\u03b4\u03b9\u03bd\u03bf\u03c2"
-    evidence: "draft: Strong's Greek headword for G4555"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G4555"
   - verse: REV 6:14
     word: 5
     text: "\u03b5\u1f31\u03bb\u03b9\u03c3\u03c3\u03cc\u03bc\u03b5\u03bd\u03bf\u03bd"
     lemma: "\u03b5\u1f31\u03bb\u03af\u03c3\u03c3\u03c9"
-    evidence: "draft: Strong's Greek headword for G1507"
+    evidence: "confirmed by the maintainer: Strong's Greek headword for G1507"
   - verse: MAT 5:32
     word: 20
     text: "\u1f00\u03c0\u03bf\u03bb\u03b5\u03bb\u03c5\u03bc\u03ad\u03bd\u03b7\u03bd"
