@@ -7,6 +7,12 @@ Source file are mostly in [USX](https://ubsicap.github.io/usx/index.html) format
 The below described CLI tool is used to generate SQLite DB files to be
 imported into Bible Nav.
 
+Bible Nav's goals, roadmap and contributing guidelines, which cover this
+repository too, are in the app's repository:
+[goals and priorities](https://github.com/pixl-scribe/bible-nav/blob/master/GOALS.md),
+[roadmap](https://github.com/pixl-scribe/bible-nav/blob/master/ROADMAP.md),
+[contributing](https://github.com/pixl-scribe/bible-nav/blob/master/CONTRIBUTING.md).
+
 # Dev Setup
 ```
 npm i
@@ -67,3 +73,20 @@ hashed and signed, and how to check a copy with standard tools.
 Each text's source is recorded in `assets/<module-id>/PROVENANCE.md`. For the
 King James Version, `tools/compare-ebible.py` compares a module verse by verse
 with eBible.org's signed release, kept in `assets/eng_kjv/ebible/`.
+
+## License
+
+Bible Nav is freely given ("freely ye have received, freely give", Matthew
+10:8). The code, tools and documentation in this repository are licensed
+under [MIT No Attribution (MIT-0)](https://choosealicense.com/licenses/mit-0/),
+so you can copy, translate, modify, and distribute them without restriction
+and without needing to ask permission. See [LICENSE](LICENSE).
+
+The texts and data under `assets/`, and the modules generated from them,
+keep their sources' own licences: public domain, or Creative Commons
+licences that require credit (and, for some, sharing alike). Each
+module's licence is in its `config.yaml` and in the module itself, and its
+sources are described in `assets/<module-id>/PROVENANCE.md`.
+
+In the spirit of [Let's copy, church](https://copy.church/dedicate/), this
+project is offered for the free use of the church.

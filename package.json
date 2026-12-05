@@ -10,7 +10,7 @@
     "type": "git",
     "url": "git+https://github.com/pixl-scribe/bible-nav-modules.git"
   },
-  "license": "MIT",
+  "license": "MIT-0",
   "author": "",
   "type": "commonjs",
   "main": "src/index.ts",
