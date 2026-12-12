@@ -233,6 +233,31 @@ describe('TEI lexicon reader', () => {
     assert.equal(JSON.stringify(lexicon.entries[0].body).includes('ab'), false);
   });
 
+  test("a Bible's words that find an entry are lookups, not text", () => {
+    const ls = `      <entry xml:id="n2" xml:lang="en" bn:strong="G9">
+        <form type="lemma"><orth xml:lang="grc">am</orth></form>
+        <form type="lookup" bn:strong="G7"><orth xml:lang="grc">ax</orth></form>
+        <form type="lookup" bn:strong="G8"><orth xml:lang="grc">ax</orth></form>
+        <form type="lookup" bn:strong="G9"><orth xml:lang="grc">ay</orth></form>
+        <sense>x</sense>
+      </entry>`;
+    const lexicon = readTeiLexicon(tei(ls));
+    assert.deepEqual(
+      lexicon.lookups.map((l) => `${l.kind} ${l.value} ${l.entryKey}`),
+      [
+        'lemma am n2',
+        'strong G9 n2',
+        'strong G7 n2',
+        'lemma ax n2',
+        'strong G8 n2',
+        'lemma ay n2',
+      ]
+    );
+    assert.equal(JSON.stringify(lexicon.entries[0].body).includes('ax'), false);
+    const bad = ls.replace('bn:strong="G7"', 'bn:strong="G07"');
+    assert.throws(() => readTeiLexicon(tei(bad)), /not a Strong's number/);
+  });
+
   test('a link by headword must lead to an entry with that headword', () => {
     const ls = `      <entry xml:id="n1" xml:lang="en"><form type="lemma"><orth xml:lang="grc">a</orth></form>
         <etym><ref type="lemma" xml:lang="grc" bn:lemma="zz">zz</ref></etym></entry>`;

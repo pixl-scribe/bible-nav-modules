@@ -137,7 +137,13 @@ Tables:
     use (LS's root \*ERA, "earth", is shown with it and looked up without).
     An entry's inflected forms (`<form type="inflected">` in its TEI source,
     such as the aorist named in a headword's entry) are lemma lookups too,
-    so a word met in a text in that form finds the entry. Hebrew and Aramaic
+    so a word met in a text in that form finds the entry. A Bible's word
+    that finds an entry LS heads otherwise (another spelling, a word defined
+    inside the entry, a name whose meaning the entry gives) is written
+    `<form type="lookup" bn:strong="G1492"><orth xml:lang="grc">…</orth></form>`
+    in the entry and gives a lemma lookup and a `strong` lookup; LS's are
+    listed, with the reason for each, in
+    `assets/eng_middle_liddell/tr-lookups.yaml`. Hebrew and Aramaic
     headwords (BDB) get no lemma lookups yet: they are found by Strong's
     number. A Hebrew lemma lookup needs its own design, since pointed Hebrew
     must never be Unicode-normalized.

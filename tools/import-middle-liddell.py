@@ -396,6 +396,13 @@ class Converter:
                  f'        <form type="lemma"><orth xml:lang="grc">{headword}</orth></form>']
         for form in getattr(self, 'inflected', {}).get(entry_id, []):
             lines.append(f'        <form type="inflected"><orth xml:lang="grc">{self.greek(form, entry_id, "form")}</orth></form>')
+        for row in getattr(self, 'tr_lookups', {}).get(entry_id, []):
+            # A TR word that finds this entry (tr-lookups.yaml).
+            if row['headwords'][row['entries'].index(entry_id)] != headword:
+                raise Stop(f'tr-lookups.yaml: {row["lemma"]} lists {entry_id} as '
+                           f'{row["headwords"][row["entries"].index(entry_id)]!r}, but its headword is {headword!r}')
+            self.tr_used.add((row['lemma'], row['strong'], entry_id))
+            lines.append(f'        <form type="lookup" bn:strong="{row["strong"]}"><orth xml:lang="grc">{esc(row["lemma"])}</orth></form>')
         if notes:
             lines.append(f'        <note type="forms">{" ".join(self.forms(notes, entry_id).split())}</note>')
         for c in rest:
@@ -491,7 +498,7 @@ def header(source_sha, conv, entries_count):
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
-      <p>Each of the {entries_count} entries keeps its Perseus id as its xml:id (an entry the print has and Perseus lost is added with the id of the entry it follows plus ".1"); n is the homograph number where Perseus gives one, and bn:strong the Strong's Greek numbers whose headword is the same word. The note of type forms is the headword line (endings, article, principal parts); etym is the etymology (Perseus writes Liddell and Scott's "Hence" at the end of an entry as "from ..." on the next), and each sense a numbered sense, with its level in bn:level. gloss is a translation, usg an author or usage label (bn:title gives the author an "Id." refers to), and foreign a Greek, Latin or English word. A form of type inflected is another form of the headword that the entry names (such as an aorist), kept for lookups where Perseus had made it an entry of its own. A ref of type entry links to one entry; a ref of type lemma links to every entry with the headword in bn:lemma. Greek is converted from Perseus's Beta Code to Unicode (NFC).</p>
+      <p>Each of the {entries_count} entries keeps its Perseus id as its xml:id (an entry the print has and Perseus lost is added with the id of the entry it follows plus ".1"); n is the homograph number where Perseus gives one, and bn:strong the Strong's Greek numbers whose headword is the same word. The note of type forms is the headword line (endings, article, principal parts); etym is the etymology (Perseus writes Liddell and Scott's "Hence" at the end of an entry as "from ..." on the next), and each sense a numbered sense, with its level in bn:level. gloss is a translation, usg an author or usage label (bn:title gives the author an "Id." refers to), and foreign a Greek, Latin or English word. A form of type inflected is another form of the headword that the entry names (such as an aorist), kept for lookups where Perseus had made it an entry of its own. A form of type lookup is a word of the Textus Receptus (its dictionary form, with its Strong's number in bn:strong) that finds this entry although LS heads it otherwise: another spelling, a word defined inside this entry, or a name whose meaning this entry gives; each was reviewed, and the list with the reasons is assets/eng_middle_liddell/tr-lookups.yaml in Bible Nav's module generator. A ref of type entry links to one entry; a ref of type lemma links to every entry with the headword in bn:lemma. Greek is converted from Perseus's Beta Code to Unicode (NFC).</p>
       <p>A headword beginning with * is one Liddell and Scott print with an asterisk, a form not found in use, such as their roots ({conv.counts.get("headwords marked * (a form not found in use)", 0)} entries; Perseus writes the asterisk after the word). It is looked up without the asterisk.</p>
       <p>Liddell and Scott print two abbreviations for a repeated citation: "Id." (idem, the same author) and "Ib." (ibidem, the same passage). Perseus writes both as "id=" with the author, so the source can't tell them apart, and every one is given here as "Id.". By a count of the scan's text, about one in five should read "Ib.".</p>
       <p>English words Perseus left in the bare text of its Greek headword-line notes (such as "fut." and "or") are kept as English.</p>
@@ -607,6 +614,28 @@ def replaced(e, fix):
     return new
 
 
+def load_tr_lookups():
+    """tr-lookups.yaml: TR words (lemma and Strong's number) that find
+    entries their own spelling doesn't reach, by entry."""
+    rows = yaml.safe_load((ASSETS / 'tr-lookups.yaml').read_text(encoding='utf-8')) or []
+    by_entry, seen = {}, set()
+    for row in rows:
+        if set(row) != {'lemma', 'strong', 'entries', 'headwords', 'decided', 'why'}:
+            raise Stop(f'tr-lookups.yaml: unexpected fields in {row}')
+        if not re.fullmatch(r'G[1-9]\d*', row['strong']):
+            raise Stop(f'tr-lookups.yaml: {row["lemma"]}: Strong\'s number {row["strong"]!r}')
+        if unicodedata.normalize('NFC', row['lemma']) != row['lemma'] or not row['lemma'].strip():
+            raise Stop(f'tr-lookups.yaml: lemma {row["lemma"]!r} is not NFC')
+        if not row['entries'] or len(row['entries']) != len(row['headwords']) or len(set(row['entries'])) != len(row['entries']):
+            raise Stop(f'tr-lookups.yaml: {row["lemma"]}: entries and headwords don\'t pair up')
+        if (row['lemma'], row['strong']) in seen:
+            raise Stop(f'tr-lookups.yaml: {row["lemma"]} {row["strong"]} listed twice')
+        seen.add((row['lemma'], row['strong']))
+        for entry in row['entries']:
+            by_entry.setdefault(entry, []).append(row)
+    return rows, by_entry
+
+
 def main():
     draft = '--draft' in sys.argv[1:]
     source_sha = check_source()
@@ -637,6 +666,8 @@ def main():
     entries = [replaced(e, replacements[e.get('id')]) if e.get('id') in replacements else e for e in entries]
     conv = Converter(corrections, draft=draft)
     conv.inflected = inflected
+    tr_rows, conv.tr_lookups = load_tr_lookups()
+    conv.tr_used = set()
     # Entries a correction has dealt with: nothing left to flag in them.
     conv.settled = set(replacements) | {c['after'] for c in additions.values()}
     for entry_id, fix in replacements.items():
@@ -676,6 +707,10 @@ def main():
             body.append(conv.entry(e, strong))
         except Stop as stop:
             problems.append(str(stop))
+    for row in tr_rows:
+        for entry in row['entries']:
+            if (row['lemma'], row['strong'], entry) not in conv.tr_used:
+                problems.append(f'tr-lookups.yaml: {row["lemma"]} lists {entry}, which isn\'t an entry')
     unused = set(corrections) - conv.used
     for key in sorted(unused):
         problems.append(f'correction for {key[0]} not used: {key[1]!r} (fixed upstream, or mistyped)')
@@ -697,6 +732,7 @@ def main():
     print(f'  stray breves and macrons left out: {len(conv.dropped_length)}')
     print(f'  Strong\'s numbers linked: {linked} (to {len(strong)} headwords)')
     print(f'  corrections applied: {len(conv.applied)}')
+    print(f'  TR lookups: {len(conv.tr_used)} (from {len(tr_rows)} TR words)')
     if draft:
         print(f'  DRAFT: {len(conv.pending)} unsettled, left as Beta Code')
     for flag in conv.flags:

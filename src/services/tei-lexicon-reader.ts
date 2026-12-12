@@ -315,6 +315,8 @@ function readEntry(node: XmlNode): LexiconEntry {
   let haveForm = false;
   /** Other forms of the headword, for lookups only. */
   const inflected: string[] = [];
+  /** Words of a Bible that find this entry (LS's TR lookups). */
+  const bibleWords: { lemma: string; strong: string }[] = [];
   /** Other spellings printed on the headword line (BDB). */
   const variants: BodyElement[] = [];
 
@@ -342,6 +344,19 @@ function readEntry(node: XmlNode): LexiconEntry {
       }
       expectAttrs(orths[0], ['xml:lang'], where);
       inflected.push(plainText(orths[0], where));
+    } else if (name === 'form' && attrsOf(child).type === 'lookup') {
+      // A Bible's word (its lemma and Strong's number) that finds this
+      // entry although the entry heads it otherwise: a lookup, not text.
+      expectAttrs(child, ['type', 'bn:strong'], where);
+      const orths = elements(child, where);
+      if (orths.length !== 1 || nameOf(orths[0]) !== 'orth') {
+        throw new Error(`${where}: <form type="lookup"> holds one <orth>`);
+      }
+      expectAttrs(orths[0], ['xml:lang'], where);
+      bibleWords.push({
+        lemma: plainText(orths[0], where),
+        strong: attrsOf(child)['bn:strong'] ?? '',
+      });
     } else if (name === 'form') {
       if (haveForm || attrsOf(child).type !== 'lemma') {
         throw new Error(`${where}: one <form type="lemma"> expected`);
@@ -445,6 +460,7 @@ function readEntry(node: XmlNode): LexiconEntry {
   }
   entry.body = parts;
   INFLECTED.set(entry, inflected);
+  BIBLE_WORDS.set(entry, bibleWords);
   STRONG_ATTRS.set(
     entry,
     (attrs['bn:strong'] ?? '').split(/\s+/).filter(Boolean)
@@ -461,6 +477,12 @@ function checkCount(count: string | undefined, where: string): void {
 
 /** Other forms of each entry's headword, kept for lookupsFor. */
 const INFLECTED = new WeakMap<LexiconEntry, string[]>();
+
+/** Bible words that find each entry (form type="lookup"), for lookupsFor. */
+const BIBLE_WORDS = new WeakMap<
+  LexiconEntry,
+  { lemma: string; strong: string }[]
+>();
 
 /** Strong's own bn:strong numbers, kept for lookupsFor. */
 const STRONG_ATTRS = new WeakMap<LexiconEntry, string[]>();
@@ -494,8 +516,9 @@ export function lemmaForm(word: string): string {
 /**
  * An entry's lookups: its key, if that is a Strong's number (Strong's own
  * dictionaries); otherwise its headword and any inflected forms, as
- * lemmas, and the Strong's numbers the TEI file gives it (bn:strong, in
- * Liddell and Scott).
+ * lemmas, the Strong's numbers the TEI file gives it (bn:strong, in
+ * Liddell and Scott), and the lemma and number of each Bible word listed
+ * as finding it (form type="lookup").
  * Strong's dictionaries get no lemma lookups, so their published keys
  * roots stay as they are.
  */
@@ -532,6 +555,32 @@ function lookupsFor(entry: LexiconEntry): Lookup[] {
       );
     }
     lookups.push({ kind: 'strong', value: normal, entryKey: entry.key });
+  }
+  // Bible words that find the entry: their lemma (Greek only) and number.
+  for (const word of BIBLE_WORDS.get(entry) ?? []) {
+    const normal = normalizeStrong(word.strong);
+    if (normal !== word.strong) {
+      throw new Error(
+        `entry ${entry.key}: "${word.strong}" is not a Strong's number`
+      );
+    }
+    const add: Lookup[] = [
+      { kind: 'strong', value: normal, entryKey: entry.key },
+    ];
+    if (entry.headwordLang === 'grc') {
+      add.push({
+        kind: 'lemma',
+        value: lemmaForm(word.lemma),
+        entryKey: entry.key,
+      });
+    }
+    for (const lookup of add) {
+      if (
+        !lookups.some((l) => l.kind === lookup.kind && l.value === lookup.value)
+      ) {
+        lookups.push(lookup);
+      }
+    }
   }
   return lookups;
 }

@@ -15,6 +15,11 @@ each sense, as plain text; checks that every link leads to an entry with
 the linked word as its headword, and every link by headword to two or
 more; and recomputes each entry's Strong's numbers from Strong's Greek.
 With --draft, text the converter left as Beta Code is accepted as such.
+
+The lookups for words of the Textus Receptus (form type="lookup") must be
+exactly those tr-lookups.yaml lists, on entries with the headwords it
+names, and each word, with its Strong's number, must be one the TR
+(assets/grc_scrivener/*.usx) has.
 """
 import re
 import sys
@@ -31,6 +36,8 @@ ASSETS = Path('assets') / 'eng_middle_liddell'
 SOURCE = ASSETS / 'source' / 'Perseus_text_1999.04.0058.xml'
 TEI = ASSETS / 'eng_middle_liddell.tei.xml'
 GREEK_TEI = Path('assets') / 'eng_strongs_grc' / 'eng_strongs_grc.tei.xml'
+TR_LOOKUPS = ASSETS / 'tr-lookups.yaml'
+TR_USX = Path('assets') / 'grc_scrivener'
 BROKEN = 'failing on lembuf []'
 DIAERESIS = unicodedata.lookup('COMBINING DIAERESIS')
 DRAFT = '--draft' in sys.argv[1:]
@@ -306,6 +313,8 @@ def read_tei():
             'forms': flat(tei_plain(forms[0])) if forms else '',
             'parts': parts,
             'strong': e.getAttribute('bn:strong').split(),
+            'lookups': sorted((flat(tei_plain(elements(f, 'orth')[0])), f.getAttribute('bn:strong'))
+                              for f in elements(e, 'form') if f.getAttribute('type') == 'lookup'),
         }
         for r in e.getElementsByTagName('ref'):
             # A link inside a <sic> is the source's, not ours.
@@ -383,13 +392,37 @@ def main():
     for entry, t in tei.items():
         if sorted(t['strong']) != sorted(numbers.get(entry, [])):
             problems.append(f'{entry}: Strong\'s numbers {t["strong"]}, expected {numbers.get(entry, [])}')
+    # TR lookups: as the list gives them, and words the TR really has.
+    tr_words = set()
+    for usx in sorted(TR_USX.glob('*.usx')):
+        for w in minidom.parse(str(usx)).getElementsByTagName('char'):
+            if w.getAttribute('style') == 'w':
+                for lemma in w.getAttribute('lemma').split():
+                    for number in w.getAttribute('strong').split():
+                        tr_words.add((lemma, re.sub(r'^G0+', 'G', number)))  # USX pads: G0037
+    if not tr_words:
+        problems.append(f'no TR words read from {TR_USX}')
+    wanted = {}
+    for row in yaml.safe_load(TR_LOOKUPS.read_text(encoding='utf-8')) or []:
+        if (row['lemma'], row['strong']) not in tr_words:
+            problems.append(f'tr-lookups.yaml: the TR has no word {row["lemma"]} with {row["strong"]}')
+        for entry, headword in zip(row['entries'], row['headwords'], strict=True):
+            if entry not in tei or tei[entry]['headword'] != headword:
+                problems.append(f'tr-lookups.yaml: {row["lemma"]}: {entry} is not headed {headword!r}')
+            wanted.setdefault(entry, []).append((row['lemma'], row['strong']))
+    tr_lookups = 0
+    for entry, t in tei.items():
+        tr_lookups += len(t['lookups'])
+        if t['lookups'] != sorted(wanted.get(entry, [])):
+            problems.append(f'{entry}: TR lookups {t["lookups"]}, expected {sorted(wanted.get(entry, []))}')
     for p in problems[:40]:
         print(p)
     if problems:
         sys.exit(f'{len(problems)} differences')
     print(f'{len(tei)} entries match the source'
           + (f' ({source.unconverted} pieces of unsettled Greek accepted as a draft)' if DRAFT else '')
-          + f'; {len(links)} links and {sum(len(t["strong"]) for t in tei.values())} Strong\'s numbers checked.')
+          + f'; {len(links)} links, {sum(len(t["strong"]) for t in tei.values())} Strong\'s numbers'
+          + f' and {tr_lookups} TR lookups checked.')
 
 
 if __name__ == '__main__':

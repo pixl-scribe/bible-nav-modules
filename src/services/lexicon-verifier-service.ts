@@ -33,6 +33,7 @@ interface ScannedEntry {
   langs: string[];
   strong: string[];
   inflected: string[];
+  bibleWords: { strong: string; lemma: string }[];
   allCited: boolean;
   /** Scripture references: "sid" or "sid>meant", in order. */
   brefs: string[];
@@ -202,6 +203,11 @@ function scanTei(xml: string): ScannedEntry[] {
           /<form type="inflected"><orth xml:lang="[^"]+">([^<]*)<\/orth><\/form>/g
         ),
       ].map((m) => unescape(m[1])),
+      bibleWords: [
+        ...body.matchAll(
+          /<form type="lookup" bn:strong="([^"]*)"><orth xml:lang="[^"]+">([^<]*)<\/orth><\/form>/g
+        ),
+      ].map((m) => ({ strong: m[1], lemma: unescape(m[2]) })),
     });
   }
   return entries;
@@ -389,6 +395,15 @@ export function verifyLexicon(dbFile: string, teiFile: string): LexiconSummary {
         }
       }
       for (const n of tei.strong) wanted.add(`strong ${n} ${tei.key}`);
+      for (const word of tei.bibleWords) {
+        wanted.add(`strong ${word.strong} ${tei.key}`);
+        if (tei.headwordLang === 'grc') {
+          wanted.add(`lemma ${lemmaOf(word.lemma)} ${tei.key}`);
+        }
+      }
+    }
+    if (have.size !== lookups.length) {
+      problems.push(`${lookups.length - have.size} lookups stored twice`);
     }
     for (const w of wanted) {
       if (!have.has(w)) problems.push(`missing lookup: ${w}`);

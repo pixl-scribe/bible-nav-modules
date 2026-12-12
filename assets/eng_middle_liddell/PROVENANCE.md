@@ -83,6 +83,37 @@ Rules applied to the whole text, each checked against the print:
   Dictionary (`eng_strongs_grc`): an entry gets a number when its headword
   is that number's headword.
 
+## Lookups for words of the Textus Receptus (2.0.0)
+
+Version 2.0.0 adds lookups only: its entries are the same as 1.0.0's,
+word for word. Bible Nav finds an LS entry from a word of the Textus
+Receptus by the word's dictionary form (lemma) or its Strong's number. For
+346 TR words neither reaches an entry by itself: LS spells the word
+another way (γίγνομαι for γίνομαι), defines it inside another entry (an
+adverb in -ως under its adjective, μακροθυμία under μακροθυμέω), or the
+word is a name whose meaning LS gives. `tr-lookups.yaml` lists each of
+them, with the entries it finds, who decided it and why; the converter
+writes each as `<form type="lookup">` in the entry, giving 358 lemma and
+358 Strong's lookups (where two words share an entry, a lemma or number
+is stored once).
+
+Candidates came from `tools/find-ls-tr-lookups.py`: Strong's Greek
+headwords, spelling rules (γιν/γιγν, σσ/ττ, ρσ/ρρ and others), words
+written inside an entry, and, as review aids only, the headwords of
+Abbott-Smith's Manual Greek Lexicon of the New Testament (1922) and of
+STEPBible's formatted LSJ (neither is used or shipped). The maintainer
+reviewed them on 2026-12-12, with Strong's and Thayer's definitions as
+guides, and agreed rules for the rest, which Claude then applied card by
+card: a crasis word opens both its parts unless LS has the crasis itself
+(with the article, only the other word); an adverb opens its adjective;
+an entry that only points to another ("= ...") is listed with it; a
+missing word opens a sister word from the same root with the same
+meaning, never a different word; a name opens the Greek word it means, as
+Strong's derives it, and LS's entry for the name where there is one; and
+nothing is attached from a critical-text reading (παραβουλεύομαι, whose
+LS candidate παραβολεύομαι is the critical editions' word at Philippians
+2:30). Words with no fitting entry get no lookup.
+
 ## Corrections
 
 132 in all: the 65 joined words above, and 67 listed in
@@ -116,4 +147,8 @@ The first checks the source's SHA-256 and rewrites the TEI file. The second
 compares every entry of the TEI file with the source, applying the
 documented rules and corrections its own way and sharing no code with the
 converter except the Beta Code converter; on 2026-11-21 all 36,489 entries
-matched, with 16,339 links and 4,317 Strong's numbers checked.
+matched, with 16,339 links and 4,317 Strong's numbers checked. It also
+checks that the TEI file's TR lookups are exactly those `tr-lookups.yaml`
+lists, on entries with the headwords it names, and that the TR
+(`assets/grc_scrivener`) has each word with its Strong's number; on
+2026-12-12 all 359 matched.
