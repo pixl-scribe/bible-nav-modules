@@ -47,6 +47,7 @@ corrections.yaml settles it.
 tools/check-middle-liddell.py checks the result independently.
 """
 import hashlib
+import html
 import re
 import sys
 import unicodedata
@@ -398,9 +399,11 @@ class Converter:
             lines.append(f'        <form type="inflected"><orth xml:lang="grc">{self.greek(form, entry_id, "form")}</orth></form>')
         for row in getattr(self, 'tr_lookups', {}).get(entry_id, []):
             # A TR word that finds this entry (tr-lookups.yaml).
-            if row['headwords'][row['entries'].index(entry_id)] != headword:
+            # The headword as read: a corrected one by its correction.
+            shown = html.unescape(re.sub(r'<[^>]+>', '', re.sub(r'<sic>.*?</sic>', '', headword)))
+            if row['headwords'][row['entries'].index(entry_id)] != shown:
                 raise Stop(f'tr-lookups.yaml: {row["lemma"]} lists {entry_id} as '
-                           f'{row["headwords"][row["entries"].index(entry_id)]!r}, but its headword is {headword!r}')
+                           f'{row["headwords"][row["entries"].index(entry_id)]!r}, but its headword is {shown!r}')
             self.tr_used.add((row['lemma'], row['strong'], entry_id))
             lines.append(f'        <form type="lookup" bn:strong="{row["strong"]}"><orth xml:lang="grc">{esc(row["lemma"])}</orth></form>')
         if notes:
@@ -685,10 +688,11 @@ def main():
     heads = set()
     for e in entries:
         raw = headword_beta(e.find('form/orth').text)[0]
+        fix = corrections.get((e.get('id'), raw))
         try:
-            h = bare(beta_to_unicode(raw, drop_stray_length=True))
+            # A corrected headword is matched as corrected.
+            h = bare(beta_to_unicode(fix['corr'] if fix and 'corr' in fix else raw, drop_stray_length=True))
         except BetaCodeError:
-            fix = corrections.get((e.get('id'), raw))
             if fix:
                 h = bare(beta_to_unicode(fix['corr'], drop_stray_length=True))
             else:

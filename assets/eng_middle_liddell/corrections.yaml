@@ -555,3 +555,96 @@
   source: <form opt="n"><orth extent="full" lang="greek" opt="n">sugxwneu/w</orth></form> <note anchored="yes" type="infl" place="unspecified">fut. <foreign lang="greek">sw</foreign></note> <sense level="0" n="0" id="n30696.0" opt="n"><trans opt="n"><tr opt="n">to melt down</tr></trans>, <usg opt="n">Dem.</usg></sense>
   replace: <note type="alt" lang="greek">sug-xwneu/w,</note> <note anchored="yes" type="infl" place="unspecified">fut. <foreign lang="greek">sw</foreign></note> <sense level="0" n="0" id="n30696.0" opt="n"><trans opt="n"><tr opt="n">to melt down</tr></trans>, <usg opt="n">Dem.</usg></sense>
   evidence: '1889 printing (Internet Archive intermediategree00lidd), page 756 (viewer page 761 of 919): "syg-choneuo, f. so, to melt down, Dem."; checked by the maintainer on 2026-11-21. Perseus lost the headword line; the two entries share a meaning in print too.'
+
+# Headwords Perseus misspelled, found while reviewing lookups for the TR's
+# words (2026-12-12). Each was read in the 1889 page image by Claude, in a
+# crop of the entry, and checked in the scan by the maintainer, on
+# 2026-12-12.
+
+- entry: n31766
+  source: su
+  corr: su/
+  evidence: >-
+    1889 printing (Internet Archive intermediategree00lidd), page 752
+    (viewer page 757 of 919): "SY' [u], subst. Pron. of the second pers.,
+    thou", that is sy with an acute; Perseus lost the accent.
+- entry: n16653
+  source: ka)n
+  corr: ka)/n
+  evidence: >-
+    1889 printing (Internet Archive intermediategree00lidd), page 399
+    (viewer page 404 of 919): "kan, crasis, I. for kai an", with smooth
+    breathing and acute on the alpha (kan with smooth breathing alone is the
+    entry above it, crasis for kai en).
+- entry: n4677
+  source: a(/ra
+  corr: a)/ra
+  evidence: >-
+    1889 printing (Internet Archive intermediategree00lidd), page 113
+    (viewer page 118 of 919): "'ARA, Ep. rha (enclitic) and before a
+    consonant ar: Inferential Particle", with smooth breathing; Perseus has
+    a rough one.
+- entry: n26596
+  source: poimh/
+  corr: poimh/n
+  evidence: >-
+    1889 printing (Internet Archive intermediategree00lidd), page 652
+    (viewer page 657 of 919): "poimen, enos, ho, voc. poimen, a herdsman
+    or shepherd"; Perseus lost the final nu (its headword line has it).
+- entry: n21938
+  source: neani/hs
+  corr: neani/as
+  evidence: >-
+    1889 printing (Internet Archive intermediategree00lidd), page 526
+    (viewer page 531 of 919): "neanias, ou, Ep. and Ion. neenies, eo, ho,
+    (neos) a young man, youth"; Perseus heads the entry with the Attic
+    word's ending changed to the Ionic -ies.
+- entry: n21938
+  source: nea_ni/hs, ou,
+  corr: nea_ni/as, ou,
+  evidence: >-
+    1889 printing (Internet Archive intermediategree00lidd), page 526
+    (viewer page 531 of 919): the headword line reads "neanias, ou, Ep.
+    and Ion. neenies, eo, ho"; Perseus's line lost the Ionic form, which
+    is not restored here.
+- entry: n33923
+  source: u(ph/kous
+  corr: u(ph/koos
+  evidence: >-
+    1889 printing (Internet Archive intermediategree00lidd), page 839
+    (viewer page 844 of 919): "hyp-ekoos, on, (akoe) giving ear,
+    listening to"; Perseus gives the contracted form.
+- entry: n33923
+  source: u(p-h/kous, oun,
+  corr: u(p-h/koos, on,
+  evidence: >-
+    1889 printing (Internet Archive intermediategree00lidd), page 839
+    (viewer page 844 of 919): the headword line reads "hyp-ekoos, on,".
+- entry: n13119
+  source: e)re/idw
+  corr: e)rei/dw
+  evidence: >-
+    1889 printing (Internet Archive intermediategree00lidd), page 312
+    (viewer page 317 of 919): "EREI'DO: Ep. impf. ereidon", the accent on
+    the iota; Perseus has it on the epsilon.
+- entry: n23055
+  source: o(/loc
+  corr: o(/los
+  evidence: >-
+    1889 printing (Internet Archive intermediategree00lidd), page 553
+    (viewer page 558 of 919): "'OLOS, Ion. oulos, e, on, whole, entire,
+    complete"; Perseus has c (xi) for s.
+- entry: n23055
+  source: 'o(/loc, '
+  corr: 'o(/los, '
+  evidence: >-
+    1889 printing (Internet Archive intermediategree00lidd), page 553
+    (viewer page 558 of 919): the headword line reads "holos, Ion. oulos".
+- entry: n36465
+  source: w(/s
+  corr: w(s
+  evidence: >-
+    1889 printing (Internet Archive intermediategree00lidd), page 907
+    (viewer page 912 of 919): "hos: A. Adverb of Manner, either hos (with
+    accent) Demonstr. so, thus ... or hos (without accent) Relat. as", the
+    headword printed without an accent.

@@ -75,18 +75,20 @@ Rules applied to the whole text, each checked against the print:
   "Id." (the same author), so every one is given as "Id."; by a count of
   the scan's text about one in five should read "Ib.". The TEI file's
   header says so.
-- **Cross-references** link to the entry with that headword (15,946), or
+- **Cross-references** link to the entry with that headword (15,957), or
   to every entry sharing it (393); a form that is no headword stays plain
-  Greek (2,993). LS's compound hyphens (phil-anthropos) are ignored for
+  Greek (2,982). LS's compound hyphens (phil-anthropos) are ignored for
   this, and an entry never links to itself.
-- **Strong's numbers** (4,259 on 4,252 entries) come from Strong's Greek
+- **Strong's numbers** (4,267 on 4,260 entries) come from Strong's Greek
   Dictionary (`eng_strongs_grc`): an entry gets a number when its headword
   is that number's headword.
 
 ## Lookups for words of the Textus Receptus (2.0.0)
 
-Version 2.0.0 adds lookups only: its entries are the same as 1.0.0's,
-word for word. Bible Nav finds an LS entry from a word of the Textus
+Version 2.0.0 adds these lookups, and corrects nine headwords Perseus
+misspelled (below), found during the review; nothing else in the
+entries changed, apart from cross-references to those headwords, which
+now link to them. Bible Nav finds an LS entry from a word of the Textus
 Receptus by the word's dictionary form (lemma) or its Strong's number. For
 346 TR words neither reaches an entry by itself: LS spells the word
 another way (γίγνομαι for γίνομαι), defines it inside another entry (an
@@ -116,7 +118,7 @@ LS candidate παραβολεύομαι is the critical editions' word at Philip
 
 ## Corrections
 
-132 in all: the 65 joined words above, and 67 listed in
+144 in all: the 65 joined words above, and 79 listed in
 `corrections.yaml`, each with the printed page that shows it and applied
 only while the source still matches exactly. Each appears in the TEI file
 as `<choice><sic>…</sic><corr>…</corr></choice>` or, for a whole entry, in
@@ -129,6 +131,7 @@ the header's list of changes, which quotes the source and the correction.
 | Entry rewritten | 34 | Perseus lost text or misplaced it | the letter articles for sigma and zeta, myops, soter, Iapyx |
 | Duplicate removed | 1 | The same entry twice | *ergo (n13106) |
 | Entry added | 3 | A printed entry Perseus lost | dikaiotes, dimoros, ana-molein |
+| Headword corrected | 12 | A headword Perseus misspelled, and its headword line where that repeats it (2.0.0) | sy without its accent, holox for holos, hypekous for hypekoos, hos with an accent it doesn't print |
 | Entry folded | 3 | An entry Perseus made for another form of a printed headword | anablosko and anemolon into ana-molein; aizeios into aizeos |
 
 Added entries take the key of the entry they follow plus ".1" (n8417.1).
@@ -151,4 +154,5 @@ matched, with 16,339 links and 4,317 Strong's numbers checked. It also
 checks that the TEI file's TR lookups are exactly those `tr-lookups.yaml`
 lists, on entries with the headwords it names, and that the TR
 (`assets/grc_scrivener`) has each word with its Strong's number; on
-2026-12-12 all 359 matched.
+2026-12-12 all 36,489 entries matched, with 16,350 links, 4,326
+Strong's numbers and 359 TR lookups checked.

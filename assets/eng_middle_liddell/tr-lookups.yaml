@@ -329,7 +329,7 @@
   entries:
   - n4677
   headwords:
-  - ἅρα
+  - ἄρα
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἀρήν
@@ -1023,7 +1023,7 @@
   entries:
   - n13119
   headwords:
-  - ἐρέιδω
+  - ἐρείδω
   decided: proposed, accepted by the maintainer
   why: 'LS''s ἐρείδω entry (headword misprinted "ἐρέιδω" in Perseus): to make one thing lean against another, to fix firmly'
 - lemma: ἔρημος
@@ -1337,7 +1337,7 @@
   entries:
   - n16653
   headwords:
-  - κἀν
+  - κἄν
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Κανανίτης
@@ -1681,7 +1681,7 @@
   entries:
   - n21938
   headwords:
-  - νεανίης
+  - νεανίας
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Νεάπολις
@@ -1771,7 +1771,7 @@
   entries:
   - n23055
   headwords:
-  - ὅλοξ
+  - ὅλος
   decided: set at the maintainer's request
   why: chosen by the maintainer in the review
 - lemma: ὅλως
@@ -1779,7 +1779,7 @@
   entries:
   - n23055
   headwords:
-  - ὅλοξ
+  - ὅλος
   decided: set at the maintainer's request
   why: chosen by the maintainer in the review
 - lemma: ὁμοίως
@@ -1995,7 +1995,7 @@
   entries:
   - n26596
   headwords:
-  - ποιμή
+  - ποιμήν
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πολυμερῶς
@@ -2331,7 +2331,7 @@
   entries:
   - n31766
   headwords:
-  - συ
+  - σύ
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: συκομωραία
@@ -2609,7 +2609,7 @@
   entries:
   - n33923
   headwords:
-  - ὑπήκους
+  - ὑπήκοος
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ὑστέρησις
@@ -2818,7 +2818,7 @@
   - n36465
   - n36467
   headwords:
-  - ὥς
+  - ὡς
   - ὥσπερ
   decided: maintainer
   why: 'LS''s ὥσπερ entries: n36465 (headed "ὥς" in Perseus) "like ὡσπερεί, as it were", and n36467 "just as if … ὥσπερ εἰ"; Thayer: ὡσπερεί from ὥσπερ and εἰ, "as, as it were".'
