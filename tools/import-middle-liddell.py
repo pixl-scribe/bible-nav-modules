@@ -617,20 +617,27 @@ def replaced(e, fix):
     return new
 
 
+# How a TR word relates to an entry it finds (tr-lookups.yaml's header).
+RELATIONS = {'spelling', 'form', 'within', 'sister', 'parts', 'see', 'name'}
+
+
 def load_tr_lookups():
     """tr-lookups.yaml: TR words (lemma and Strong's number) that find
     entries their own spelling doesn't reach, by entry."""
     rows = yaml.safe_load((ASSETS / 'tr-lookups.yaml').read_text(encoding='utf-8')) or []
     by_entry, seen = {}, set()
     for row in rows:
-        if set(row) != {'lemma', 'strong', 'entries', 'headwords', 'decided', 'why'}:
+        if set(row) != {'lemma', 'strong', 'entries', 'headwords', 'relations', 'decided', 'why'}:
             raise Stop(f'tr-lookups.yaml: unexpected fields in {row}')
         if not re.fullmatch(r'G[1-9]\d*', row['strong']):
             raise Stop(f'tr-lookups.yaml: {row["lemma"]}: Strong\'s number {row["strong"]!r}')
         if unicodedata.normalize('NFC', row['lemma']) != row['lemma'] or not row['lemma'].strip():
             raise Stop(f'tr-lookups.yaml: lemma {row["lemma"]!r} is not NFC')
-        if not row['entries'] or len(row['entries']) != len(row['headwords']) or len(set(row['entries'])) != len(row['entries']):
+        if (not row['entries'] or len(row['entries']) != len(row['headwords'])
+                or len(row['entries']) != len(row['relations']) or len(set(row['entries'])) != len(row['entries'])):
             raise Stop(f'tr-lookups.yaml: {row["lemma"]}: entries and headwords don\'t pair up')
+        if set(row['relations']) - RELATIONS:
+            raise Stop(f'tr-lookups.yaml: {row["lemma"]}: unknown relation {sorted(set(row["relations"]) - RELATIONS)}')
         if (row['lemma'], row['strong']) in seen:
             raise Stop(f'tr-lookups.yaml: {row["lemma"]} {row["strong"]} listed twice')
         seen.add((row['lemma'], row['strong']))

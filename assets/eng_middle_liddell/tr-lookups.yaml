@@ -8,7 +8,19 @@
 # Strong's lookup (strong), written in the TEI file as
 # <form type="lookup" bn:strong="..."><orth>lemma</orth></form>.
 # headwords repeat the entries' headwords as the TEI file has them, so
-# the converter can refuse a row whose entry key was mistyped.
+# the converter can refuse a row whose entry key was mistyped. relations
+# say how the word relates to each entry (for the Strong's to Liddell and
+# Scott table, tools/make-strongs-ls-map.py):
+#   spelling  the same word, spelled, accented or capitalized otherwise
+#   form      a form of the word LS heads (a tense, case, comparison, the
+#             neuter as an adverb)
+#   within    a related word LS defines inside the entry (an adverb in -ως
+#             under its adjective, a feminine, a place under its people)
+#   sister    a word from the same root with the same meaning, which LS
+#             lacks
+#   parts     a crasis or compound of particles, opening its parts
+#   see       the entry another listed entry points to ("= ...")
+#   name      the meaning of a name, as Strong's derives it
 #
 # Reviewed 2026-12-12 on a private review page: candidates found by
 # tools/find-ls-tr-lookups.py (Strong's Greek headwords, spelling rules,
@@ -34,6 +46,8 @@
   - n162
   headwords:
   - ἁγίζω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἁγνῶς
@@ -42,6 +56,8 @@
   - n227
   headwords:
   - ἁγνός
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἁγνός: chaste, pure'
 - lemma: ἀδήλως
@@ -50,6 +66,8 @@
   - n408
   headwords:
   - ἄδηλος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἄδηλος: not seen or known, obscure'
 - lemma: ἀδιαλείπτως
@@ -58,6 +76,8 @@
   - n421
   headwords:
   - ἀδιάλειπτος
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἀδίκως
@@ -66,6 +86,8 @@
   - n438
   headwords:
   - ἄδικος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἄδικος: unjust'
 - lemma: ἁδρότης
@@ -74,6 +96,8 @@
   - n470
   headwords:
   - ἁδροτής
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἁδροτής: "abundance, NTest."'
 - lemma: ᾄδω
@@ -82,6 +106,8 @@
   - n493
   headwords:
   - ἀείδω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἀθέμιτος
@@ -90,6 +116,8 @@
   - n607
   headwords:
   - ἀθέμιστος
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἀθέμιστος: "of things, lawless, unlawful, ἀθέμιτα ἔργα"'
 - lemma: αἰσχροκερδῶς
@@ -98,6 +126,8 @@
   - n919
   headwords:
   - αἰσχροκερδής
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS αἰσχροκερδής: "adv. -δῶς, NTest."'
 - lemma: ἀκαίρως
@@ -106,6 +136,8 @@
   - n978
   headwords:
   - ἄκαιρος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἄκαιρος: "adv. -ρως"'
 - lemma: ἀκαταστασία
@@ -114,6 +146,8 @@
   - n1022
   headwords:
   - ἀκατάστατος
+  relations:
+  - sister
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἀκμήν
@@ -122,6 +156,8 @@
   - n1099
   headwords:
   - ἀκμή
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: 'LS ἀκμή: "ἀκμήν, acc. of ἀκμή, used as adv., … yet, still, Theocr., NTest."'
 - lemma: ἀκριβέστατος
@@ -130,6 +166,8 @@
   - n1190
   headwords:
   - ἀκριβής
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: 'LS ἀκριβής: exact, precise, strict (ἀκριβέστατος is its superlative)'
 - lemma: ἀκωλύτως
@@ -138,6 +176,8 @@
   - n1293
   headwords:
   - ἀκώλυτος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἀκώλυτος: "unhindered … adv. -τως"'
 - lemma: Ἀλέξανδρος
@@ -146,6 +186,8 @@
   - n1373
   headwords:
   - ἀλέξανδρος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ἀλέξανδρος "defending men … the usual name of Paris in Il." (names the proper name too) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: ἀληθῶς
@@ -154,6 +196,8 @@
   - n1401
   headwords:
   - ἀληθής
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἀλλοτριεπίσκοπος
@@ -162,6 +206,8 @@
   - n1550
   headwords:
   - ἀλλοτριοεπίσκοπος
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἀλλοτριοεπίσκοπος: "a busy-body in other men''s matters, NTest."'
 - lemma: ἀμέμπτως
@@ -170,6 +216,8 @@
   - n1731
   headwords:
   - ἄμεμπτος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: LS ἄμεμπτος, which names the adverb; blameless
 - lemma: Ἀμφίπολις
@@ -178,6 +226,8 @@
   - n2029
   headwords:
   - ἀμφίπολις
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἀμφίπολις: "as fem. Subst. a city between two seas or rivers, Thuc." (Amphipolis)'
 - lemma: ἀναγινώσκω
@@ -186,6 +236,8 @@
   - n2133
   headwords:
   - ἀναγιγνώσκω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἀναγκαστῶς
@@ -194,6 +246,8 @@
   - n2138
   headwords:
   - ἀναγκαστός
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἀναγκαστός: forced, constrained (adverb under the adjective)'
 - lemma: ἀνακεφαλαιόομαι
@@ -202,6 +256,8 @@
   - n2254
   headwords:
   - ἀνακεφαλαιόω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἀνακεφαλαιόω: "Pass. to be summed up, NTest."'
 - lemma: ἀναξίως
@@ -210,6 +266,8 @@
   - n2381
   headwords:
   - ἀνάξιος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἀνάξιος: "adv., ἀναξίως"'
 - lemma: ἀνοίγω
@@ -218,6 +276,8 @@
   - n2951
   headwords:
   - ἀνοίγνυμι
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἀνόμως
@@ -226,6 +286,8 @@
   - n2990
   headwords:
   - ἄνομος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἄνομος: "adv. -μως"'
 - lemma: ἀντιπέραν
@@ -234,6 +296,8 @@
   - n3325
   headwords:
   - ἀντιπέρας
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἀντιπέρας: "over against, on the other side"; ἀντιπέρα "the opposite coast" is the noun'
 - lemma: ἀνώγεον
@@ -242,6 +306,8 @@
   - n3503
   headwords:
   - ἀνώγαιον
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἀνώγαιον: "the upper floor of a house … NTest."'
 - lemma: ἀξίως
@@ -250,6 +316,8 @@
   - n3556
   headwords:
   - ἄξιος
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἀπεκδύομαι
@@ -258,6 +326,8 @@
   - n3800
   headwords:
   - ἀπεκδύνω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἀπεκδύνω: "ἀπεκδύομαι, to strip off oneself, to put off … NTest."'
 - lemma: ἁπλοῦς
@@ -266,6 +336,8 @@
   - n3926
   headwords:
   - ἁπλόος
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἁπλόος (contracted ἁπλοῦς): single, simple'
 - lemma: ἀπογενόμενος
@@ -274,6 +346,8 @@
   - n3965
   headwords:
   - ἀπογίγνομαι
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: 'LS ἀπογίγνομαι: "to be away from, have no part in a thing" (1 Pet 2:24, "being dead to sins")'
 - lemma: ἀπόδεκτος
@@ -282,6 +356,8 @@
   - n3994
   headwords:
   - ἀποδεκτός
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἀποδεκτός: "acceptable, NTest."'
 - lemma: ἀπονίπτω
@@ -290,6 +366,8 @@
   - n4269
   headwords:
   - ἀπονίζω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἀπονίζω (Attic for ἀπονίπτω): to wash off, wash clean, "properly of the hands"'
 - lemma: ἀπορφανίζω
@@ -298,6 +376,8 @@
   - n4377
   headwords:
   - ἀπορφανίζομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἀπορφανίζομαι: "to be torn away from one, NTest."'
 - lemma: ἀποστάσιον
@@ -306,6 +386,8 @@
   - n4426
   headwords:
   - ἀποστασίου
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἀποτόμως
@@ -314,6 +396,8 @@
   - n4505
   headwords:
   - ἀπότομος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: LS ἀπότομος "cut off, abrupt … metaph. severe"; not a candidate (ἀποτοξεύω "to shoot arrows" is wrong)
 - lemma: ἀπροσωπολήπτως
@@ -322,6 +406,8 @@
   - n4636
   headwords:
   - ἀπροσωπόληπτος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἀπροσωπόληπτος: "adv. -τως, without respect of persons, NTest."'
 - lemma: ἄρα
@@ -330,6 +416,8 @@
   - n4677
   headwords:
   - ἄρα
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἀρήν
@@ -338,6 +426,8 @@
   - n4886
   headwords:
   - ἀρνός
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: LS ἀρνός (the lamb, whose nominative is ἀρήν)
 - lemma: Ἀρίσταρχος
@@ -346,6 +436,8 @@
   - n4810
   headwords:
   - ἀρίσταρχος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ἀρίσταρχος "best-ruling" Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: Ἀριστόβουλος
@@ -354,6 +446,8 @@
   - n4819
   headwords:
   - ἀριστόβουλος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ἀριστόβουλος "best-advising" Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: ἄρρην
@@ -362,6 +456,8 @@
   - n4954
   headwords:
   - ἄρσην
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Ἀρχέλαος
@@ -370,6 +466,8 @@
   - n5045
   headwords:
   - ἀρχέλαος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ἀρχέλαος "leading the people, a chief" Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: ἀσμένως
@@ -378,6 +476,8 @@
   - n5170
   headwords:
   - ἄσμενος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: LS ἄσμενος, which names the adverb; well-pleased, glad
 - lemma: Ἀσύγκριτος
@@ -386,6 +486,8 @@
   - n5290
   headwords:
   - ἀσύγκριτος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ἀσύγκριτος "not to be compared" Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: ἀσφαλίζω
@@ -394,6 +496,8 @@
   - n5327
   headwords:
   - ἀσφαλίζομαι
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἀσφαλῶς
@@ -402,6 +506,8 @@
   - n5326
   headwords:
   - ἀσφαλής
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἀσώτως
@@ -410,6 +516,8 @@
   - n5349
   headwords:
   - ἄσωτος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἄσωτος: abandoned, profligate'
 - lemma: ἀτάκτως
@@ -418,6 +526,8 @@
   - n5351
   headwords:
   - ἄτακτος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἄτακτος: "adv. -τως, in an irregular, disorderly manner"'
 - lemma: ἀφόβως
@@ -426,6 +536,8 @@
   - n5812
   headwords:
   - ἄφοβος
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Ἀχαϊκός
@@ -434,6 +546,8 @@
   - n5877
   headwords:
   - Ἀχαιικός
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS Ἀχαιικός "Achaian" (Strong''s: from Ἀχαΐα) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: βαΐον
@@ -444,6 +558,9 @@
   headwords:
   - βάιον
   - βάις
+  relations:
+  - spelling
+  - see
   decided: proposed, accepted by the maintainer
   why: LS βάιον "= βάις, NTest." plus βάις "a palm-branch, NTest." (pointer + the entry it points to)
 - lemma: Βαπτιστής
@@ -452,6 +569,8 @@
   - n6105
   headwords:
   - βαπτιστής
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: βαρέως
@@ -460,6 +579,8 @@
   - n6156
   headwords:
   - βαρύς
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS βαρύς: "adv., βαρέως φέρειν τι to take a thing ill"; βαρέω is a different verb'
 - lemma: Βλάστος
@@ -468,6 +589,8 @@
   - n6329
   headwords:
   - βλαστός
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS βλαστός "a sprout, shoot" (Strong''s: perhaps from the base of βλαστάνω) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: βορρᾶς
@@ -476,6 +599,8 @@
   - n6428
   headwords:
   - Βορέας
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS Βορέας, the North wind; βορρᾶς is its contracted form (Strong''s: the north (properly, wind))'
 - lemma: βραδύτης
@@ -484,6 +609,8 @@
   - n6562
   headwords:
   - βραδυτής
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS βραδυτής: slowness'
 - lemma: βρύχω
@@ -494,6 +621,9 @@
   headwords:
   - βρύκω
   - βρυχηδόν
+  relations:
+  - spelling
+  - sister
   decided: maintainer
   why: 'LS βρύκω, the same verb as βρύχω (Thayer: "of the same origin … cf. δέχω and δέκω"), plus βρυχηδόν "with gnashing of teeth". Suggested; maintainer to confirm on the card.'
 - lemma: γαμίσκω
@@ -502,6 +632,8 @@
   - n6734
   headwords:
   - γαμίζω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS γαμίζω: "to give in marriage, NTest." (γαμίσκω is a variant form)'
 - lemma: γέ
@@ -510,6 +642,8 @@
   - n6845
   headwords:
   - γε
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: γενέσια
@@ -518,6 +652,8 @@
   - n6825
   headwords:
   - γενέσιος
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: 'LS γενέσιος: "γενέσια, τά … used for [a birthday-feast] in NTest."'
 - lemma: γίνομαι
@@ -526,6 +662,8 @@
   - n6923
   headwords:
   - γίγνομαι
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: γινώσκω
@@ -534,6 +672,8 @@
   - n6924
   headwords:
   - γιγνώσκω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: γναφεύς
@@ -542,6 +682,8 @@
   - n18180
   headwords:
   - κναφεύς
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS κναφεύς: "a fuller, a cloth-dresser" (γν-/κν- spelling)'
 - lemma: γνησίως
@@ -550,6 +692,8 @@
   - n6983
   headwords:
   - γνήσιος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS γνήσιος: "adv. -ίως, lawfully, really, truly"'
 - lemma: δεικνύω
@@ -558,6 +702,8 @@
   - n7339
   headwords:
   - δείκνυμι
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: δεινῶς
@@ -566,6 +712,8 @@
   - n7363
   headwords:
   - δεινός
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: LS δεινός, which names the adverb; Strong's "terribly, excessively"
 - lemma: δεκαδύο
@@ -574,6 +722,8 @@
   - n9296
   headwords:
   - δώδεκα
+  relations:
+  - sister
   decided: proposed, accepted by the maintainer
   why: LS δώδεκα "twelve"; the δυώδεκα candidates are the Homeric form (and a duplicate pair)
 - lemma: δεκαπέντε
@@ -582,6 +732,8 @@
   - n25486
   headwords:
   - πεντεκαίδεκα
+  relations:
+  - sister
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Δεκάπολις
@@ -590,6 +742,8 @@
   - n7405
   headwords:
   - δεκάπολις
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: δεκατέσσαρες
@@ -598,6 +752,8 @@
   - n32458
   headwords:
   - τεσσαρεσκαίδεκα
+  relations:
+  - sister
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: δέομαι
@@ -606,6 +762,8 @@
   - n7543
   headwords:
   - δέω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: δευτερόπρωτος
@@ -614,6 +772,8 @@
   - n7534
   headwords:
   - δευτερόπρωτον
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: LS δευτερόπρωτον σάββατον
 - lemma: διαγίνομαι
@@ -622,6 +782,8 @@
   - n7691
   headwords:
   - διαγίγνομαι
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: διαγινώσκω
@@ -630,6 +792,8 @@
   - n7692
   headwords:
   - διαγιγνώσκω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS διαγιγνώσκω: "ionic … late -γινώσκω", to distinguish, discern; διαγίγνομαι is a different verb'
 - lemma: Δίδυμος
@@ -638,6 +802,8 @@
   - n8298
   headwords:
   - δίδυμος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS δίδυμος "twin" (John 11:16 "Thomas, which is called Didymus") Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: δικαίως
@@ -646,6 +812,8 @@
   - n8416
   headwords:
   - δίκαιος
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Διονύσιος
@@ -654,6 +822,8 @@
   - n8510
   headwords:
   - Διόνυσος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS Διόνυσος "Dionysus" (Strong''s: from Διόνυσος) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: διοπετής
@@ -662,6 +832,8 @@
   - n8513
   headwords:
   - Διοπετής
+  relations:
+  - spelling
   decided: set at the maintainer's request
   why: chosen by the maintainer in the review
 - lemma: Διόσκουροι
@@ -670,6 +842,8 @@
   - n8537
   headwords:
   - Διόσκοροι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS Διόσκοροι: "the sons of Zeus and Leda, Castor and Pollux" (Acts 28:11)'
 - lemma: διπλοῦς
@@ -678,6 +852,8 @@
   - n8557
   headwords:
   - διπλόος
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: διώκτης
@@ -686,6 +862,8 @@
   - n8659
   headwords:
   - διωκτήρ
+  relations:
+  - sister
   decided: proposed, accepted by the maintainer
   why: LS διωκτήρ "a pursuer"; LS lacks διώκτης. Sister word from the same root with the same meaning, attached by the rule the maintainer approved (2026-12-12).
 - lemma: δοκίμιον
@@ -694,6 +872,8 @@
   - n8701
   headwords:
   - δοκιμεῖον
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS δοκιμεῖον: "a test, means of testing, Plat., NTest."'
 - lemma: Δορκάς
@@ -702,6 +882,8 @@
   - n8792
   headwords:
   - δορκάς
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS δορκάς "a kind of deer … the gazelle" (Acts 9:36 translates the name) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: δούλη
@@ -710,6 +892,8 @@
   - n8821
   headwords:
   - δοῦλος
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: δύνω
@@ -718,6 +902,8 @@
   - n9282
   headwords:
   - δύω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: LS δύω covers "the stems δύω and δύνω" (to sink, set)
 - lemma: δυσκόλως
@@ -726,6 +912,8 @@
   - n9084
   headwords:
   - δύσκολος
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: δωρεάν
@@ -734,6 +922,8 @@
   - n9313
   headwords:
   - δωρεά
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἐθνικῶς
@@ -742,6 +932,8 @@
   - n9624
   headwords:
   - ἐθνικός
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἐθνικός: "adv. -νικῶς"'
 - lemma: εἴγε
@@ -750,6 +942,8 @@
   - n6845
   headwords:
   - γε
+  relations:
+  - parts
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: μήγε
@@ -758,6 +952,8 @@
   - n9735
   headwords:
   - εἰ
+  relations:
+  - parts
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: εἴδω
@@ -768,6 +964,9 @@
   headwords:
   - οἶδα
   - εἶδον
+  relations:
+  - form
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: εἱλίσσω
@@ -776,6 +975,8 @@
   - n10582
   headwords:
   - ἑλίσσω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἑλίσσω (Strong''s: "see also ἑλίσσω"): to turn round, roll'
 - lemma: εἴπως
@@ -784,6 +985,8 @@
   - n28967
   headwords:
   - πως
+  relations:
+  - parts
   decided: proposed, accepted by the maintainer
   why: 'LS πως: "after hypothet. Particles, εἴπως … Lat. si qua, si forte" (names the word; cf. εἴγε → γε)'
 - lemma: εἷς
@@ -792,6 +995,8 @@
   - n9885
   headwords:
   - εἵς
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἑκατονταέτης
@@ -800,6 +1005,8 @@
   - n9949
   headwords:
   - ἑκατοντούτης
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἑκατοντούτης: "contr. for ἑκατονταετής" (the same word; LS gives no other entry for it)'
 - lemma: ἐκθαμβέω
@@ -808,6 +1015,8 @@
   - n10042
   headwords:
   - ἐκθαμβέομαι
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἑκουσίως
@@ -816,6 +1025,8 @@
   - n10218
   headwords:
   - ἑκούσιος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἑκούσιος: "adv. -ίως"'
 - lemma: ἐκτενέστερον
@@ -824,6 +1035,8 @@
   - n10368
   headwords:
   - ἐκτενής
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: 'LS ἐκτενής: "intense, zealous, instant, NTest."'
 - lemma: ἐκτενῶς
@@ -832,6 +1045,8 @@
   - n10368
   headwords:
   - ἐκτενής
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἐκτενής: "intense, zealous, instant, NTest."'
 - lemma: ἐλαττόω
@@ -840,6 +1055,8 @@
   - n10483
   headwords:
   - ἐλασσόω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἑλκύω
@@ -848,6 +1065,8 @@
   - n10604
   headwords:
   - ἕλκω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἐνδύνω
@@ -856,6 +1075,8 @@
   - n11004
   headwords:
   - ἐνδύω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: LS ἐνδύω "and -δύνω"
 - lemma: ἔνι
@@ -864,6 +1085,8 @@
   - n11012
   headwords:
   - ἔνειμι
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἔννατος
@@ -872,6 +1095,8 @@
   - n10917
   headwords:
   - ἔνατος
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἐννεός
@@ -880,6 +1105,8 @@
   - n11021
   headwords:
   - ἐνεός
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἐνεός: dumb (ἐννεός is the TR''s spelling)'
 - lemma: ἐνώπιον
@@ -888,6 +1115,8 @@
   - n11280
   headwords:
   - ἐνώπιος
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἐξαίρω
@@ -896,6 +1125,8 @@
   - n11312
   headwords:
   - ἐξαείρω
+  relations:
+  - spelling
   decided: maintainer
   why: 'LS ἐξαείρω, of which ἐξαίρω is the contracted form: "to lift up, lift off"; Strong''s "to remove, put away" (1 Cor 5:13) is only near "lift off" Confirmed by the maintainer with Thayer''s ("to lift up or take away out of a place; to remove").'
 - lemma: Ἐπαίνετος
@@ -904,6 +1135,8 @@
   - n11743
   headwords:
   - ἐπαινετός
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ἐπαινετός "to be praised, laudable" (Strong''s: from ἐπαινέω) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: ἐπάναγκες
@@ -912,6 +1145,8 @@
   - n11797
   headwords:
   - ἐπανάγκης
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: 'LS ἐπανάγκης: "only in neut. ἐπάναγκες … as adv. by compulsion"'
 - lemma: ἐπαυτόφωρος
@@ -920,6 +1155,8 @@
   - n5691
   headwords:
   - αὐτόφωρος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS αὐτόφωρος: "ἐπ'' αὐτοφώρωι λαμβάνειν to catch in the act" (the TR writes ἐπαυτοφώρῳ as one word, John 8:4)'
 - lemma: Ἐπαφρόδιτος
@@ -928,6 +1165,8 @@
   - n11915
   headwords:
   - ἐπαφρόδιτος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ἐπαφρόδιτος "lovely, charming" Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: ἐπειδή
@@ -936,6 +1175,8 @@
   - n11937
   headwords:
   - ἐπεί
+  relations:
+  - parts
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἐπειδήπερ
@@ -944,6 +1185,8 @@
   - n11937
   headwords:
   - ἐπεί
+  relations:
+  - parts
   decided: proposed, accepted by the maintainer
   why: 'LS ἐπεί (as for ἐπειδή): since, seeing that'
 - lemma: ἐπεκτείνομαι
@@ -952,6 +1195,8 @@
   - n11969
   headwords:
   - ἐπεκτείνω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἐπεκτείνω: "Pass. to be extended, reach out towards, NTest."'
 - lemma: ἐπενδύω
@@ -960,6 +1205,8 @@
   - n11986
   headwords:
   - ἐπενδύνω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἐπενδύνω "or -ενδύω": to put on one garment over another'
 - lemma: ἐπιγίνομαι
@@ -968,6 +1215,8 @@
   - n12113
   headwords:
   - ἐπιγίγνομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἐπιγίγνομαι: "ionic and later -γίνομαι"'
 - lemma: ἐπιγινώσκω
@@ -976,6 +1225,8 @@
   - n12114
   headwords:
   - ἐπιγιγνώσκω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἐπιδιορθόω
@@ -984,6 +1235,8 @@
   - n12182
   headwords:
   - ἐπιδιορθόομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἐπιδιορθόομαι: "to set in order also, NTest."'
 - lemma: ἐπιμελῶς
@@ -992,6 +1245,8 @@
   - n12456
   headwords:
   - ἐπιμελής
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἐπιμελής: careful, attentive'
 - lemma: ἐπιοῦσα
@@ -1000,6 +1255,8 @@
   - n11935
   headwords:
   - ἔπειμι
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἐπιποθία
@@ -1008,6 +1265,8 @@
   - n12584
   headwords:
   - ἐπιπόθησις
+  relations:
+  - sister
   decided: proposed, accepted by the maintainer
   why: LS ἐπιπόθησις "a longing after, NTest."; LS lacks ἐπιποθία. Sister word from the same root with the same meaning, attached by the rule the maintainer approved (2026-12-12).
 - lemma: Ἔραστος
@@ -1016,6 +1275,8 @@
   - n13074
   headwords:
   - ἐραστός
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ἐραστός "beloved, lovely" (Strong''s: from ἐράω, to love) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: ἐρείδω
@@ -1024,6 +1285,8 @@
   - n13119
   headwords:
   - ἐρείδω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS''s ἐρείδω entry (headword misprinted "ἐρέιδω" in Perseus): to make one thing lean against another, to fix firmly'
 - lemma: ἔρημος
@@ -1032,6 +1295,8 @@
   - n13157
   headwords:
   - ἐρῆμος
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Ἑρμᾶς
@@ -1040,6 +1305,8 @@
   - n13225
   headwords:
   - Ἑρμῆς
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS Ἑρμῆς, Hermes (Strong''s: Ἑρμᾶς probably from Ἑρμῆς) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: ἔσοπτρον
@@ -1048,6 +1315,8 @@
   - n9866
   headwords:
   - εἴσοπτρον
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS εἴσοπτρον "always in the form ἔσοπτρον": a mirror'
 - lemma: ἐσχάτως
@@ -1056,6 +1325,8 @@
   - n13335
   headwords:
   - ἔσχατος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ἔσχατος: uttermost, extreme'
 - lemma: ἕτοιμος
@@ -1064,6 +1335,8 @@
   - n13389
   headwords:
   - ἑτοῖμος
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἑτοίμως
@@ -1072,6 +1345,8 @@
   - n13389
   headwords:
   - ἑτοῖμος
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Εὔβουλος
@@ -1080,6 +1355,8 @@
   - n13474
   headwords:
   - εὔβουλος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS εὔβουλος "well-advised, prudent" (Strong''s: from εὖ and βούλομαι) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: εὐκαίρως
@@ -1088,6 +1365,8 @@
   - n13671
   headwords:
   - εὔκαιρος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS εὔκαιρος: "adv. -ρως, seasonably, opportunely"'
 - lemma: εὐκοπώτερος
@@ -1096,6 +1375,8 @@
   - n13706
   headwords:
   - εὔκοπος
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Εὐοδία
@@ -1104,6 +1385,8 @@
   - n13842
   headwords:
   - εὐοδία
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS εὐοδία "a good journey" (Strong''s: from the same as εὐοδόω) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: Εὐροκλύδων
@@ -1112,6 +1395,8 @@
   - n13990
   headwords:
   - εὐροκλύδων
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS εὐροκλύδων: "in Act. Ap., probably a storm from the East" (LS adds that another reading is εὐρακύλων; the entry is for the TR''s word)'
 - lemma: εὐσεβῶς
@@ -1120,6 +1405,8 @@
   - n14046
   headwords:
   - εὐσεβής
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: LS εὐσεβής, which names the adverb; pious
 - lemma: εὐτόνως
@@ -1128,6 +1415,8 @@
   - n14127
   headwords:
   - εὔτονος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS εὔτονος: "adv. -νως, vigorously"'
 - lemma: ἔχθρα
@@ -1136,6 +1425,8 @@
   - n14366
   headwords:
   - ἔχθρη
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ζευκτηρία
@@ -1144,6 +1435,8 @@
   - n14436
   headwords:
   - ζευκτήριος
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: LS ζευκτήριος "fit for joining or yoking"; ζευκτηρία (the rudder-bands) is its feminine noun use
 - lemma: ζυγός
@@ -1152,6 +1445,8 @@
   - n14483
   headwords:
   - ζυγόν
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ζωογονέω
@@ -1160,6 +1455,8 @@
   - n14513
   headwords:
   - ζῳογονέω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ζῳογονέω: "to preserve alive, NTest."'
 - lemma: ἥδιστα
@@ -1168,6 +1465,8 @@
   - n14602
   headwords:
   - ἡδύς
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: LS ἡδύς, which names ἥδιστα (its superlative as adverb)
 - lemma: ἥττον
@@ -1176,6 +1475,8 @@
   - n14863
   headwords:
   - ἥσσων
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ἥσσων (Attic ἥττων), comp. of κακός or μικρός: less, weaker'
 - lemma: θανατήφορος
@@ -1184,6 +1485,8 @@
   - n14962
   headwords:
   - θανατηφόρος
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS θανατηφόρος: death-bringing (accent differs)'
 - lemma: θαρρέω
@@ -1192,6 +1495,8 @@
   - n14976
   headwords:
   - θαρσέω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: θέλω
@@ -1200,6 +1505,8 @@
   - n9618
   headwords:
   - ἐθέλω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: θρησκός
@@ -1208,6 +1515,8 @@
   - n15435
   headwords:
   - θρῆσκος
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS θρῆσκος: "religious, NTest."'
 - lemma: ἱερόν
@@ -1216,6 +1525,8 @@
   - n15743
   headwords:
   - ἱερός
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ἱκετηρία
@@ -1224,6 +1535,8 @@
   - n15803
   headwords:
   - ἱκετήριος
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: LS ἱκετήριος, which defines "ἱκετηρία … (sub. ῥάβδος), an olive-branch" of suppliants
 - lemma: Ἰουδαία
@@ -1232,6 +1545,8 @@
   - n15903
   headwords:
   - Ἰουδαῖος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS Ἰουδαῖος: "ἡ Ἰουδαία (sub. γῆ), Judaea"'
 - lemma: Ἰουδαϊκῶς
@@ -1240,6 +1555,8 @@
   - n15903
   headwords:
   - Ἰουδαῖος
+  relations:
+  - sister
   decided: proposed, accepted by the maintainer
   why: 'LS Ἰουδαῖος "a Jew" (sister-word rule: LS lacks Ἰουδαϊκός and its adverb) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: ἶρις
@@ -1248,6 +1565,8 @@
   - n16005
   headwords:
   - Ἶρις
+  relations:
+  - spelling
   decided: set at the maintainer's request
   why: chosen by the maintainer in the review
 - lemma: κἀγώ
@@ -1258,6 +1577,9 @@
   headwords:
   - ἐγώ
   - καί
+  relations:
+  - parts
+  - parts
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: καθάπερ
@@ -1266,6 +1588,8 @@
   - n16216
   headwords:
   - καθά
+  relations:
+  - parts
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: καθημερινός
@@ -1274,6 +1598,8 @@
   - n16264
   headwords:
   - καθημέριος
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS καθημέριος: "later also καθημερινός, ή, όν": daily'
 - lemma: καίτοιγε
@@ -1282,6 +1608,8 @@
   - n16343
   headwords:
   - καίτοι
+  relations:
+  - parts
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: κἀκεῖ
@@ -1292,6 +1620,9 @@
   headwords:
   - ἐκεῖ
   - καί
+  relations:
+  - parts
+  - parts
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: κἀκεῖθεν
@@ -1302,6 +1633,9 @@
   headwords:
   - ἐκεῖθεν
   - καί
+  relations:
+  - parts
+  - parts
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: κἀκεῖνος
@@ -1312,6 +1646,9 @@
   headwords:
   - ἐκεῖνος
   - καί
+  relations:
+  - parts
+  - parts
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: καλλίον
@@ -1322,6 +1659,9 @@
   headwords:
   - κάλλιον
   - καλός
+  relations:
+  - spelling
+  - see
   decided: proposed, accepted by the maintainer
   why: LS κάλλιον "neut. of καλλίων, used as adv., v. καλός C." plus καλός, where it points
 - lemma: καλῶς
@@ -1330,6 +1670,8 @@
   - n16586
   headwords:
   - καλός
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: κἄν
@@ -1338,6 +1680,8 @@
   - n16653
   headwords:
   - κἄν
+  relations:
+  - parts
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Κανανίτης
@@ -1346,6 +1690,8 @@
   - n14454
   headwords:
   - ζηλωτής
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ζηλωτής "a zealot, used to translate Κανανίτης" (Strong''s: "zealous") Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: Κάρπος
@@ -1354,6 +1700,8 @@
   - n16721
   headwords:
   - καρπός
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS καρπός "fruit" (Strong''s: perhaps for καρπός; not the second καρπός, "the wrist") Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: καταγινώσκω
@@ -1362,6 +1710,8 @@
   - n16827
   headwords:
   - καταγιγνώσκω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: κατανύσσω
@@ -1370,6 +1720,8 @@
   - n17124
   headwords:
   - κατανύσσομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS κατανύσσομαι: "to be sorely pricked, κατενύγησαν τῇ καρδίᾳ NTest."'
 - lemma: κατεφίστημι
@@ -1378,6 +1730,8 @@
   - n17514
   headwords:
   - κατεφίσταμαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS κατεφίσταμαι: "to rise up against, NTest."'
 - lemma: καυσόω
@@ -1386,6 +1740,8 @@
   - n17618
   headwords:
   - καυσόομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS καυσόομαι: "Pass. to burn with intense heat, NTest."'
 - lemma: κενῶς
@@ -1394,6 +1750,8 @@
   - n17727
   headwords:
   - κενός
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS κενός: empty, vain, with "adverbial usages"'
 - lemma: Κιλικία
@@ -1402,6 +1760,8 @@
   - n17964
   headwords:
   - Κίλιξ
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS Κίλιξ: "ἡ Κιλικία (sc. γῆ), Cilicia"'
 - lemma: κινάμωμον
@@ -1410,6 +1770,8 @@
   - n17991
   headwords:
   - κιννάμωμον
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS κιννάμωμον: cinnamon'
 - lemma: κλίβανος
@@ -1418,6 +1780,8 @@
   - n18682
   headwords:
   - κρίβανος
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: LS κρίβανος, an earthen pan for baking bread; LS says Attic κλίβανος = κρίβανος (under λάμβδα)
 - lemma: Κνίδος
@@ -1426,6 +1790,8 @@
   - n18201
   headwords:
   - Κνίδιος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS Κνίδιος: "of or from Cnidos"'
 - lemma: κολλούριον
@@ -1434,6 +1800,8 @@
   - n18327
   headwords:
   - κολλύριον
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS κολλύριον: eye-salve'
 - lemma: κομψότερον
@@ -1442,6 +1810,8 @@
   - n18398
   headwords:
   - κομψός
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: LS κομψός, which names κομψότερον (NTest.)
 - lemma: κραταιόω
@@ -1450,6 +1820,8 @@
   - n18601
   headwords:
   - κραταιόομαι
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: κρίμα
@@ -1458,6 +1830,8 @@
   - n18693
   headwords:
   - κρῖμα
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: κύκλῳ
@@ -1466,6 +1840,8 @@
   - n18925
   headwords:
   - κύκλος
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Κυρία
@@ -1474,6 +1850,8 @@
   - n19051
   headwords:
   - κυρία
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Κώς
@@ -1482,6 +1860,8 @@
   - n19155
   headwords:
   - Κῶς
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS Κῶς: "the island Cos"'
 - lemma: λαμπρῶς
@@ -1490,6 +1870,8 @@
   - n19284
   headwords:
   - λαμπρός
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: LS λαμπρός, which names the adverb
 - lemma: λάσχω
@@ -1498,6 +1880,8 @@
   - n19339
   headwords:
   - λάσκω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS λάσκω: "λάκε δ'' ὀστέα the bones cracked, broke with a crash"; λάσχω is its form in Strong''s'
 - lemma: Λευΐ
@@ -1506,6 +1890,8 @@
   - n19499
   headwords:
   - Λευίτης
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS Λευίτης "Λευί, Levi; a Levite, NTest." (names Levi) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: Λιβερτῖνος
@@ -1514,6 +1900,8 @@
   - n19652
   headwords:
   - λιβερτῖνος
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: λοιποῦ
@@ -1522,6 +1910,8 @@
   - n19891
   headwords:
   - λοιπός
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: 'LS λοιπός: remaining, the rest'
 - lemma: λοιπόν
@@ -1530,6 +1920,8 @@
   - n19891
   headwords:
   - λοιπός
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: λυσιτελεῖ
@@ -1538,6 +1930,8 @@
   - n20044
   headwords:
   - λυσιτελέω
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: 'LS λυσιτελέω: "impers. λυσιτελεῖ"'
 - lemma: μάγος
@@ -1546,6 +1940,8 @@
   - n20124
   headwords:
   - Μάγος
+  relations:
+  - spelling
   decided: set at the maintainer's request
   why: chosen by the maintainer in the review
 - lemma: μαθήτρια
@@ -1554,6 +1950,8 @@
   - n20137
   headwords:
   - μαθητής
+  relations:
+  - sister
   decided: maintainer
   why: LS μαθητής "a learner, pupil"; μαθήτρια is its feminine (Thayer). Chosen by the maintainer.
 - lemma: Μακεδονία
@@ -1562,6 +1960,8 @@
   - n20184
   headwords:
   - Μακεδών
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS Μακεδών: "ἡ Μακεδονία Macedon"'
 - lemma: μακροθυμία
@@ -1570,6 +1970,8 @@
   - n20204
   headwords:
   - μακροθυμέω
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: μακροθυμώς
@@ -1578,6 +1980,8 @@
   - n20205
   headwords:
   - μακρόθυμος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS μακρόθυμος: "adv. -μως, NTest."'
 - lemma: μασσάομαι
@@ -1586,6 +1990,8 @@
   - n20337
   headwords:
   - μασάομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS μασάομαι: "to chew" (σσ/σ spelling)'
 - lemma: μελίσσιος
@@ -1594,6 +2000,8 @@
   - n20672
   headwords:
   - μελίσσειος
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS μελίσσειος: "κηρίον μ. a honeycomb, NTest."'
 - lemma: μενοῦνγε
@@ -1602,6 +2010,8 @@
   - n20754
   headwords:
   - μέν
+  relations:
+  - parts
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Μεσοποταμία
@@ -1610,6 +2020,8 @@
   - n20813
   headwords:
   - μεσοποτάμιος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS μεσοποτάμιος: "Μεσοποταμία, sc. χώρα … Mesopotamia"'
 - lemma: μετρίως
@@ -1618,6 +2030,8 @@
   - n21070
   headwords:
   - μέτριος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: LS μέτριος, which names the adverb; moderate
 - lemma: μήτι
@@ -1626,6 +2040,8 @@
   - n21191
   headwords:
   - μήτις
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: μίγμα
@@ -1634,6 +2050,8 @@
   - n21247
   headwords:
   - μῖγμα
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS μῖγμα: "a mixture … NTest."'
 - lemma: Μιτυλήνη
@@ -1642,6 +2060,8 @@
   - n21794
   headwords:
   - Μυτιλήνη
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS Μυτιλήνη: "Mytilene, the chief city of Lesbos" (spelling differs)'
 - lemma: μόνον
@@ -1650,6 +2070,8 @@
   - n21544
   headwords:
   - μόνος
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: LS μόνος; μόνον is its neuter used as adverb
 - lemma: μύλων
@@ -1658,6 +2080,8 @@
   - n21710
   headwords:
   - μυλών
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS μυλών: a mill-house'
 - lemma: μύριοι
@@ -1666,6 +2090,8 @@
   - n21746
   headwords:
   - μυρίος
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Νάρκισσος
@@ -1674,6 +2100,8 @@
   - n21858
   headwords:
   - νάρκισσος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS νάρκισσος "the narcissus" (Strong''s: a flower of the same name) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: νεανίας
@@ -1682,6 +2110,8 @@
   - n21938
   headwords:
   - νεανίας
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Νεάπολις
@@ -1690,6 +2120,8 @@
   - n21944
   headwords:
   - νεάπολις
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS νεάπολις: "prop. n. of several cities … esp. Neapolis"'
 - lemma: νηφαλέος
@@ -1698,6 +2130,8 @@
   - n22256
   headwords:
   - νηφάλιος
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: νίπτω
@@ -1706,6 +2140,8 @@
   - n22262
   headwords:
   - νίζω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: νομίμως
@@ -1714,6 +2150,8 @@
   - n22315
   headwords:
   - νόμιμος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS νόμιμος: "adv. -μως"'
 - lemma: νοσσίον
@@ -1724,6 +2162,9 @@
   headwords:
   - νοττίον
   - νεοσσός
+  relations:
+  - spelling
+  - see
   decided: proposed, accepted by the maintainer
   why: LS νοττίον "contr. for νεοττίον" plus νεοσσός "a young bird, chick" (pointer + the word it diminishes)
 - lemma: νουνεχῶς
@@ -1732,6 +2173,8 @@
   - n22371
   headwords:
   - νουνεχής
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS νουνεχής: "adv. -χῶς"'
 - lemma: νοῦς
@@ -1740,6 +2183,8 @@
   - n22336
   headwords:
   - νόος
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ξενοδοχέω
@@ -1748,6 +2193,8 @@
   - n22505
   headwords:
   - ξενοδοκέω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ξενοδοκέω: "in late Gr. ξενοδοχέω, NTest."'
 - lemma: ξυράω
@@ -1756,6 +2203,8 @@
   - n22583
   headwords:
   - ξυρέω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: οἰκτίρμων
@@ -1764,6 +2213,8 @@
   - n22803
   headwords:
   - οἰκτιρμων
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ὅλος
@@ -1772,6 +2223,8 @@
   - n23055
   headwords:
   - ὅλος
+  relations:
+  - spelling
   decided: set at the maintainer's request
   why: chosen by the maintainer in the review
 - lemma: ὅλως
@@ -1780,6 +2233,8 @@
   - n23055
   headwords:
   - ὅλος
+  relations:
+  - within
   decided: set at the maintainer's request
   why: chosen by the maintainer in the review
 - lemma: ὁμοίως
@@ -1788,6 +2243,8 @@
   - n23186
   headwords:
   - ὅμοιος
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Ὀνήσιμος
@@ -1796,6 +2253,8 @@
   - n23304
   headwords:
   - ὀνήσιμος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ὀνήσιμος "useful, profitable" (Philemon 11 plays on it) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: ὀπτάνομαι
@@ -1804,6 +2263,8 @@
   - n23468
   headwords:
   - ὀπτάζομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ὀπτάζομαι: "Pass. to be seen, NTest." (Acts 1:3; LS''s form of the same verb)'
 - lemma: ὀργυιά
@@ -1812,6 +2273,8 @@
   - n23516
   headwords:
   - ὄργυια
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ὄργυια "or ὀργυιά": a fathom'
 - lemma: ὀρθῶς
@@ -1820,6 +2283,8 @@
   - n23580
   headwords:
   - ὀρθός
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ὁσίως
@@ -1828,6 +2293,8 @@
   - n23746
   headwords:
   - ὅσιος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ὅσιος: hallowed, pious'
 - lemma: ὀσφῦς
@@ -1836,6 +2303,8 @@
   - n23784
   headwords:
   - ὀσφύς
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: οὕτω
@@ -1844,6 +2313,8 @@
   - n23940
   headwords:
   - οὕτως
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: οὐχί
@@ -1852,6 +2323,8 @@
   - n23880
   headwords:
   - οὐ
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ὄφελον
@@ -1860,6 +2333,8 @@
   - n23944
   headwords:
   - ὀφείλω
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ὀφρῦς
@@ -1868,6 +2343,8 @@
   - n23964
   headwords:
   - ὀφρύς
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ὀφρύς: the brow'
 - lemma: πανδοχεῖον
@@ -1876,6 +2353,8 @@
   - n24370
   headwords:
   - πανδοκεῖον
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'The inn, not the innkeeper: LS πανδοκεῖον "an inn, hotel" is not a candidate (the candidate πανδοκεύς is the innkeeper)'
 - lemma: πανδοχεύς
@@ -1884,6 +2363,8 @@
   - n24371
   headwords:
   - πανδοκεύς
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS πανδοκεύς: an innkeeper, host'
 - lemma: παραγίνομαι
@@ -1892,6 +2373,8 @@
   - n24550
   headwords:
   - παραγίγνομαι
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: παραπλήσιον
@@ -1900,6 +2383,8 @@
   - n24803
   headwords:
   - παραπλήσιος
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: 'LS παραπλήσιος, of which παραπλήσιον is the neuter used as adverb: coming near, nearly resembling'
 - lemma: παραπλησίως
@@ -1908,6 +2393,8 @@
   - n24803
   headwords:
   - παραπλήσιος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: LS παραπλήσιος, which names the adverb; nearly resembling, similar
 - lemma: πατραλῴας
@@ -1916,6 +2403,8 @@
   - n25227
   headwords:
   - πατραλοίας
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS πατραλοίας: one who slays his father (spelling differs)'
 - lemma: πεζῇ
@@ -1924,6 +2413,8 @@
   - n25326
   headwords:
   - πεζός
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: LS πεζός, which names πεζῇ "on foot"
 - lemma: πεντηκοστή
@@ -1932,6 +2423,8 @@
   - n25514
   headwords:
   - πεντηκοστός
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Πέτρος
@@ -1940,6 +2433,8 @@
   - n26083
   headwords:
   - πέτρος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS πέτρος "a stone, distinguished from πέτρα"; Thayer: "an appellative proper name, signifying a stone, a rock" Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: πιάζω
@@ -1948,6 +2443,8 @@
   - n26175
   headwords:
   - πιέζω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πικρῶς
@@ -1956,6 +2453,8 @@
   - n26203
   headwords:
   - πικρός
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: LS πικρός, which names the adverb
 - lemma: πινακίδιον
@@ -1964,6 +2463,8 @@
   - n26225
   headwords:
   - πινακίς
+  relations:
+  - sister
   decided: maintainer
   why: 'LS πινακίς "tablets"; Thayer: πινακίδιον is the diminutive of πινακίς, "a writing-tablet". Chosen by the maintainer.'
 - lemma: πλησίον
@@ -1972,6 +2473,8 @@
   - n26436
   headwords:
   - πλησίος
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πλουσίως
@@ -1980,6 +2483,8 @@
   - n26466
   headwords:
   - πλούσιος
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πνευματικῶς
@@ -1988,6 +2493,8 @@
   - n26494
   headwords:
   - πνευματικός
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: LS πνευματικός "spiritual, NTest." (adverb not named, adjective gives the meaning)
 - lemma: ποιμήν
@@ -1996,6 +2503,8 @@
   - n26596
   headwords:
   - ποιμήν
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πολυμερῶς
@@ -2004,6 +2513,8 @@
   - n26856
   headwords:
   - πολυμερής
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS πολυμερής: "adv. -μερῶς, in many portions, NTest."'
 - lemma: πολυτρόπως
@@ -2012,6 +2523,8 @@
   - n26991
   headwords:
   - πολύτροπος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS πολύτροπος: "adv. -πως in many manners, NTest."'
 - lemma: Πόντος
@@ -2020,6 +2533,8 @@
   - n27079
   headwords:
   - πόντος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS πόντος "the sea … of special seas" (Strong''s: a sea; Pontus) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: πόρρω
@@ -2028,6 +2543,8 @@
   - n28475
   headwords:
   - πρόσω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πόρρωθεν
@@ -2036,6 +2553,8 @@
   - n28468
   headwords:
   - πρόσωθεν
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πορφυρόπωλις
@@ -2044,6 +2563,8 @@
   - n27142
   headwords:
   - πορφυροπώλης
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS πορφυροπώλης: "fem. πορφυρόπωλις, NTest."'
 - lemma: ποταπός
@@ -2052,6 +2573,8 @@
   - n26516
   headwords:
   - ποδαπός
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πραΰς
@@ -2060,6 +2583,8 @@
   - n27241
   headwords:
   - πρᾶος
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πραΰτης
@@ -2068,6 +2593,8 @@
   - n27242
   headwords:
   - πραότης
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πρεσβύτερος
@@ -2076,6 +2603,8 @@
   - n27284
   headwords:
   - πρέσβυς
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πρίζω
@@ -2084,6 +2613,8 @@
   - n27314
   headwords:
   - πρίω
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS πρίω: "to saw … πρ. δίχα to saw asunder"; Strong''s: πρίζω is a strengthened form of prio'
 - lemma: προγίνομαι
@@ -2092,6 +2623,8 @@
   - n27434
   headwords:
   - προγίγνομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS προγίγνομαι: "ionic and later -γίνομαι"'
 - lemma: προγινώσκω
@@ -2100,6 +2633,8 @@
   - n27435
   headwords:
   - προγιγνώσκω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: προθύμως
@@ -2108,6 +2643,8 @@
   - n27601
   headwords:
   - πρόθυμος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS πρόθυμος: ready, willing, eager (adverb under the adjective)'
 - lemma: προσκληρόω
@@ -2116,6 +2653,8 @@
   - n28176
   headwords:
   - προσκληρόομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS προσκληρόομαι: "to be attached to, keep company with, NTest."'
 - lemma: προσορμίζω
@@ -2124,6 +2663,8 @@
   - n28277
   headwords:
   - προσορμίζομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS προσορμίζομαι: "to come to anchor … προσωρμίσθην, NTest."'
 - lemma: προσφάτως
@@ -2132,6 +2673,8 @@
   - n28420
   headwords:
   - πρόσφατος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS πρόσφατος: fresh, recent, "πρόσφατον as adv."'
 - lemma: πρότερον
@@ -2140,6 +2683,8 @@
   - n28502
   headwords:
   - πρότερος
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πρωΐα
@@ -2148,6 +2693,8 @@
   - n28609
   headwords:
   - πρώιος
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πρῶτος
@@ -2156,6 +2703,8 @@
   - n28502
   headwords:
   - πρότερος
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: πρῶτος
@@ -2164,6 +2713,8 @@
   - n28502
   headwords:
   - πρότερος
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ῥητῶς
@@ -2172,6 +2723,8 @@
   - n29084
   headwords:
   - ῥητός
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS ῥητός: "adv. ῥητῶς, expressly, distinctly, NTest."'
 - lemma: Ῥόδη
@@ -2180,6 +2733,8 @@
   - n29145
   headwords:
   - ῥόδον
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ῥόδον "the rose" (Strong''s: probably for rhode, a rose) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: ῥυπόω
@@ -2188,6 +2743,8 @@
   - n29200
   headwords:
   - ῥυπόομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ῥυπόομαι: "Pass. to be foul"'
 - lemma: Ῥώμη
@@ -2196,6 +2753,8 @@
   - n29234
   headwords:
   - ῥώμη
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ῥώμη "strength" (Strong''s: from the base of ῥώννυμι, strength) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: σαβαχθάνι
@@ -2204,6 +2763,8 @@
   - n29247
   headwords:
   - σαβαχθανί
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS σαβαχθανί: "hast thou forsaken me? NTest."'
 - lemma: σαββατισμός
@@ -2212,6 +2773,8 @@
   - n29250
   headwords:
   - Σαββατισμός
+  relations:
+  - spelling
   decided: set at the maintainer's request
   why: chosen by the maintainer in the review
 - lemma: σάββατον
@@ -2220,6 +2783,8 @@
   - n29251
   headwords:
   - Σάββατον
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: σαλπιστής
@@ -2228,6 +2793,8 @@
   - n29286
   headwords:
   - σαλπιγκτής
+  relations:
+  - sister
   decided: proposed, accepted by the maintainer
   why: LS σαλπιγκτής "a trumpeter"; LS lacks σαλπιστής. Sister word from the same root with the same meaning, attached by the rule the maintainer approved (2026-12-12).
 - lemma: Σαμάρεια
@@ -2236,6 +2803,8 @@
   - n29290
   headwords:
   - Σαμαρεία
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS Σαμαρεία: "Samaria, a city of Palestine"'
 - lemma: σάρδινος
@@ -2244,6 +2813,8 @@
   - n29321
   headwords:
   - σάρδιον
+  relations:
+  - sister
   decided: proposed, accepted by the maintainer
   why: LS σάρδιον, the Sardian stone (carnelian); σάρδινος (Rev 4:3) is the adjective naming the same stone (σάρδιος is the TR's own word at Rev 21:20)
 - lemma: Σατᾶν
@@ -2252,6 +2823,8 @@
   - n29341
   headwords:
   - Σατάν
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS Σατάν: "Satan … name for the Devil, NTest."'
 - lemma: Σατανᾶς
@@ -2260,6 +2833,8 @@
   - n29341
   headwords:
   - Σατάν
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS Σατάν: "Satan, i.e. an adversary, enemy: name for the Devil, NTest."'
 - lemma: Σιδώνιος
@@ -2268,6 +2843,8 @@
   - n29535
   headwords:
   - Σιδών
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS Σιδών: "hence adj. Σιδόνιος"'
 - lemma: σπουδαίως
@@ -2276,6 +2853,8 @@
   - n30087
   headwords:
   - σπουδαῖος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: LS σπουδαῖος, which names the adverb
 - lemma: Στάχυς
@@ -2284,6 +2863,8 @@
   - n30162
   headwords:
   - στάχυς
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS στάχυς "an ear of corn" (Strong''s: the same as στάχυς) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: Στέφανος
@@ -2292,6 +2873,8 @@
   - n30256
   headwords:
   - στέφανος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS στέφανος "a crown" (Strong''s: the same as στέφανος) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: στοιβάς
@@ -2300,6 +2883,8 @@
   - n30283
   headwords:
   - στιβάς
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS στιβάς: a bed of straw, rushes or leaves (στοιβάς is the TR''s spelling, Mark 11:8)'
 - lemma: στρατιά
@@ -2308,6 +2893,8 @@
   - n30379
   headwords:
   - στρατία
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: LS στρατία "an army … generally, a host, company"; accent differs (στρατιά)
 - lemma: στρώννυμι
@@ -2316,6 +2903,8 @@
   - n30348
   headwords:
   - στορέννυμι
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Στωϊκός
@@ -2324,6 +2913,8 @@
   - n30487
   headwords:
   - στωικός
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS στωικός: "Stoic, of or belonging to the Stoics"'
 - lemma: σύ
@@ -2332,6 +2923,8 @@
   - n31766
   headwords:
   - σύ
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: συκομωραία
@@ -2342,6 +2935,9 @@
   headwords:
   - συκομορέα
   - συκόμορος
+  relations:
+  - spelling
+  - see
   decided: proposed, accepted by the maintainer
   why: LS συκομορέα "or -αία, = συκόμορος, NTest." plus συκόμορος "the fig-mulberry" (pointer + the entry it points to)
 - lemma: συμπαραγίνομαι
@@ -2350,6 +2946,8 @@
   - n30878
   headwords:
   - συμπαραγίγνομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS συμπαραγίγνομαι: "to stand by another, to come in to assist"'
 - lemma: συναρμολογέω
@@ -2358,6 +2956,8 @@
   - n31204
   headwords:
   - συναρμολογέομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS συναρμολογέομαι: "to be fitted or framed together, NTest."'
 - lemma: συνείδω
@@ -2368,6 +2968,9 @@
   headwords:
   - σύνοιδα
   - συνοράω
+  relations:
+  - form
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: συντόμως
@@ -2376,6 +2979,8 @@
   - n31723
   headwords:
   - σύντομος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS σύντομος: concise, cut short (adverb under the adjective)'
 - lemma: Συροφοίνισσα
@@ -2384,6 +2989,8 @@
   - n31793
   headwords:
   - Συροφοῖνιξ
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS Συροφοῖνιξ: "fem. Συροφοίνισσα, NTest."'
 - lemma: σύρτις
@@ -2392,6 +2999,8 @@
   - n31800
   headwords:
   - Σύρτις
+  relations:
+  - spelling
   decided: set at the maintainer's request
   why: chosen by the maintainer in the review
 - lemma: σφοδρῶς
@@ -2400,6 +3009,8 @@
   - n31938
   headwords:
   - σφοδρός
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS σφοδρός: vehement, violent, excessive'
 - lemma: σωματικῶς
@@ -2408,6 +3019,8 @@
   - n32021
   headwords:
   - σωματικός
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS σωματικός: "adv. -κῶς, NTest."'
 - lemma: σωτήριον
@@ -2416,6 +3029,8 @@
   - n32040
   headwords:
   - σωτήριος
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: σωφρόνως
@@ -2424,6 +3039,8 @@
   - n32051
   headwords:
   - σώφρων
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS σώφρων: of sound mind, discreet'
 - lemma: Ταρσός
@@ -2432,6 +3049,8 @@
   - n32194
   headwords:
   - ταρσός
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ταρσός "a frame of wicker-work, a crate" (Strong''s: perhaps the same as ταρσός, a flat basket) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: ταρταρόω
@@ -2440,6 +3059,8 @@
   - n32197
   headwords:
   - Ταρταρόω
+  relations:
+  - spelling
   decided: set at the maintainer's request
   why: chosen by the maintainer in the review
 - lemma: τάχιον
@@ -2448,6 +3069,8 @@
   - n32272
   headwords:
   - ταχύς
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ταχύ
@@ -2456,6 +3079,8 @@
   - n32272
   headwords:
   - ταχύς
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: τελείως
@@ -2464,6 +3089,8 @@
   - n32355
   headwords:
   - τέλειος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS τέλειος: complete'
 - lemma: τηλαυγῶς
@@ -2472,6 +3099,8 @@
   - n32594
   headwords:
   - τηλαυγής
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS τηλαυγής: "adv. -γῶς, clearly, distinctly"'
 - lemma: Τίμων
@@ -2480,6 +3109,8 @@
   - n32679
   headwords:
   - τιμή
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS τιμή "worth, value, honour" (Strong''s: Τίμων from τιμή, "valuable") Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: τοιγαροῦν
@@ -2488,6 +3119,8 @@
   - n32750
   headwords:
   - τοιγάρ
+  relations:
+  - parts
   decided: proposed, accepted by the maintainer
   why: 'LS τοιγάρ: "strengthd. τοιγαροῦν"'
 - lemma: τολμηρότερον
@@ -2496,6 +3129,8 @@
   - n32774
   headwords:
   - τολμηρός
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: 'LS τολμηρός: "adv. -ρῶς … comp. -ότερον"'
 - lemma: τομώτερος
@@ -2504,6 +3139,8 @@
   - n32786
   headwords:
   - τομός
+  relations:
+  - form
   decided: proposed, accepted by the maintainer
   why: 'LS τομός: "cutting … τομώτατος"; τόμος "a slice" is a different word'
 - lemma: τοπάζιον
@@ -2512,6 +3149,8 @@
   - n32810
   headwords:
   - τόπαζος
+  relations:
+  - sister
   decided: proposed, accepted by the maintainer
   why: LS τόπαζος "the topaz"; τοπάζιον (Rev 21:20) names the same gem
 - lemma: τοὐναντίον
@@ -2520,6 +3159,8 @@
   - n10882
   headwords:
   - ἐναντίος
+  relations:
+  - parts
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: τοὔνομα
@@ -2528,6 +3169,8 @@
   - n23320
   headwords:
   - ὄνομα
+  relations:
+  - parts
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Τραχωνῖτις
@@ -2536,6 +3179,8 @@
   - n32910
   headwords:
   - τραχών
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS τραχών: "so Τραχωνῖτις, NTest."'
 - lemma: Τρόφιμος
@@ -2544,6 +3189,8 @@
   - n33168
   headwords:
   - τρόφιμος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS τρόφιμος "nourishing" (Strong''s: from τροφή) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: Τρωάς
@@ -2552,6 +3199,8 @@
   - n33231
   headwords:
   - Τρῳάς
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS Τρῳάς: "γῆ Τρῳάς the Troad"'
 - lemma: Τύραννος
@@ -2560,6 +3209,8 @@
   - n33305
   headwords:
   - τύραννος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS τύραννος "an absolute sovereign" (Strong''s: a "tyrant") Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: τυφωνικός
@@ -2568,6 +3219,8 @@
   - n33343
   headwords:
   - Τυφωνικός
+  relations:
+  - spelling
   decided: set at the maintainer's request
   why: chosen by the maintainer in the review
 - lemma: Ὑμεναῖος
@@ -2578,6 +3231,9 @@
   headwords:
   - ὑμέναιος
   - ὑμήν
+  relations:
+  - name
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS ὑμέναιος "the wedding song" plus ὑμήν "Hymen, the god of marriages" (Strong''s: from Ὑμήν) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: ὑπερεκχύνω
@@ -2586,6 +3242,8 @@
   - n33723
   headwords:
   - ὑπερεκχύνομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ὑπερεκχύνομαι: "Pass. to run over, NTest."'
 - lemma: ὑπερπερισσεύω
@@ -2594,6 +3252,8 @@
   - n33844
   headwords:
   - ὑπερπερισσεύομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ὑπερπερισσεύομαι: "to abound more and more, NTest."'
 - lemma: ὑπερπερισσῶς
@@ -2602,6 +3262,8 @@
   - n33846
   headwords:
   - ὑπερπερίσσως
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS ὑπερπερίσσως: "beyond all measure, NTest."'
 - lemma: ὑπήκοος
@@ -2610,6 +3272,8 @@
   - n33923
   headwords:
   - ὑπήκοος
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ὑστέρησις
@@ -2618,6 +3282,8 @@
   - n34373
   headwords:
   - ὑστέρημα
+  relations:
+  - sister
   decided: maintainer
   why: 'LS ὑστέρημα "deficiency, need, want, NTest.": LS lacks ὑστέρησις; the sister noun from ὑστερέω has the same meaning. Confirmed by the maintainer with Thayer''s ("want, poverty").'
 - lemma: φάγος
@@ -2626,6 +3292,8 @@
   - n34483
   headwords:
   - φαγός
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS φαγός: "a glutton, NTest."'
 - lemma: φανερῶς
@@ -2634,6 +3302,8 @@
   - n34538
   headwords:
   - φανερός
+  relations:
+  - within
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: φαντάζω
@@ -2642,6 +3312,8 @@
   - n34545
   headwords:
   - φαντάζομαι
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS φαντάζομαι: to become visible, appear'
 - lemma: φάρμακος
@@ -2650,6 +3322,8 @@
   - n34562
   headwords:
   - φαρμακός
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS φαρμακός: "a poisoner, sorcerer, magician, NTest."'
 - lemma: φειδομένως
@@ -2658,6 +3332,8 @@
   - n34599
   headwords:
   - φείδομαι
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: LS φείδομαι, which names φειδομένως; to spare
 - lemma: φιλανθρώπως
@@ -2666,6 +3342,8 @@
   - n34737
   headwords:
   - φιλάνθρωπος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: LS φιλάνθρωπος, which names the adverb; humane, kindly
 - lemma: Φίλητος
@@ -2674,6 +3352,8 @@
   - n34791
   headwords:
   - φιλητός
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS φιλητός "to be loved" (Strong''s: from φιλέω, amiable) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: Φίλιππος
@@ -2682,6 +3362,8 @@
   - n34799
   headwords:
   - φίλιππος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS φίλιππος "fond of horses" (Strong''s: from φίλος and ἵππος) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: Φιλόλογος
@@ -2690,6 +3372,8 @@
   - n34884
   headwords:
   - φιλόλογος
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS φιλόλογος "fond of speaking … fond of learning" (Strong''s: from φίλος and λόγος) Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: φιλοφρόνως
@@ -2698,6 +3382,8 @@
   - n34989
   headwords:
   - φιλόφρων
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS φιλόφρων: "adv., φιλοφρόνως ἀσπάζεσθαι to greet kindly"'
 - lemma: Φλέγων
@@ -2706,6 +3392,8 @@
   - n35039
   headwords:
   - φλέγω
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS φλέγω "to burn, blaze up" (Strong''s: Φλέγων is its participle, "blazing") Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: Φοινίκη
@@ -2714,6 +3402,8 @@
   - n35096
   headwords:
   - φοινίκη
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS φοινίκη: "Phoenicia"'
 - lemma: φρονίμως
@@ -2722,6 +3412,8 @@
   - n35240
   headwords:
   - φρόνιμος
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS φρόνιμος: wise, sensible, prudent'
 - lemma: φυσικῶς
@@ -2730,6 +3422,8 @@
   - n35364
   headwords:
   - φυσικός
+  relations:
+  - within
   decided: proposed, accepted by the maintainer
   why: 'LS φυσικός: natural'
 - lemma: φῶς
@@ -2738,6 +3432,8 @@
   - n34594
   headwords:
   - φάω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: Χανααναῖος
@@ -2746,6 +3442,8 @@
   - n35558
   headwords:
   - Χαναναῖος
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS Χαναναῖος: "a Canaanite, NTest."'
 - lemma: χάριν
@@ -2754,6 +3452,8 @@
   - n35585
   headwords:
   - χάρις
+  relations:
+  - form
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: χείμαρρος
@@ -2762,6 +3462,8 @@
   - n35635
   headwords:
   - χειμάρρους
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS χειμάρρους: winter-flowing (contracted form)'
 - lemma: Χλόη
@@ -2770,6 +3472,8 @@
   - n35833
   headwords:
   - χλόη
+  relations:
+  - name
   decided: proposed, accepted by the maintainer
   why: 'LS χλόη "the first green shoot" (Strong''s: "green") Names rule (maintainer 2026-12-12): a name opens the word it means, as Strong''s derives it, plus LS''s entry for the name itself where there is one.'
 - lemma: χόος
@@ -2778,6 +3482,8 @@
   - n35917
   headwords:
   - χοῦς
+  relations:
+  - spelling
   decided: proposed, accepted by the maintainer
   why: 'LS χοῦς (second): "earth thrown down … dust, NTest."; the first χοῦς is a liquid measure'
 - lemma: Χριστός
@@ -2786,6 +3492,8 @@
   - n35986
   headwords:
   - χριστός
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ψεύδομαι
@@ -2794,6 +3502,8 @@
   - n36233
   headwords:
   - ψεύδω
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ψευδομάρτυρ
@@ -2802,6 +3512,8 @@
   - n36220
   headwords:
   - ψευδομάρτυς
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ὠδίν
@@ -2810,6 +3522,8 @@
   - n36353
   headwords:
   - ὠδίς
+  relations:
+  - spelling
   decided: maintainer
   why: chosen by the maintainer in the review
 - lemma: ὡσπερεί
@@ -2820,5 +3534,8 @@
   headwords:
   - ὡς
   - ὥσπερ
+  relations:
+  - parts
+  - parts
   decided: maintainer
-  why: 'LS''s ὥσπερ entries: n36465 (headed "ὥς" in Perseus) "like ὡσπερεί, as it were", and n36467 "just as if … ὥσπερ εἰ"; Thayer: ὡσπερεί from ὥσπερ and εἰ, "as, as it were".'
+  why: 'LS ὡς: "to limit or modify an assertion, like ὡσπερεί, as it were", and ὥσπερ: "just as if"; Thayer: from ὥσπερ and εἰ'

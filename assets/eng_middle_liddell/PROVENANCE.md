@@ -116,6 +116,16 @@ nothing is attached from a critical-text reading (παραβουλεύομαι, 
 LS candidate παραβολεύομαι is the critical editions' word at Philippians
 2:30). Words with no fitting entry get no lookup.
 
+## Strong's to Liddell and Scott table
+
+`tools/make-strongs-ls-map.py` writes, from the signed module, a table of
+every Strong's Greek number with the Middle Liddell entries Bible Nav opens
+for it, how the word relates to each (the `relations` in
+`tr-lookups.yaml`, or `same` for a headword match), and why a number has
+none; with a README, for other Bible software to use. It is published with
+each release. `tools/check-strongs-ls-map.py` checks it against the TEI
+files, sharing no code with the tool.
+
 ## Corrections
 
 144 in all: the 65 joined words above, and 79 listed in
