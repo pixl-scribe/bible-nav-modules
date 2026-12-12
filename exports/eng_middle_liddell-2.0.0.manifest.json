@@ -1,0 +1,31 @@
+{
+  "type": "bible-nav module manifest",
+  "manifestVersion": 1,
+  "module": {
+    "id": "eng_middle_liddell",
+    "version": "2.0.0",
+    "moduleType": "lexicon",
+    "formatVersion": 1,
+    "name": "An Intermediate Greek-English Lexicon (Liddell and Scott)",
+    "abbreviation": "LS",
+    "languageCode": "eng"
+  },
+  "file": {
+    "name": "eng_middle_liddell-2.0.0.db",
+    "size": 25583616,
+    "sha256": "068ca6ceeab8f9e1ac0d863a35123ce3cd31bebcfdbe94d1ed2240a9b202271a"
+  },
+  "entries": {
+    "treeVersion": 1,
+    "edition": "Liddell and Scott, An Intermediate Greek-English Lexicon (Oxford, 1889), Perseus Digital Library text 1999.04.0058 as corrected by Benjamin Linskey, with Bible Nav's corrections checked against the 1889 printing",
+    "source": "github.com/blinskey/middle-liddell, Perseus_text_1999.04.0058.xml at commit 5db8d88a20066e182ca3fc6ee758c9f61ac60603 (SHA-256 1b0e2ed672ac23399fbdb031b06119e7736ccefc78c229f6c9302b7c6348c811), converted to TEI by tools/import-middle-liddell.py with assets/eng_middle_liddell/corrections.yaml and tr-lookups.yaml (lookups for words of the Textus Receptus); see assets/eng_middle_liddell/PROVENANCE.md",
+    "lookups": [
+      "lemma:grc",
+      "strong:G"
+    ],
+    "count": 36489,
+    "keysRoot": "2608dbaedfca0d05c87d5dda4b54457ac6ab680958602f3381a0e4d5079f4165",
+    "contentRoot": "96ee92ea573a34770e4562feb287ac5b1d84bdc3b3c5bee297ef93354fa73837"
+  },
+  "createdAt": "2026-12-12"
+}
