@@ -2344,3 +2344,48 @@ corrections:
     text: "\u1f00\u03b3\u03b3\u03ad\u03bb\u03bf\u03c5."
     corr: "\u1f00\u03b3\u03b3\u03ad\u03bb\u03bf\u03c5\u00b7"
     evidence: "1894 p. 643 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation)"
+
+# Book titles. Each replaces a title field of grctr exactly (h or toc1),
+# or one line of the title (mt1 or mt2: the line that is `text`, which
+# must be there exactly once), and fails otherwise.
+titles:
+  - book: 2CO
+    field: toc1
+    text: "\u03a0\u0391\u03a5\u039b\u039f\u03a5 \u03a4\u039f\u03a5 \u0391\u03a0\u039f\u03a3\u03a4\u039f\u039b\u039f\u03a5 \u0397 \u03a0\u03a1\u039f\u03a3 \u039a\u039f\u03a1\u0399\u039d\u0398\u0399\u039f\u03a5\u03a3 \u0395\u03a0\u0399\u03a3\u03a4\u039f\u039b\u0397 \u03a0\u03a1\u03a9\u03a4\u0397"
+    corr: "\u03a0\u0391\u03a5\u039b\u039f\u03a5 \u03a4\u039f\u03a5 \u0391\u03a0\u039f\u03a3\u03a4\u039f\u039b\u039f\u03a5 \u0397 \u03a0\u03a1\u039f\u03a3 \u039a\u039f\u03a1\u0399\u039d\u0398\u0399\u039f\u03a5\u03a3 \u0395\u03a0\u0399\u03a3\u03a4\u039f\u039b\u0397 \u0394\u0395\u03a5\u03a4\u0395\u03a1\u0391"
+    evidence: "1894 p. 451 prints the title PAULOU TOU APOSTOLOU / H PROS / KORINQIOUS / EPISTOLH DEUTERA (read by Claude in the scan 2026-12-12), as grctr's own mt lines have it; grctr's toc1 says PRWTH, copied from 1 Corinthians"
+  - book: ROM
+    field: mt1
+    text: "\u03a0\u03a1\u039f\u03a3 \u03a1\u03a9\u039c\u0391\u0399\u039f\u03a5\u03a3"
+    corr: "\u03a1\u03a9\u039c\u0391\u0399\u039f\u03a5\u03a3 \u0395\u03a0\u0399\u03a3\u03a4\u039f\u039b\u0397"
+    evidence: "1894 p. 388 prints the title PAULOU TOU APOSTOLOU / H PROS / RWMAIOUS EPISTOLH (read by Claude in the scan 2026-12-12), as grctr's own toc1 has it; grctr's last title line repeats the running head PROS RWMAIOUS"
+  - book: GAL
+    field: toc1
+    text: "\u03a0\u0391\u03a5\u039b\u039f\u03a5 \u03a4\u039f\u03a5 \u0391\u03a0\u039f\u03a3\u03a4\u039f\u039b\u039f\u03a5 \u0397 \u03a0\u03a1\u039f\u03a3 \u0393\u0391\u039b\u0391\u03a4\u0391\u03a3 \u0395\u03a0\u0399\u03a3\u03a4\u039f\u039b\u0397"
+    corr: "\u03a0\u0391\u03a5\u039b\u039f\u03a5 \u0397 \u03a0\u03a1\u039f\u03a3 \u0393\u0391\u039b\u0391\u03a4\u0391\u03a3 \u0395\u03a0\u0399\u03a3\u03a4\u039f\u039b\u0397"
+    evidence: "1894 p. 471 prints the title PAULOU / H PROS / GALATAS EPISTOLH, without TOU APOSTOLOU (read by Claude in the scan 2026-12-13, and in the maintainer's TBS printing); grctr adds it"
+  - book: GAL
+    field: mt1
+    text: "\u03a0\u0391\u03a5\u039b\u039f\u03a5 \u03a4\u039f\u03a5 \u0391\u03a0\u039f\u03a3\u03a4\u039f\u039b\u039f\u03a5"
+    corr: "\u03a0\u0391\u03a5\u039b\u039f\u03a5"
+    evidence: "1894 p. 471 prints the title PAULOU / H PROS / GALATAS EPISTOLH, without TOU APOSTOLOU (read by Claude in the scan 2026-12-13, and in the maintainer's TBS printing); grctr adds it"
+  - book: TIT
+    field: toc1
+    text: "\u03a0\u0391\u03a5\u039b\u039f\u03a5 \u03a4\u039f\u03a5 \u0391\u03a0\u039f\u03a3\u03a4\u039f\u039b\u039f\u03a5 \u0397 \u03a0\u03a1\u039f\u03a3 \u03a4\u0399\u03a4\u039f\u039d \u0395\u03a0\u0399\u03a3\u03a4\u039f\u039b\u0397"
+    corr: "\u03a0\u0391\u03a5\u039b\u039f\u03a5 \u0397 \u03a0\u03a1\u039f\u03a3 \u03a4\u0399\u03a4\u039f\u039d \u0395\u03a0\u0399\u03a3\u03a4\u039f\u039b\u0397"
+    evidence: "1894 p. 535 prints the title PAULOU / H PROS / TITON EPISTOLH, without TOU APOSTOLOU (read by Claude in the scan 2026-12-13); grctr adds it"
+  - book: TIT
+    field: mt1
+    text: "\u03a0\u0391\u03a5\u039b\u039f\u03a5 \u03a4\u039f\u03a5 \u0391\u03a0\u039f\u03a3\u03a4\u039f\u039b\u039f\u03a5"
+    corr: "\u03a0\u0391\u03a5\u039b\u039f\u03a5"
+    evidence: "1894 p. 535 prints the title PAULOU / H PROS / TITON EPISTOLH, without TOU APOSTOLOU (read by Claude in the scan 2026-12-13); grctr adds it"
+  - book: PHM
+    field: toc1
+    text: "\u03a0\u0391\u03a5\u039b\u039f\u03a5 \u03a4\u039f\u03a5 \u0391\u03a0\u039f\u03a3\u03a4\u039f\u039b\u039f\u03a5 \u0397 \u03a0\u03a1\u039f\u03a3 \u03a6\u0399\u039b\u0397\u039c\u039f\u039d\u0391 \u0395\u03a0\u0399\u03a3\u03a4\u039f\u039b\u0397"
+    corr: "\u03a0\u0391\u03a5\u039b\u039f\u03a5 \u0397 \u03a0\u03a1\u039f\u03a3 \u03a6\u0399\u039b\u0397\u039c\u039f\u039d\u0391 \u0395\u03a0\u0399\u03a3\u03a4\u039f\u039b\u0397"
+    evidence: "1894 p. 538 prints the title PAULOU / H PROS / FILHMONA EPISTOLH, without TOU APOSTOLOU (read by Claude in the scan 2026-12-13); grctr adds it"
+  - book: PHM
+    field: mt1
+    text: "\u03a0\u0391\u03a5\u039b\u039f\u03a5 \u03a4\u039f\u03a5 \u0391\u03a0\u039f\u03a3\u03a4\u039f\u039b\u039f\u03a5"
+    corr: "\u03a0\u0391\u03a5\u039b\u039f\u03a5"
+    evidence: "1894 p. 538 prints the title PAULOU / H PROS / FILHMONA EPISTOLH, without TOU APOSTOLOU (read by Claude in the scan 2026-12-13); grctr adds it"

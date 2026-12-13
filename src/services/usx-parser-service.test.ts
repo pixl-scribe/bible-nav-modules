@@ -35,6 +35,20 @@ function verse(content: string): string {
   return `<para style="p"><verse style="v" number="1" sid="TST 1:1"/>${content}<verse eid="TST 1:1"/></para>`;
 }
 
+describe('title fields', () => {
+  test('a title field given twice fails rather than losing a line', () => {
+    const twice = `<?xml version="1.0"?><usx version="3.0"><book style="id" code="TST">Test</book>
+      <para style="h">T</para><para style="mt2">A</para><para style="mt2">B</para>
+      <chapter style="c" number="1" sid="TST 1"/>${verse('x')}</usx>`;
+    assert.throws(() => parser.parseBookXml(twice), /"mt2" given twice/);
+  });
+
+  test('each book starts afresh', () => {
+    assert.doesNotThrow(() => parser.parseBookXml(usx(verse('x'))));
+    assert.doesNotThrow(() => parser.parseBookXml(usx(verse('x'))));
+  });
+});
+
 describe('KJV text that the parser used to lose', () => {
   test('keeps the name of deity', () => {
     assert.equal(

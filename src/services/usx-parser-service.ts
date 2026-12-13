@@ -172,6 +172,8 @@ const SUPPORTED_USX_VERSIONS = ['3.0', '3.1'];
 export default class UsxParserService {
   private parser: XMLParser;
   private location = '';
+  /** Title and table-of-contents styles already read in this book. */
+  private seenFrontMatter = new Set<string>();
 
   constructor() {
     this.parser = new XMLParser({
@@ -219,6 +221,7 @@ export default class UsxParserService {
 
   public parseBookXml(xml: string, source: string = 'USX'): Book {
     this.location = source;
+    this.seenFrontMatter = new Set();
     const contents = this.parser.parse(xml) as XmlNode[];
     const usx = contents.find((node) => tagOf(node) === 'usx');
     if (!usx) this.fail('no usx element found');
@@ -282,6 +285,13 @@ export default class UsxParserService {
       this.fail(`paragraph style "${style}" before the first chapter`);
     }
     const text = this.plainElementText(node);
+    // A module holds one of each; a second would silently replace the first.
+    if (this.seenFrontMatter.has(style)) {
+      this.fail(
+        `paragraph style "${style}" given twice before the first chapter`
+      );
+    }
+    this.seenFrontMatter.add(style);
     if (style === 'h') book.header = text;
     else book[style as 'toc1' | 'toc2' | 'toc3' | 'mt1' | 'mt2'] = text;
   }

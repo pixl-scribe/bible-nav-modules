@@ -21,6 +21,9 @@ its own reader. It confirms:
    form STEPBible's TAGNT gives this word somewhere (same spelling, or
    Robinson's Strong's number), unless lemmas.yaml gives it for that word.
 5. Locked inputs: robinson/ and tagnt/ match their SHA256SUMS.
+6. Titles: each book's h and toc1 are grctr's, and its mt1 is grctr's
+   title lines in reading order as one line (no mt2), with the titles
+   section of corrections.yaml applied.
 
     tools/venv/bin/python -I tools/check-scrivener.py
 """
@@ -230,6 +233,38 @@ def tagnt_lemmas():
     return seen
 
 
+def check_titles(usfx):
+    """Each book's h, toc1 and title line against the USFX's."""
+    fixes = (yaml.safe_load((BASE / 'corrections.yaml').read_text('utf-8')) or {}).get('titles', [])
+    count = 0
+    for code in NT:
+        front = re.search(r'<book id="' + code + r'">(.*?)<c ', usfx, re.S).group(1)
+        h = ' '.join(re.search(r'<h>(.*?)</h>', front, re.S).group(1).split())
+        toc1 = ' '.join(re.search(r'<toc level="1">(.*?)</toc>', front, re.S).group(1).split())
+        # \mt alone is \mt1.
+        lines = [(style if style != 'mt' else 'mt1', ' '.join(text.split())) for style, text in
+                 re.findall(r'<p sfm="mt"[^>]*style="(mt[12]?)">(.*?)</p>', front, re.S)]
+        for f in fixes:
+            if f['book'] != code:
+                continue
+            if f['field'] == 'h' and h == f['text']:
+                h = f['corr']
+            elif f['field'] == 'toc1' and toc1 == f['text']:
+                toc1 = f['corr']
+            elif f['field'] in ('mt1', 'mt2') and lines.count((f['field'], f['text'])) == 1:
+                lines[lines.index((f['field'], f['text']))] = (f['field'], f['corr'])
+            else:
+                problem(f'{code}: title correction for {f["field"]} doesn\'t fit grctr')
+        xml = (BASE / f'{code.lower()}.usx').read_text('utf-8')
+        got = {style: re.findall(r'<para style="' + style + r'">([^<]*)</para>', xml) for style in ('h', 'toc1', 'mt1', 'mt2')}
+        want = {'h': [h], 'toc1': [toc1], 'mt1': [' '.join(t for _, t in lines)], 'mt2': []}
+        for style in want:
+            if got[style] != want[style]:
+                problem(f'{code} {style}: {got[style]} where grctr gives {want[style]}')
+        count += 1
+    return count
+
+
 def main():
     usfx = signed_usfx()
     sums = (BASE / 'robinson' / 'SHA256SUMS').read_text().split('\n')
@@ -366,6 +401,8 @@ def main():
     for (sid, n), (text, _) in fixed.items():
         problem(f'lemmas.yaml: {sid} word {n} ({text}) is not in the text')
     print(f'Lemmas: {checked} checked against TAGNT, {from_list} from lemmas.yaml.')
+    titles_checked = check_titles(usfx)
+    print(f'Titles: {titles_checked} books checked.')
     if problems:
         sys.exit(f'check-scrivener: {len(problems)} problems')
     print('check-scrivener: all good.')

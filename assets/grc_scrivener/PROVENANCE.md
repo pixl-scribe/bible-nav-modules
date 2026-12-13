@@ -113,6 +113,20 @@ change.
 7. **Layout.** The KJV's paragraphs, whole verses only, as for the Webster
    Bible. grctr's own layout is Boyd's, which splits verses across poetic
    lines, and the 1894's own paragraphs weren't transcribed.
+8. **Book titles.** Each book's title is grctr's title lines in reading
+   order, as one line: the 1894 sets them in alternating sizes ("PAULOU
+   TOU APOSTOLOU / H PROS / KORINQIOUS / EPISTOLH DEUTERA"), and a module
+   holds one main title. Five of grctr's titles are corrected from the
+   print (`titles` in `corrections.yaml`): 2 Corinthians' toc1 said
+   PRWTH, copied from 1 Corinthians, where its own title lines and the
+   1894 (p. 451) say DEUTERA; and Romans' last title line repeated the
+   running head, PROS RWMAIOUS, where the 1894 (p. 388) and grctr's toc1
+   have RWMAIOUS EPISTOLH; and Galatians, Titus and Philemon are printed
+   "PAULOU / H PROS / ... EPISTOLH" (pp. 471, 535, 538), where grctr adds
+   TOU APOSTOLOU. All 27 titles were compared with the 1894 (2026-12-12
+   and 13); all 27 also with the maintainer's Trinitarian
+   Bible Society printing, which agrees. Book names used in
+   references are the KJV's.
 
 Greek in `corrections.yaml` and `lemmas.yaml` is written as `\u` escapes
 built from the sources' own characters, so that nothing is retyped.
@@ -132,9 +146,11 @@ TAGNT's files with its own readers. It confirms that:
 - Every lemma is one TAGNT gives that spelling or that Strong's number
   somewhere, or one that `lemmas.yaml` gives.
 - The locked inputs match their hashes.
+- Each book's titles are grctr's, in reading order, with the title
+  corrections applied (added 2026-12-12).
 
-In tests it caught a changed accent, a changed tag and a planted wrong
-lemma. The generator then refuses any word without a lemma and a grammar
+In tests it caught a changed accent, a changed tag, a planted wrong
+lemma and two title words swapped. The generator then refuses any word without a lemma and a grammar
 tag (`requireWordData` in `config.yaml`).
 
 The generated module (`grc_scrivener-1.0.0.db`, format 3: 27 books, 7,957

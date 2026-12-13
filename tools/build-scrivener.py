@@ -185,6 +185,11 @@ def read_grctr(code):
             fail(f'{code}: element {node.tag}')
         if style in ('h', 'toc1', 'toc2', 'toc3', 'mt1', 'mt2'):
             front[style].append(node.text or '')
+            if style in ('mt1', 'mt2'):
+                # The title's lines in reading order (larger and smaller
+                # type alternate in the print).
+                front['title'].append(node.text or '')
+                front['title_styles'].append((style, node.text or ''))
             continue
         if style == 'b':
             continue
@@ -306,6 +311,33 @@ def read_robinson(name):
 
 
 # ---------------------------------------------------------- corrections --
+
+def load_title_corrections():
+    path = HERE / 'corrections.yaml'
+    if not path.exists():
+        return []
+    return (yaml.safe_load(path.read_text('utf-8')) or {}).get('titles', [])
+
+
+def apply_title_corrections(code, front, corrections, log):
+    for c in corrections:
+        if c['book'] != code:
+            continue
+        if c['field'] in ('mt1', 'mt2'):
+            # One line of the title, in reading order.
+            at = [i for i, (style, line) in enumerate(front['title_styles']) if style == c['field'] and line == c['text']]
+            if len(at) != 1:
+                fail(f'{code}: {c["field"]} line {c["text"]!r} found {len(at)} times')
+            front['title'][at[0]] = c['corr']
+            log.append(f'{code} {c["field"]}: {c["text"]} -> {c["corr"]} ({c["evidence"]})')
+            continue
+        if c['field'] not in ('h', 'toc1'):
+            fail(f'{code}: title correction for unknown field {c["field"]!r}')
+        if front[c['field']] != [c['text']]:
+            fail(f'{code}: {c["field"]} is not {c["text"]!r}')
+        front[c['field']] = [c['corr']]
+        log.append(f'{code} {c["field"]}: {c["text"]} -> {c["corr"]} ({c["evidence"]})')
+
 
 def load_corrections():
     path = HERE / 'corrections.yaml'
@@ -732,9 +764,9 @@ def write_book(code, verses, front):
     # KJV's, since references are typed in English everywhere.
     for style in ('toc2', 'toc3'):
         lines.append(f'  <para style="{style}">{esc(kjv[style])}</para>')
-    lines.append(f'  <para style="mt1">{esc(" ".join(front["mt1"]))}</para>')
-    for t in front.get('mt2', []):
-        lines.append(f'  <para style="mt2">{esc(t)}</para>')
+    # The whole title as one line, its lines in reading order: a module
+    # holds one main title, and the print's alternating sizes aren't kept.
+    lines.append(f'  <para style="mt1">{esc(" ".join(front["title"]))}</para>')
     seen = set()
     for chapter, paras in kjv_layout(code):
         number = chapter.split()[1]
@@ -760,6 +792,7 @@ def write_book(code, verses, front):
 def main():
     corrections = load_corrections()
     capitals = load_capitals()
+    title_corrections = load_title_corrections()
     capitalized = 0
     log, used = [], 0
     report = {'joined': [], 'split': [], 'untagged': [], 'strong': collections.Counter(),
@@ -774,6 +807,7 @@ def main():
         for v in verses:
             apply_scrivener(v, log)
         used += apply_corrections(verses, corrections, log)
+        apply_title_corrections(code, front, title_corrections, log)
         capitalized += apply_capitals(verses, capitals)
         robinson = read_robinson(rname)
         chapters = collections.defaultdict(list)
@@ -798,6 +832,9 @@ def main():
         fail('capitals.tsv names verses that are not there')
     if used != len(corrections):
         fail(f'{len(corrections) - used} corrections name verses not found')
+    unknown = {c['book'] for c in title_corrections} - {code for code, _ in BOOKS}
+    if unknown:
+        fail(f'title corrections name unknown books: {sorted(unknown)}')
     if set(numbered) - used_numbers:
         fail(f'lemmas.yaml numbers not in the text: {sorted(set(numbered) - used_numbers)}')
     left = [f'{sid} {n}' for sid, d in fixed.items() for n in d]

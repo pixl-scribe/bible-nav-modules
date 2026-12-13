@@ -1,6 +1,6 @@
 Words 140628, tagged 140628 (100.00%).
 
-Scrivener readings put in from grctr's notes and corrections (692):
+Scrivener readings put in from grctr's notes and corrections (700):
 MAT 2:11: εὗρον -> εἶδον
 MAT 2:23: Ναζαρέτ -> Ναζαρέθ
 MAT 4:13: Ναζαρέτ -> Ναζαρέθ
@@ -410,6 +410,7 @@ ROM 15:21: αὐτοῦ, ὄψονται -> αὐτοῦ ὄψονται (1894 p
 ROM 5:12: ἥμαρτον — -> ἥμαρτον·— (1894 p. 397 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
 ROM 9:10: ἡμῶν — -> ἡμῶν— (1894 p. 405 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
 ROM 9:32: νόμου· προσέκοψαν -> νόμου. προσέκοψαν (1894 p. 406 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+ROM mt1: ΠΡΟΣ ΡΩΜΑΙΟΥΣ -> ΡΩΜΑΙΟΥΣ ΕΠΙΣΤΟΛΗ (1894 p. 388 prints the title PAULOU TOU APOSTOLOU / H PROS / RWMAIOUS EPISTOLH (read by Claude in the scan 2026-12-12), as grctr's own toc1 has it; grctr's last title line repeats the running head PROS RWMAIOUS)
 1CO 14:10: αὐτῶν -> —
 1CO 10:8: εἴκοσι τρεῖς -> εἰκοσιτρεῖς (1894 p. 435 (image 451) prints eikositreis as one word (read by Claude in the scan and our OCR 2026-11-29), as Robinson)
 1CO 6:7: ἑαυτῶν. Διὰ τί -> ἑαυτῶν. Διατί (1894 p. 428 (image 444) prints διατι as one word (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
@@ -507,6 +508,7 @@ ROM 9:32: νόμου· προσέκοψαν -> νόμου. προσέκοψαν 
 2CO 11:22: Κἀγώ. -> Κἀγώ· (1894 p. 467 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 2CO 11:23: ἐγώ. Ἐν -> ἐγώ· Ἐν (1894 p. 467 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
 2CO 11:23: πολλάκις, -> πολλάκις. (1894 p. 467 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+2CO toc1: ΠΑΥΛΟΥ ΤΟΥ ΑΠΟΣΤΟΛΟΥ Η ΠΡΟΣ ΚΟΡΙΝΘΙΟΥΣ ΕΠΙΣΤΟΛΗ ΠΡΩΤΗ -> ΠΑΥΛΟΥ ΤΟΥ ΑΠΟΣΤΟΛΟΥ Η ΠΡΟΣ ΚΟΡΙΝΘΙΟΥΣ ΕΠΙΣΤΟΛΗ ΔΕΥΤΕΡΑ (1894 p. 451 prints the title PAULOU TOU APOSTOLOU / H PROS / KORINQIOUS / EPISTOLH DEUTERA (read by Claude in the scan 2026-12-12), as grctr's own mt lines have it; grctr's toc1 says PRWTH, copied from 1 Corinthians)
 GAL 2:2: μήπως -> μή πως (1894 p. 473 (image 489) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 GAL 3:4: Εἴγε -> Εἴ γε (1894 p. 475 (image 491) prints ει γε as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
 GAL 4:11: μήπως -> μή πως (1894 p. 477 (image 493) prints μη πως as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
@@ -526,6 +528,8 @@ GAL 4:27: στεῖρα, ἡ -> στεῖρα ἡ (1894 p. 478 punctuation (read
 GAL 5:24: Χριστοῦ, τὴν -> Χριστοῦ τὴν (1894 p. 480 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 GAL 6:13: φυλάσσουσιν, ἀλλὰ -> φυλάσσουσιν· ἀλλὰ (1894 p. 481 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 GAL 2:6: λαμβάνει — ἐμοὶ -> λαμβάνει)—ἐμοὶ (1894 p. 473 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
+GAL toc1: ΠΑΥΛΟΥ ΤΟΥ ΑΠΟΣΤΟΛΟΥ Η ΠΡΟΣ ΓΑΛΑΤΑΣ ΕΠΙΣΤΟΛΗ -> ΠΑΥΛΟΥ Η ΠΡΟΣ ΓΑΛΑΤΑΣ ΕΠΙΣΤΟΛΗ (1894 p. 471 prints the title PAULOU / H PROS / GALATAS EPISTOLH, without TOU APOSTOLOU (read by Claude in the scan 2026-12-13, and in the maintainer's TBS printing); grctr adds it)
+GAL mt1: ΠΑΥΛΟΥ ΤΟΥ ΑΠΟΣΤΟΛΟΥ -> ΠΑΥΛΟΥ (1894 p. 471 prints the title PAULOU / H PROS / GALATAS EPISTOLH, without TOU APOSTOLOU (read by Claude in the scan 2026-12-13, and in the maintainer's TBS printing); grctr adds it)
 EPH 6:7: τῷ -> ὡς τῷ
 EPH 6:24: Ἀμήν. -> —
 EPH 3:20: ἐκπερισσοῦ -> ἐκ περισσοῦ (1894 p. 486 (image 502) prints εκ περιssου as two words (read by Claude in the scan 2026-11-29; the maintainer chose to follow the print's word division))
@@ -592,7 +596,11 @@ COL 4:10: αὐτόν· -> αὐτόν), (1894 p. 508 punctuation (read by Claud
 2TI 4:1: νεκρούς, κατὰ -> νεκρούς κατὰ (1894 p. 533 punctuation (read by Claude in the scan 2026-11-29, where both OCRs differed from grctr; the maintainer chose Scrivener's punctuation))
 2TI 1:18: δῴη αὐτῷ -> (δῴη αὐτῷ (1894 p. 530 punctuation: the other end of a parenthesis, or a dash the print keeps (read by Claude in the scan 2026-11-29))
 TIT 1:14: μύθοις, καὶ -> μύθοις καὶ (1894 p. 536 punctuation (read by Claude in the scan 2026-11-30, where one OCR differed from grctr; the maintainer chose Scrivener's punctuation))
+TIT toc1: ΠΑΥΛΟΥ ΤΟΥ ΑΠΟΣΤΟΛΟΥ Η ΠΡΟΣ ΤΙΤΟΝ ΕΠΙΣΤΟΛΗ -> ΠΑΥΛΟΥ Η ΠΡΟΣ ΤΙΤΟΝ ΕΠΙΣΤΟΛΗ (1894 p. 535 prints the title PAULOU / H PROS / TITON EPISTOLH, without TOU APOSTOLOU (read by Claude in the scan 2026-12-13); grctr adds it)
+TIT mt1: ΠΑΥΛΟΥ ΤΟΥ ΑΠΟΣΤΟΛΟΥ -> ΠΑΥΛΟΥ (1894 p. 535 prints the title PAULOU / H PROS / TITON EPISTOLH, without TOU APOSTOLOU (read by Claude in the scan 2026-12-13); grctr adds it)
 PHM 1:11: ὃν ἀνέπεμψα· moved to PHM 1:12 (1894 p. 538: the line marked 12 begins soi kai emoi euchrhston, hon anepempsa; Scrivener's marginal numbers don't show which word starts verse 12, so it follows Stephanus 1550 (the maintainer's Accordance), Robinson and the KJV (checked by the maintainer 2026-11-29); grctr ends verse 11 with these words)
+PHM toc1: ΠΑΥΛΟΥ ΤΟΥ ΑΠΟΣΤΟΛΟΥ Η ΠΡΟΣ ΦΙΛΗΜΟΝΑ ΕΠΙΣΤΟΛΗ -> ΠΑΥΛΟΥ Η ΠΡΟΣ ΦΙΛΗΜΟΝΑ ΕΠΙΣΤΟΛΗ (1894 p. 538 prints the title PAULOU / H PROS / FILHMONA EPISTOLH, without TOU APOSTOLOU (read by Claude in the scan 2026-12-13); grctr adds it)
+PHM mt1: ΠΑΥΛΟΥ ΤΟΥ ΑΠΟΣΤΟΛΟΥ -> ΠΑΥΛΟΥ (1894 p. 538 prints the title PAULOU / H PROS / FILHMONA EPISTOLH, without TOU APOSTOLOU (read by Claude in the scan 2026-12-13); grctr adds it)
 HEB 6:10: ἐνεδείξασθε -> ἐνδείξασθε
 HEB 9:1: σκηνὴ -> —
 HEB 11:4: λαλεῖται -> λαλεῖ

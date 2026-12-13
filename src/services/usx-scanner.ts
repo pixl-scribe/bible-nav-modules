@@ -125,6 +125,10 @@ export function scanUsx(
       }
       if (closing || selfClosing) {
         if (paraStyle && FIELD_PARAGRAPHS.has(paraStyle)) {
+          // A module keeps one of each: a second would lose text.
+          if (paraStyle in book.fields) {
+            errors.push(`"${paraStyle}" given twice`);
+          }
           book.fields[paraStyle] = collapse(field);
         }
         if (heading) book.headings.push(heading);
