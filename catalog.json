@@ -171,6 +171,23 @@
         "language": "English",
         "license": "Public domain. Source: eBible.org, https://ebible.org/details.php?id=engwebster. Converted to Bible Nav's module format without changes to the text. Strong's numbers carried over from the King James Version (eBible.org eng-kjv2006, public domain); see PROVENANCE.md."
       }
+    },
+    {
+      "manifest": "{\n  \"type\": \"bible-nav module manifest\",\n  \"manifestVersion\": 1,\n  \"module\": {\n    \"id\": \"grc_scrivener\",\n    \"version\": \"1.0.0\",\n    \"formatVersion\": 3,\n    \"name\": \"Scrivener's Textus Receptus (1894)\",\n    \"abbreviation\": \"TR\",\n    \"languageCode\": \"grc\"\n  },\n  \"file\": {\n    \"name\": \"grc_scrivener-1.0.0.db\",\n    \"size\": 22016000,\n    \"sha256\": \"3a5c8001911fe2b4e374a2f695ac0e962c503382639b66a7283950895dfd051f\"\n  },\n  \"text\": {\n    \"treeVersion\": 1,\n    \"edition\": \"Scrivener's 1894 Textus Receptus, from eBible.org grctr (2026-10-30 release) with its Scrivener readings and corrections checked in the 1894 printing, tagged from Robinson's parsed TR\",\n    \"source\": \"USFM from eBible.org grctr_usfm.zip of 2026-10-30 (SHA-256 b4cc28071c64994b481038ff0f5702d3b8ce77883300ad3700f8438d417de00f), converted to USX with usfmtc 0.4.10; Robinson's UTR files at byztxt/greektext-textus-receptus commit 33af6e9361f8; built by tools/build-scrivener.py; see assets/grc_scrivener/PROVENANCE.md\",\n    \"textRoot\": \"7f3074c86941399b444e07aee0dfe7c02180df4d923b3bb7e522831b3ce3641f\",\n    \"contentRoot\": \"8cc84b6af8929ca23cd76a023d10dd239a15baf10a25b04da95fb4fbd19b2f75\"\n  },\n  \"createdAt\": \"2026-12-13\"\n}\n",
+      "signatures": "ed25519 c7703a6f42bedeee NzzW7KmzjmpxsTHxIfczCdcCzjaJ0mEjRTh5ONyuD3RV5UFGOTt8twR4gobuAYkEcdU6NniIf/WLSNUb4R3iCQ==\ned25519 447d4fa16f501391 5oSAS9hCwFIdsQLZw1diy2dreDRel6zNRT8AIdbtw0XCEeoUassnGjZqdvWXLL+8LM1wH+C6EoWR13XW8hbkCg==\n",
+      "download": {
+        "name": "grc_scrivener-1.0.0.db.gz",
+        "size": 3508871,
+        "sha256": "59466160ed1cacc9c119101fc6a897f5b696d55b75ce45ef120c88f9f79faa2b",
+        "urls": [
+          "https://github.com/pixl-scribe/bible-nav-modules/releases/download/grc_scrivener-1.0.0/grc_scrivener-1.0.0.db.gz"
+        ]
+      },
+      "about": {
+        "description": "The Greek New Testament according to the text followed in the Authorised\nVersion (F. H. A. Scrivener, Cambridge, 1894), with Maurice A. Robinson's\nStrong's numbers and grammar tags, and a dictionary form from STEPBible's\nTAGNT, on every word.",
+        "language": "Greek, Ancient",
+        "license": "Public domain. Text: eBible.org grctr (Robert Adam Boyd, 2022), https://ebible.org/details.php?id=grctr, with Scrivener's readings from its notes and corrections checked in the 1894 printing. Strong's numbers and grammar tags: Maurice A. Robinson's parsed Textus Receptus, https://github.com/byztxt/greektext-textus-receptus (public domain). Dictionary forms (lemmas): Data created by www.STEPBible.org based on work at Tyndale House Cambridge, from TAGNT, https://STEPBible.github.io/STEPBible-Data (CC BY 4.0), matched to this text's words; some given by hand in lemmas.yaml. See PROVENANCE.md."
+      }
     }
   ],
   "statements": []

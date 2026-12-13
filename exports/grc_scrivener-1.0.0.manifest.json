@@ -1,0 +1,25 @@
+{
+  "type": "bible-nav module manifest",
+  "manifestVersion": 1,
+  "module": {
+    "id": "grc_scrivener",
+    "version": "1.0.0",
+    "formatVersion": 3,
+    "name": "Scrivener's Textus Receptus (1894)",
+    "abbreviation": "TR",
+    "languageCode": "grc"
+  },
+  "file": {
+    "name": "grc_scrivener-1.0.0.db",
+    "size": 22016000,
+    "sha256": "3a5c8001911fe2b4e374a2f695ac0e962c503382639b66a7283950895dfd051f"
+  },
+  "text": {
+    "treeVersion": 1,
+    "edition": "Scrivener's 1894 Textus Receptus, from eBible.org grctr (2026-10-30 release) with its Scrivener readings and corrections checked in the 1894 printing, tagged from Robinson's parsed TR",
+    "source": "USFM from eBible.org grctr_usfm.zip of 2026-10-30 (SHA-256 b4cc28071c64994b481038ff0f5702d3b8ce77883300ad3700f8438d417de00f), converted to USX with usfmtc 0.4.10; Robinson's UTR files at byztxt/greektext-textus-receptus commit 33af6e9361f8; built by tools/build-scrivener.py; see assets/grc_scrivener/PROVENANCE.md",
+    "textRoot": "7f3074c86941399b444e07aee0dfe7c02180df4d923b3bb7e522831b3ce3641f",
+    "contentRoot": "8cc84b6af8929ca23cd76a023d10dd239a15baf10a25b04da95fb4fbd19b2f75"
+  },
+  "createdAt": "2026-12-13"
+}
