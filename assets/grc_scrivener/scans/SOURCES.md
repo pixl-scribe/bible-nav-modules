@@ -25,6 +25,16 @@ image number from 0000), the printed page is the image number minus 16
 (image 0120 is p. 104; checked against the running heads). In the
 Archive's viewer, `page/104` opens the printed page.
 
+In the PDFs, the PDF page is the printed page plus 16 in the 1894
+(`newtestamentinor00scri.pdf`) and plus 32 in the 1882
+(`parallelnewtesta00scri.pdf`); checked against the running heads at four
+places in each on 2026-12-15, when the SHA-1s again matched the Archive's
+and every page of both PDFs rendered without error.
+The 1882 has the English on its left-hand pages and the Greek on the
+right. The four 1882 citations in `../corrections.yaml` (pp. 68, 74, 616
+and 1084) give the left-hand page of the opening, so the Greek is on the
+next page (pp. 69, 75, 617 and 1085).
+
 ## Capital letters (capitals.tsv)
 
 `../capitals.tsv` records where Scrivener's 1894 capitals differ from
