@@ -283,7 +283,8 @@ place of `text`:
   right download when no lexicon for a word is installed, without
   downloading anything first.
 - The app computes both roots itself and checks them, as it does for
-  Bibles. Lexicons are never pinned.
+  Bibles. The lexicons bundled with the app are pinned by their content
+  root (see "Pinned lexicons" in `integrity-spec.md`); others aren't.
 
 ## Versions
 

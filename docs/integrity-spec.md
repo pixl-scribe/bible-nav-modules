@@ -496,6 +496,24 @@ release of Bible Nav, which pins the new major version, can bundle the
 corrected module, and keeps the older pins so older copies of the module
 still open.
 
+### Pinned lexicons
+
+Bible Nav also pins the lexicons it ships with, Strong's Hebrew and Greek
+dictionaries. A lexicon has no text root, and its definitions are what
+need protecting, so each pin gives a module id, a major and minor version,
+and the content root, which covers every entry and how it's found. A
+lexicon's content root never changes in a patch version (see "Versions" in
+`lexicon-format.md`), so each major and minor version has one content root.
+
+For a lexicon whose id has any pin:
+
+- Its major and minor version must be pinned. A corrected lexicon, even by
+  one letter, is refused until a release of Bible Nav pins it.
+- Its content root must be that pin's root.
+
+A pinned id must also keep its kind: a lexicon signed with a pinned
+Bible's id, or a Bible with a pinned lexicon's, is refused.
+
 Pinning can't stop a stolen key from signing a module with a new id. That
 is what revoking the key is for.
 
