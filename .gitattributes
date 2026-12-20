@@ -1,0 +1,7 @@
+# Never convert line endings: every file is checked out exactly as it was
+# committed, on every system. Manifests are signed byte for byte, sources
+# are checked against their SHA256SUMS, and some sources (Perseus's XML,
+# Robinson's .UTR files) keep their own Windows line endings; converting
+# any of them would break their checks. Git for Windows converts by
+# default (core.autocrlf), and this overrides it.
+* -text
